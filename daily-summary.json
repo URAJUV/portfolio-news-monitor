@@ -1,35 +1,4 @@
 {
   "date": "2026-11-28",
-  "items": [
-    {
-      "stock": "MU",
-      "headline": "A 60-Year-Old Who Bought 1,000 Micron Shares at $192 Just Watched Jim Cramer’s Investing Club Call It ‘Comically Cheap.’ Here’s What’s Left of His $1 Million Gain",
-      "url": "https://finnhub.io/api/news?id=e8ed0fc146db752869efcd6e65ad9a94066caa2bbfcafcc545b25780435fe870"
-    },
-    {
-      "stock": "COHR",
-      "headline": "Anthropic Stock Jumps to Reveal Its True Place in the AI Trade",
-      "url": "https://finnhub.io/api/news?id=48f1860bf2ce95add277d431064487c3e8dd64fbefee27c68f2eea72cb800446"
-    },
-    {
-      "stock": "HON",
-      "headline": "AI-Augmented MedTech Quality Management Systems Market to Reach $1.98 Billion by 2030 | Industry Analysis with Profiles of Oracle, Honeywell, IQVIA, Dassault Systemes, PTC and More",
-      "url": "https://finnhub.io/api/news?id=d644124426fa3ce6674d48fb5ede7364b6bccd95d68cb26bf9ebf1c8ca9db95c"
-    },
-    {
-      "stock": "AAOI",
-      "headline": "Coherent Jumps 12% as Optical Stocks Rebound From Wednesday’s AI Selloff; Applied Optoelectronics and Lumentum Rise 7%",
-      "url": "https://finnhub.io/api/news?id=9532cb77ebe7bc819d9ded3fc36555a3ae63dc33a6cb1f108a7ebeaa615bb9a1"
-    },
-    {
-      "stock": "ADSK",
-      "headline": "MongoDB Set to Report Q3 Earnings: Is the MDB Stock a Smart Buy?",
-      "url": "https://finnhub.io/api/news?id=526a11ed736e28581f491cb1f670ed26bb9f95f1ba7af99d0bfa9be85007a349"
-    },
-    {
-      "stock": "GOOGL",
-      "headline": "Plot Twist: Nvidia’s Vera Rubin Gets 2-6.5x GB300’s Tokens per Dollar. Amazon’s Trainium Edge Was Against the Old Chip",
-      "url": "https://finnhub.io/api/news?id=e299fe88567a7a659bfd5f2a6daa4f621b9279aa134e42209b2c5a991d644c68"
-    }
-  ]
+  "items": []
 }
