@@ -1,4 +1,45 @@
 {
   "date": "2026-11-28",
-  "items": []
+  "items": [
+    {
+      "stock": "TSM",
+      "headline": "Stanley Druckenmiller, David Tepper and 5 Other Famous Investors Own Taiwan Semiconductor. Here’s Who Sold Recently",
+      "url": "https://finnhub.io/api/news?id=22c575beb0b4fb0b7a5f694ce71bc31ead3d778818fcd1122ab0a2583915ceb3"
+    },
+    {
+      "stock": "AMZN",
+      "headline": "Black Friday shoppers send retailers a troubling 82% warning",
+      "url": "https://finnhub.io/api/news?id=e3162a440a428662cfae5562e3f4e6d678a0f99f45f779cc9f59d119fac01503"
+    },
+    {
+      "stock": "COHR",
+      "headline": "Nvidia And AI Infrastructure Stocks Worth Watching For Data Center Demand",
+      "url": "https://finnhub.io/api/news?id=a9a053a963aa1265a9af8170b84df0ef7a8f33412b53b25b274faa707a988bbf"
+    },
+    {
+      "stock": "TSLA",
+      "headline": "Billionaire Izzy Englander’s Millennium Cut Its SpaceX Shares 89% to 1.9 Million",
+      "url": "https://finnhub.io/api/news?id=f1e38ac0c0b67f37d21e712b9cd2c9a39738c6311cc26c1f37700b12abad7858"
+    },
+    {
+      "stock": "ARM",
+      "headline": "AMD Rises 4% Despite Erste Group Downgrade on Valuation; Marvell Climbs 6%, Intel Gains 5%",
+      "url": "https://finnhub.io/api/news?id=b8392aee7e2e4448b0edf4de718af44418cb42f545cc522599cc0da0c6bb833c"
+    },
+    {
+      "stock": "DE",
+      "headline": "DE Q4 Earnings Call Points to a Gradual Farm Equipment Recovery",
+      "url": "https://finnhub.io/api/news?id=caa139be59d9feecf4fd56071e97e0a30b5dcc09dc8503778ec358fb3b6356b0"
+    },
+    {
+      "stock": "IBM",
+      "headline": "Blockchain in Retail Global Market Report 2026 | Capitalize on 26.1% CAGR to $2.39 Billion by 2030 as IBM, SAP, Oracle, AWS and Walmart Scale BaaS, Traceability and Web3 Loyalty",
+      "url": "https://finnhub.io/api/news?id=b8bea3ea889392ee0f428010ed10176b7d1fd3a26937897776c069cbda0520cf"
+    },
+    {
+      "stock": "NFLX",
+      "headline": "Netflix (NFLX) Faces An Earnings Test On A Narrative That Still Looks Undervalued",
+      "url": "https://finnhub.io/api/news?id=5879eed35974d7c63e2a9bc2b7f29304e942bca53f33f1971e0948077da0beea"
+    }
+  ]
 }
