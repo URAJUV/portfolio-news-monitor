@@ -50,6 +50,16 @@
       "stock": "RDDT",
       "headline": "Reddit Dropped 31% in a Month After Huffman Warned “AI Mode Does Not Drive Traffic.” Time to Load Up?",
       "url": "https://finnhub.io/api/news?id=192e2fb99cfa119bfc97c3931c6f6e2664c44b32cc9277d24d620f568f191598"
+    },
+    {
+      "stock": "HON",
+      "headline": "Why Is Honeywell (HON) Winning Bigger Roles In Healthcare Security?",
+      "url": "https://finnhub.io/api/news?id=f3c37bac09fba16789a84cf609702a3d70dbaabf98965691a23f817452d7d131"
+    },
+    {
+      "stock": "UBER",
+      "headline": "Rivian Soars 18% in a Week, Tesla Up 16%, as Tech Rebounds. Autonomy & AI Day Is Next",
+      "url": "https://finnhub.io/api/news?id=f132f1ce7c0511ab16e8085500b2a3888ca1d9cbb3fe5c32c928fec486fe8228"
     }
   ]
 }
