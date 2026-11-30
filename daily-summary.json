@@ -20,6 +20,51 @@
       "stock": "GOOGL",
       "headline": "Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta",
       "url": "https://finnhub.io/api/news?id=60865532159c7b6b0ead230c6abd482aee201b084272762e562808272be05f16"
+    },
+    {
+      "stock": "MU",
+      "headline": "Wall Street is bouncing back from its worst November since 2008, but AI bubble and Fed fears aren't going anywhere",
+      "url": "https://finnhub.io/api/news?id=cf8d9f75ac1a0d45a8d3a19da158abb923b6d042313d37c95107f45a15f95fd4"
+    },
+    {
+      "stock": "AMZN",
+      "headline": "Meta's AI agent Muse hit 11 dead ends during a $200 holiday shopping test — and Amazon blocked it entirely",
+      "url": "https://finnhub.io/api/news?id=5197e90e9b61351d572aa3ae1a59c9048e3cabd5fd04eb43bcfc239f09335df4"
+    },
+    {
+      "stock": "COHR",
+      "headline": "Coherent (COHR) Stock Looks About Right On Fresh AI Optics News",
+      "url": "https://finnhub.io/api/news?id=3167ad1d5b819dbb86b368cdcffc3d3a2a681573a11fafc87e1993f86c640f31"
+    },
+    {
+      "stock": "TSLA",
+      "headline": "Tesla-SpaceX merger: Key synergies, opportunities and risks for investors",
+      "url": "https://finnhub.io/api/news?id=07cb752a34479b9a7baf227d42208b73b37911cde5825920f271796e697f2688"
+    },
+    {
+      "stock": "HON",
+      "headline": "Honeywell and 3M Both Raised Their 2026 Outlooks, but Their Dividends Are Heading in Opposite Directions",
+      "url": "https://finnhub.io/api/news?id=8f5ace75299c496e366aa5a07aec3f6a8d96cc4b222c06aa984843a656fdbb0a"
+    },
+    {
+      "stock": "SONY",
+      "headline": "Acorns CEO: You should get to decide where your tax dollars go",
+      "url": "https://finnhub.io/api/news?id=dbaeb2ed3f18e5dddd2e8620390cad0bb3d992a677b6e75b0263086258b1d62e"
+    },
+    {
+      "stock": "IBM",
+      "headline": "International Business Machines (IBM) Deepens Its Role In Privacy, Blockchain And AI",
+      "url": "https://finnhub.io/api/news?id=42c8454fcd8b5bb7b69708c604dce64660253217187482d7150947f8faca0868"
+    },
+    {
+      "stock": "GOOGL",
+      "headline": "Crux AI seeks to expand $22B AI chips loan to $29B - report",
+      "url": "https://finnhub.io/api/news?id=b0cdc85191f3e0fc53ec8bf107cf88858d344036d1c926b57e645607e39c2b90"
+    },
+    {
+      "stock": "NFLX",
+      "headline": "Netflix Co-CEO Ted Sarandos to Participate in the UBS Global TMT Conference",
+      "url": "https://finnhub.io/api/news?id=a362467a8aec9304a1e11183be2fd732b91fe7286bc306139b98df47f08a62c2"
     }
   ]
 }
