@@ -1,45 +1,50 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "items": [
     {
-      "stock": "CRWD",
-      "headline": "S&P 500 Premarket Movers: Gainers and Losers",
-      "url": "https://finnhub.io/api/news?id=be68aa7204fec75c13dd11e76a9937d8aa4cc82b22a297545aecea5c709c1f7e"
+      "stock": "MU",
+      "headline": "AI Chips Today - AI-Driven Market Boom Expected in Data Center Growth",
+      "url": "https://finnhub.io/api/news?id=01a2796750dc5d662e25aef78459fc3a9da78650ee15fc7da54ed4bbc49f3bcd"
     },
     {
-      "stock": "AMZN",
-      "headline": "Amazon Plans To Raise $13B Through Convertible Notes – Here's What AMZN Investors Need To Know",
-      "url": "https://finnhub.io/api/news?id=4aae3c377e1028b6ebc6c7c61788e85be3f3103eb309e69d7420f7bb3cba8239"
+      "stock": "TSM",
+      "headline": "Zacks Investment Ideas feature highlights: Advanced Energy, Nvidia and Taiwan Semi",
+      "url": "https://finnhub.io/api/news?id=acaf27b3e58808c74da5cbc0b69cc54648be9e4a1a94a4454c4794ef5e207ed8"
+    },
+    {
+      "stock": "CRWD",
+      "headline": "Michael Burry Says ‘I Will Short PANW Today’ After Waiting For Better Entry — Insiders Line Up Over $19M In Share Sales",
+      "url": "https://finnhub.io/api/news?id=7ab3b8f93327e4b0f5aefa71e49d497defe288a48f713c2a78f98e5aa5e45fd0"
     },
     {
       "stock": "COHR",
-      "headline": "S&P 500 Premarket Movers: Gainers and Losers",
-      "url": "https://finnhub.io/api/news?id=be68aa7204fec75c13dd11e76a9937d8aa4cc82b22a297545aecea5c709c1f7e"
+      "headline": "S&P 500 Top Gainers and Losers in Today's US Session",
+      "url": "https://finnhub.io/api/news?id=c997f9dfcc57f9b5ecdaa3f222caeb1b5fff43edeeec9880d7643fe607b32da7"
     },
     {
-      "stock": "SNPS",
-      "headline": "Synopsys Showcases Engineering and Design Achievements on Anniversary of Strategic Partnership with NVIDIA",
-      "url": "https://finnhub.io/api/news?id=f5a924a4897dee911d5ee518a25d5cef201ee065b59b7c89ea1c1c935cc54414"
+      "stock": "TSLA",
+      "headline": "Ford CEO Says Its $30,000 EV Will Be “Fully Competitive With BYD.” Congress Just Moved to Ban BYD’s Cars",
+      "url": "https://finnhub.io/api/news?id=493d9291a4d04bfd6d1e534b70d235680c1b30644a26c32fddb8d7187c0c7d8d"
     },
     {
-      "stock": "ARM",
-      "headline": "Dear Arm Stock Fans, Nvidia’s CEO Drama May Have Just Handed You a Huge Win",
-      "url": "https://finnhub.io/api/news?id=3a4818806b051168eaeaff24e25fd9d0dd1aad2d6800ddf95354d93c4ff09ba0"
+      "stock": "HON",
+      "headline": "Dow Jones Top Movers: Gainers and Losers on December 1, 2026",
+      "url": "https://finnhub.io/api/news?id=2e04b21e61151f04c984de7a10b3ba071e749fa4f53f442a4a63dc0c3cd3df58"
     },
     {
-      "stock": "ADSK",
-      "headline": "Argus Research Maintains Buy on Autodesk, Lowers Price Target to $325",
-      "url": "https://finnhub.io/api/news?id=e07c381ac759c1ef89522241e6837a0792bf3bc8cc432cc53633c55a83def975"
+      "stock": "GOOGL",
+      "headline": "Apple Wins Appeal Against $502 Million Patent Fee in Optis Dispute",
+      "url": "https://finnhub.io/api/news?id=e66e0373e9084a478111b549625825630d6848e0a229017e8e40ae9af7b58b76"
     },
     {
-      "stock": "DPRO",
-      "headline": "DEFSEC Technologies shares are trading lower after the company announced a CAD$2.5 million registered direct offering.",
-      "url": "https://finnhub.io/api/news?id=a7cfb89b030a308d6c85d9759c33af78e63559b3dad774bc5389f5e975d3170c"
+      "stock": "NFLX",
+      "headline": "Lionsgate, Stock Of The Day, Flirts With Breakout On Earnings, Movie Momentum",
+      "url": "https://finnhub.io/api/news?id=9d0f2d714f08ef10ba729be5ed6986935a82631b75a271f3991b8bc17b8b167b"
     },
     {
-      "stock": "U",
-      "headline": "Marvell Technology And 2 AI Stocks To Own",
-      "url": "https://finnhub.io/api/news?id=8a3950e919ec4463f1aa35973bf143c0c3b34d8554723ba704511f49c46c704c"
+      "stock": "RDDT",
+      "headline": "Reddit (RDDT) vs. META and PINS: Can Reddit Turn Its Loyal User Base Into a Sustainable Growth Engine?",
+      "url": "https://finnhub.io/api/news?id=1b8e6373078cfac1ecd143ff0387631fe2c09228997b6c27dca72713db8ffc78"
     }
   ]
 }
