@@ -1,50 +1,60 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "items": [
     {
-      "stock": "MU",
-      "headline": "AI Chips Today - AI-Driven Market Boom Expected in Data Center Growth",
-      "url": "https://finnhub.io/api/news?id=01a2796750dc5d662e25aef78459fc3a9da78650ee15fc7da54ed4bbc49f3bcd"
-    },
-    {
-      "stock": "TSM",
-      "headline": "Zacks Investment Ideas feature highlights: Advanced Energy, Nvidia and Taiwan Semi",
-      "url": "https://finnhub.io/api/news?id=acaf27b3e58808c74da5cbc0b69cc54648be9e4a1a94a4454c4794ef5e207ed8"
-    },
-    {
       "stock": "CRWD",
-      "headline": "Michael Burry Says ‘I Will Short PANW Today’ After Waiting For Better Entry — Insiders Line Up Over $19M In Share Sales",
-      "url": "https://finnhub.io/api/news?id=7ab3b8f93327e4b0f5aefa71e49d497defe288a48f713c2a78f98e5aa5e45fd0"
+      "headline": "Cybersecurity stocks pop on new encryption warnings",
+      "url": "https://finnhub.io/api/news?id=f0ade44fc7f6cfa362444ce6ea2b7803d5493376f945c58754284d2023eac77c"
     },
     {
-      "stock": "COHR",
-      "headline": "S&P 500 Top Gainers and Losers in Today's US Session",
-      "url": "https://finnhub.io/api/news?id=c997f9dfcc57f9b5ecdaa3f222caeb1b5fff43edeeec9880d7643fe607b32da7"
+      "stock": "SHLS",
+      "headline": "Shoals Technologies Says Court Preliminarily Approved Settlement Of Shareholder Derivative Actions With $1.5M In Plaintiffs' Counsel Fees, No Other Payment; Final Approval Hearing March 22, 2027",
+      "url": "https://finnhub.io/api/news?id=9153df07f372fab167b0c2980e307349e8f72c63087a7c477f0c78ab35346836"
     },
     {
       "stock": "TSLA",
-      "headline": "Ford CEO Says Its $30,000 EV Will Be “Fully Competitive With BYD.” Congress Just Moved to Ban BYD’s Cars",
-      "url": "https://finnhub.io/api/news?id=493d9291a4d04bfd6d1e534b70d235680c1b30644a26c32fddb8d7187c0c7d8d"
+      "headline": "Tesla reportedly suffers a setback in its ambitious AI plans",
+      "url": "https://finnhub.io/api/news?id=f141e7ae07304d4c8c9912099e35ed1bcd401ddc5a6a5666aa87db85c62db1cd"
+    },
+    {
+      "stock": "AMPX",
+      "headline": "Here is Why Billionaires are Piling on Amprius Technologies (AMPX)",
+      "url": "https://finnhub.io/api/news?id=4a6742ee3d38db6632f06443a504e39bc7f7b03ad8ca7facc42e49a362c35f82"
+    },
+    {
+      "stock": "ARM",
+      "headline": "AWS CEO: Meta’s Muse Runs on “Tens of Millions of Graviton Cores.” Amazon Wins Either Way",
+      "url": "https://finnhub.io/api/news?id=eb663b9dabdb9aaf9a0615970fab2d8e67c448e34072d54a25573b74e6b8d99b"
     },
     {
       "stock": "HON",
-      "headline": "Dow Jones Top Movers: Gainers and Losers on December 1, 2026",
-      "url": "https://finnhub.io/api/news?id=2e04b21e61151f04c984de7a10b3ba071e749fa4f53f442a4a63dc0c3cd3df58"
+      "headline": "3 Dividend Growth Stocks That Could Save Roth IRA Investors Over $16,000 in Taxes Over 20 Years",
+      "url": "https://finnhub.io/api/news?id=2a91512a0ca56ef604a5145518c9682253586e85613931ffc2c514100fb955c0"
+    },
+    {
+      "stock": "IONQ",
+      "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
+      "url": "https://finnhub.io/api/news?id=fa012df42e71768bb8f03417ec2ca80b397aa410d157b596a05414e134e40d11"
+    },
+    {
+      "stock": "UBER",
+      "headline": "Target and Uber Both Have Bull Cases. Here's Which Stock I Prefer.",
+      "url": "https://finnhub.io/api/news?id=f295be8c4ca11c2ec360a011889ab4452f19a31c78979fd37ed5dfe31a3dbb17"
+    },
+    {
+      "stock": "DE",
+      "headline": "Deere Share Price Gains 39% YTD: Buy, Sell or Hold the Stock?",
+      "url": "https://finnhub.io/api/news?id=af09b143899bc90c459e8614c80c60fb483bf9e010766276b16b0a3830bb9bd4"
+    },
+    {
+      "stock": "QBTS",
+      "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
+      "url": "https://finnhub.io/api/news?id=fa012df42e71768bb8f03417ec2ca80b397aa410d157b596a05414e134e40d11"
     },
     {
       "stock": "GOOGL",
-      "headline": "Apple Wins Appeal Against $502 Million Patent Fee in Optis Dispute",
-      "url": "https://finnhub.io/api/news?id=e66e0373e9084a478111b549625825630d6848e0a229017e8e40ae9af7b58b76"
-    },
-    {
-      "stock": "NFLX",
-      "headline": "Lionsgate, Stock Of The Day, Flirts With Breakout On Earnings, Movie Momentum",
-      "url": "https://finnhub.io/api/news?id=9d0f2d714f08ef10ba729be5ed6986935a82631b75a271f3991b8bc17b8b167b"
-    },
-    {
-      "stock": "RDDT",
-      "headline": "Reddit (RDDT) vs. META and PINS: Can Reddit Turn Its Loyal User Base Into a Sustainable Growth Engine?",
-      "url": "https://finnhub.io/api/news?id=1b8e6373078cfac1ecd143ff0387631fe2c09228997b6c27dca72713db8ffc78"
+      "headline": "Cybersecurity stocks pop on new encryption warnings",
+      "url": "https://finnhub.io/api/news?id=f0ade44fc7f6cfa362444ce6ea2b7803d5493376f945c58754284d2023eac77c"
     }
   ]
 }
