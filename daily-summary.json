@@ -1,60 +1,65 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "items": [
     {
       "stock": "CRWD",
-      "headline": "Cybersecurity stocks pop on new encryption warnings",
-      "url": "https://finnhub.io/api/news?id=f0ade44fc7f6cfa362444ce6ea2b7803d5493376f945c58754284d2023eac77c"
+      "headline": "Cathie Wood's ARK Invest Buys Stake In CRCL, COIN Stocks Amid Crypto Selloff, Offloads Technology Stocks For A Second Day",
+      "url": "https://finnhub.io/api/news?id=3c6056ff98a60bee8dd9265428549d088ffe1c428395263efe3cb7c9be0fdfb7"
     },
     {
-      "stock": "SHLS",
-      "headline": "Shoals Technologies Says Court Preliminarily Approved Settlement Of Shareholder Derivative Actions With $1.5M In Plaintiffs' Counsel Fees, No Other Payment; Final Approval Hearing March 22, 2027",
-      "url": "https://finnhub.io/api/news?id=9153df07f372fab167b0c2980e307349e8f72c63087a7c477f0c78ab35346836"
+      "stock": "AMZN",
+      "headline": "Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn",
+      "url": "https://finnhub.io/api/news?id=42b277df7612ced2ae7aab5f87b80ceee91b0142d59a12e13d02afed14d91139"
     },
     {
-      "stock": "TSLA",
-      "headline": "Tesla reportedly suffers a setback in its ambitious AI plans",
-      "url": "https://finnhub.io/api/news?id=f141e7ae07304d4c8c9912099e35ed1bcd401ddc5a6a5666aa87db85c62db1cd"
-    },
-    {
-      "stock": "AMPX",
-      "headline": "Here is Why Billionaires are Piling on Amprius Technologies (AMPX)",
-      "url": "https://finnhub.io/api/news?id=4a6742ee3d38db6632f06443a504e39bc7f7b03ad8ca7facc42e49a362c35f82"
+      "stock": "COHR",
+      "headline": "Short Sellers Doubt Coherent’s (COHR) Spending Spree. Will AI Optics Demand Pay Off?",
+      "url": "https://finnhub.io/api/news?id=c5e2b576e67682228b610075c58133dfa86ee2a0ec5dea90ec38e6ca8ae6ba4d"
     },
     {
       "stock": "ARM",
-      "headline": "AWS CEO: Meta’s Muse Runs on “Tens of Millions of Graviton Cores.” Amazon Wins Either Way",
-      "url": "https://finnhub.io/api/news?id=eb663b9dabdb9aaf9a0615970fab2d8e67c448e34072d54a25573b74e6b8d99b"
-    },
-    {
-      "stock": "HON",
-      "headline": "3 Dividend Growth Stocks That Could Save Roth IRA Investors Over $16,000 in Taxes Over 20 Years",
-      "url": "https://finnhub.io/api/news?id=2a91512a0ca56ef604a5145518c9682253586e85613931ffc2c514100fb955c0"
-    },
-    {
-      "stock": "IONQ",
-      "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
-      "url": "https://finnhub.io/api/news?id=fa012df42e71768bb8f03417ec2ca80b397aa410d157b596a05414e134e40d11"
+      "headline": "3 AI Stocks With Revenue Growth Over 14%",
+      "url": "https://finnhub.io/api/news?id=59533403fd13dfa68b63b5dd4ded12bea880f50718f1e506bbda35a0ec3903c1"
     },
     {
       "stock": "UBER",
-      "headline": "Target and Uber Both Have Bull Cases. Here's Which Stock I Prefer.",
-      "url": "https://finnhub.io/api/news?id=f295be8c4ca11c2ec360a011889ab4452f19a31c78979fd37ed5dfe31a3dbb17"
+      "headline": "Sally Beauty teams with Uber for value-focused holiday campaign",
+      "url": "https://finnhub.io/api/news?id=33422dbb7c43b3e91ead7b4d20eecf86d44f11e09dff20ee5bb71ea50e65713d"
+    },
+    {
+      "stock": "AAOI",
+      "headline": "Lumentum Soars 6% With Marvell as Chip Rally and STMicro’s Photonics Deal Lift AI Optics",
+      "url": "https://finnhub.io/api/news?id=01ccc85c459642a7dd704e594201838990822308083b3d117ae7fb1023ecde71"
     },
     {
       "stock": "DE",
-      "headline": "Deere Share Price Gains 39% YTD: Buy, Sell or Hold the Stock?",
-      "url": "https://finnhub.io/api/news?id=af09b143899bc90c459e8614c80c60fb483bf9e010766276b16b0a3830bb9bd4"
+      "headline": "Deere & Company Declares Increased Quarterly Dividend of $1.70 per Share",
+      "url": "https://finnhub.io/api/news?id=eb058cc5eb764de57e5f95bb9e13870b843ebccbc05b5f81599a2dc400e1b9cb"
+    },
+    {
+      "stock": "OMEX",
+      "headline": "Odyssey Marine Exploration Stockholders Approve Merger with American Ocean Minerals Corporation",
+      "url": "https://finnhub.io/api/news?id=3b055494f8ada99b1284d3219d66ab31f45a4ea2965bbae2dc4add07820ba325"
+    },
+    {
+      "stock": "IBM",
+      "headline": "IBM Shares Rip As Tech Giants Back Post-Quantum Security Acceleration: Analyst Calls It A ‘Real Moment For IBM’",
+      "url": "https://finnhub.io/api/news?id=75a3c9678c0639a99340db30b6c6d9a7a047788897092d046fd8e7b43677f862"
     },
     {
       "stock": "QBTS",
-      "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
-      "url": "https://finnhub.io/api/news?id=fa012df42e71768bb8f03417ec2ca80b397aa410d157b596a05414e134e40d11"
+      "headline": "Stock Market Today, Dec. 3: Rigetti Computing Jumps as AI Security Warnings Boost Quantum Encryption Interest",
+      "url": "https://finnhub.io/api/news?id=0dd23795a7ce3fafb7c3e18777487a33d3bdc66eef510031ccac04c8e6c8c696"
     },
     {
       "stock": "GOOGL",
-      "headline": "Cybersecurity stocks pop on new encryption warnings",
-      "url": "https://finnhub.io/api/news?id=f0ade44fc7f6cfa362444ce6ea2b7803d5493376f945c58754284d2023eac77c"
+      "headline": "WULF Stock Slumps 4% Overnight: Anthropic Partner TeraWulf Reportedly Looks To Raise $5B In Bonds",
+      "url": "https://finnhub.io/api/news?id=170e044f725af7aedd52f66c82351565a6d276fdb7d55bb10ea5a802b190c63e"
+    },
+    {
+      "stock": "TEAM",
+      "headline": "DX Launches Agent Effectiveness to Optimize AI-Assisted Software Development",
+      "url": "https://finnhub.io/api/news?id=7e6a266cbf546e80ab739d334513271196d06b17fc771e05687e0c0073bf6d60"
     }
   ]
 }
