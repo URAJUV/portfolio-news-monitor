@@ -40,6 +40,51 @@
       "stock": "QBTS",
       "headline": "Quantum stocks' big week runs into an OpenAI rumor — which is still bad for bitcoin",
       "url": "https://finnhub.io/api/news?id=32aa25ab55b6196c3d2aaef75b0db141e99635d01e1ead604420348cb2f22fb5"
+    },
+    {
+      "stock": "MU",
+      "headline": "Micron and Sandisk Can't Make AI Memory Chips Without This Equipment Company. Here's Why Its Stock Could Soar.",
+      "url": "https://finnhub.io/api/news?id=9a59a83f130aecfd6a01f12004afcc2d79f67a839e7c833e15238e430a49d8a2"
+    },
+    {
+      "stock": "COHR",
+      "headline": "S&P 500 Top Movers: Gainers and Losers in Today's US Session",
+      "url": "https://finnhub.io/api/news?id=3d8baa1b0b9e176883644f634e0e68927aecabd1f707dbfa00c7bf99c5bacc75"
+    },
+    {
+      "stock": "HON",
+      "headline": "1 Millionaire-Maker Quantum Computing Stock to Buy and Hold for the Next Decade",
+      "url": "https://finnhub.io/api/news?id=b0cd64728cf6c9650ee2a36aa7f4d7a55af236181d83a489bc6519923b99278a"
+    },
+    {
+      "stock": "UBER",
+      "headline": "Delivery Hero (XTRA:DHER) Stock May Be 37% Below Fair Value As Takeover Deal Nears 2027 Close",
+      "url": "https://finnhub.io/api/news?id=1b700fd60529efbe809a273ef0bcc211f1d1f8ea82e7be95389de7095c6ee662"
+    },
+    {
+      "stock": "IBM",
+      "headline": "Warren Buffett Said ‘I Was Wrong’ About IBM and Sold Every Share. A 72-Year-Old Who Kept Her 1,000 Shares Just Watched Them Jump 9% in a Day, and She Has Collected $85,000 in Dividends",
+      "url": "https://finnhub.io/api/news?id=1b717d2ecbf7e814e61e4ed19f2ded7865577964e8c86b29cb2ae27077e65b09"
+    },
+    {
+      "stock": "QBTS",
+      "headline": "Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor",
+      "url": "https://finnhub.io/api/news?id=fb27024b613c6d4d66781e3c3bbfef57fb9296418854f5a1b2ad620bed5a00c7"
+    },
+    {
+      "stock": "U",
+      "headline": "Qualcomm downgraded, Rivian upgraded: Wall Street's top analyst calls",
+      "url": "https://finnhub.io/api/news?id=e73548ee05d3edc3a1a07177b5271c3768a983d18ac7b20a7fe693a3d77147f9"
+    },
+    {
+      "stock": "TEAM",
+      "headline": "ServiceNow Trades at 19x Forward Earnings, Near Its Lowest Since at Least 2014. Its 5-Year Average Is 51x",
+      "url": "https://finnhub.io/api/news?id=f0f2b2260cbeb58cf176930cd69d97ce24276807ae28115d9b79856fbb673f7a"
+    },
+    {
+      "stock": "RDDT",
+      "headline": "Musk Says “Data Starvation Will Be the Training Challenge Next Year.” That’s Good News for Reddit",
+      "url": "https://finnhub.io/api/news?id=ecbf5616d87a78a52ff682f546fea634d89ceeb3cd86168a087f321dadc79da8"
     }
   ]
 }
