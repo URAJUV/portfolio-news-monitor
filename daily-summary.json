@@ -40,6 +40,46 @@
       "stock": "RDDT",
       "headline": "Reddit, Elon Musk’s X Received Social Security Numbers, Other Sensitive Applicant Data From US Banks: Report",
       "url": "https://finnhub.io/api/news?id=09ad8c0adf42edf0da0a8b3edb154b60dc6e07cdc7bb51ec866fe188ccefe960"
+    },
+    {
+      "stock": "MU",
+      "headline": "MU, SNDK Valuations Sink As Analysts Bet On Memory Bust — Beth Kindig Explains Why Wall Street Could Be Wrong",
+      "url": "https://finnhub.io/api/news?id=9e9543dcc16ec30daa6bcada2883187ac7aecca73aa244c714d34c9945c54853"
+    },
+    {
+      "stock": "CRWD",
+      "headline": "Palo Alto Jumped 14% as Cybersecurity Stocks Rallied. Fundamentals Don’t Fully Justify the Rally.",
+      "url": "https://finnhub.io/api/news?id=298b325c8a63838e58a8c3a4daab1e7b17eb59fc104b069e41dbc4632f2e9281"
+    },
+    {
+      "stock": "SNPS",
+      "headline": "Cadence Design Systems Sees AI Chip R&D Fueling Growth, Even if Data Center Spending Slows",
+      "url": "https://finnhub.io/api/news?id=df5ae49f55acbb70bd0b7dea3305d8c39748cc5669bfb3a4093f68a2eced553d"
+    },
+    {
+      "stock": "TSLA",
+      "headline": "SpaceX and Tesla Are Closing In on a Merger. Should You Buy SpaceX Stock Before They Do?",
+      "url": "https://finnhub.io/api/news?id=a7d9d3689e24b825dec91deda5e74dc1aa55cb55be75a416c105faf4923de57e"
+    },
+    {
+      "stock": "UBER",
+      "headline": "Musk Wants a Cybercab “Every 5 Seconds.” Around the Clock, That’s 6.3 Million a Year",
+      "url": "https://finnhub.io/api/news?id=e95ba9a7d3ec7b1d5914172c757026a8e5746db3be7b6e38289590bfdb7bc5f2"
+    },
+    {
+      "stock": "IBM",
+      "headline": "Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
+      "url": "https://finnhub.io/api/news?id=aaf8429972ddf6c90b52dd1c4d179c56ce4bb79409b6333ed4926ee51657b47c"
+    },
+    {
+      "stock": "QBTS",
+      "headline": "D-Wave Stock Jumped on AI Encryption Fears. Here's Why I'm Not Buying.",
+      "url": "https://finnhub.io/api/news?id=ed2ee3a34153e76ee7bd6d3ab55d0a9427ba4e6d17bec5931f204d41edbdb754"
+    },
+    {
+      "stock": "GOOGL",
+      "headline": "Musk Wants a Cybercab “Every 5 Seconds.” Around the Clock, That’s 6.3 Million a Year",
+      "url": "https://finnhub.io/api/news?id=e95ba9a7d3ec7b1d5914172c757026a8e5746db3be7b6e38289590bfdb7bc5f2"
     }
   ]
 }
