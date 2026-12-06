@@ -1,150 +1,45 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "items": [
     {
-      "stock": "MU",
-      "headline": "Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. Here’s the Better Buy.",
-      "url": "https://finnhub.io/api/news?id=b827280c035f05446c5f53253bd94760c0c174d3320a3a833b4beaf70f5dc9b9"
-    },
-    {
       "stock": "TSM",
-      "headline": "ASML Holding (ENXTAM:ASML) Machine Delay Slows A Major Customer’s AI Chip Ramp",
-      "url": "https://finnhub.io/api/news?id=a213c38d12b81639f64f36dd8baefe84eae7e1ca16ab9a4769c3b19f36c19a1d"
-    },
-    {
-      "stock": "COHR",
-      "headline": "Nvidia, Microsoft, Oracle, CoreWeave, Anthropic, and More Stocks That Explain Today’s Market",
-      "url": "https://finnhub.io/api/news?id=9999b1b3f4694f28b537ae6fd5dd2ded60b5b7edeb893b1789552e7b1515cde3"
-    },
-    {
-      "stock": "SNPS",
-      "headline": "Can Corsair Turn Its NVIDIA Collaboration Into Enterprise Growth Now?",
-      "url": "https://finnhub.io/api/news?id=8c0f8d71b71c8f8a559fe2379061c1dfb678a69c0b522f73554a3ddf30273128"
-    },
-    {
-      "stock": "ARM",
-      "headline": "Nvidia Stock (NVDA) Dives over 7% Despite Praise from Goldman Sachs",
-      "url": "https://finnhub.io/api/news?id=33576907d4838ddaf8218c6c647ad317f4a3a7b4ecf59f4d6c20a2ea12fd7e68"
-    },
-    {
-      "stock": "IONQ",
-      "headline": "Quantum stocks' big week runs into an OpenAI rumor — which is still bad for bitcoin",
-      "url": "https://finnhub.io/api/news?id=32aa25ab55b6196c3d2aaef75b0db141e99635d01e1ead604420348cb2f22fb5"
-    },
-    {
-      "stock": "DPRO",
-      "headline": "Ondas Integrates AI Into BRO Platform: A Step Toward Smarter Defense?",
-      "url": "https://finnhub.io/api/news?id=f8d1f82f79739608ed72d655e1c4748a71ebfd50b8acc587fce042f066d42434"
-    },
-    {
-      "stock": "QBTS",
-      "headline": "Quantum stocks' big week runs into an OpenAI rumor — which is still bad for bitcoin",
-      "url": "https://finnhub.io/api/news?id=32aa25ab55b6196c3d2aaef75b0db141e99635d01e1ead604420348cb2f22fb5"
-    },
-    {
-      "stock": "MU",
-      "headline": "Micron and Sandisk Can't Make AI Memory Chips Without This Equipment Company. Here's Why Its Stock Could Soar.",
-      "url": "https://finnhub.io/api/news?id=9a59a83f130aecfd6a01f12004afcc2d79f67a839e7c833e15238e430a49d8a2"
-    },
-    {
-      "stock": "COHR",
-      "headline": "S&P 500 Top Movers: Gainers and Losers in Today's US Session",
-      "url": "https://finnhub.io/api/news?id=3d8baa1b0b9e176883644f634e0e68927aecabd1f707dbfa00c7bf99c5bacc75"
-    },
-    {
-      "stock": "HON",
-      "headline": "1 Millionaire-Maker Quantum Computing Stock to Buy and Hold for the Next Decade",
-      "url": "https://finnhub.io/api/news?id=b0cd64728cf6c9650ee2a36aa7f4d7a55af236181d83a489bc6519923b99278a"
-    },
-    {
-      "stock": "UBER",
-      "headline": "Delivery Hero (XTRA:DHER) Stock May Be 37% Below Fair Value As Takeover Deal Nears 2027 Close",
-      "url": "https://finnhub.io/api/news?id=1b700fd60529efbe809a273ef0bcc211f1d1f8ea82e7be95389de7095c6ee662"
-    },
-    {
-      "stock": "IBM",
-      "headline": "Warren Buffett Said ‘I Was Wrong’ About IBM and Sold Every Share. A 72-Year-Old Who Kept Her 1,000 Shares Just Watched Them Jump 9% in a Day, and She Has Collected $85,000 in Dividends",
-      "url": "https://finnhub.io/api/news?id=1b717d2ecbf7e814e61e4ed19f2ded7865577964e8c86b29cb2ae27077e65b09"
-    },
-    {
-      "stock": "QBTS",
-      "headline": "Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor",
-      "url": "https://finnhub.io/api/news?id=fb27024b613c6d4d66781e3c3bbfef57fb9296418854f5a1b2ad620bed5a00c7"
-    },
-    {
-      "stock": "U",
-      "headline": "Qualcomm downgraded, Rivian upgraded: Wall Street's top analyst calls",
-      "url": "https://finnhub.io/api/news?id=e73548ee05d3edc3a1a07177b5271c3768a983d18ac7b20a7fe693a3d77147f9"
-    },
-    {
-      "stock": "TEAM",
-      "headline": "ServiceNow Trades at 19x Forward Earnings, Near Its Lowest Since at Least 2014. Its 5-Year Average Is 51x",
-      "url": "https://finnhub.io/api/news?id=f0f2b2260cbeb58cf176930cd69d97ce24276807ae28115d9b79856fbb673f7a"
-    },
-    {
-      "stock": "RDDT",
-      "headline": "Musk Says “Data Starvation Will Be the Training Challenge Next Year.” That’s Good News for Reddit",
-      "url": "https://finnhub.io/api/news?id=ecbf5616d87a78a52ff682f546fea634d89ceeb3cd86168a087f321dadc79da8"
-    },
-    {
-      "stock": "MU",
-      "headline": "Billionaire David Tepper’s Appaloosa Has Nearly 42% of Its $7.6 Billion Stock Portfolio in Just 3 Stocks",
-      "url": "https://finnhub.io/api/news?id=c85e3428f9a165ace4d0a896932ac3470167d06ec3d652770f4f1d056fe1fa20"
+      "headline": "Lam Research Is Down 11% in a Month. TSMC’s CEO Tells Customers “I Don’t Have Any More Wafers to Share”",
+      "url": "https://finnhub.io/api/news?id=182b4f74b370ad07add46399b406fb6e3fceb27287a27d3c6bda45964e817430"
     },
     {
       "stock": "CRWD",
-      "headline": "Priced for Perfection: 5 High-Flying Stocks That Can’t Risk an Earnings Miss",
-      "url": "https://finnhub.io/api/news?id=00357dfb41f8805c29ae235192f61858ba10ea06afb8af0544ef8b70bd346536"
+      "headline": "CrowdStrike (CRWD) Lands Federal AI Security Role After Endpoint Leader Recognition",
+      "url": "https://finnhub.io/api/news?id=87a4427308ab799d9be97b8eaf4ff462c5f9caf49b1545bf25308f09eea1e879"
     },
     {
-      "stock": "TSLA",
-      "headline": "Priced for Perfection: 5 High-Flying Stocks That Can’t Risk an Earnings Miss",
-      "url": "https://finnhub.io/api/news?id=00357dfb41f8805c29ae235192f61858ba10ea06afb8af0544ef8b70bd346536"
+      "stock": "COHR",
+      "headline": "Jim Cramer Calls Marvell’s Lumentum Deal “One of the Worst Deals I’ve Ever Seen.” Marvell’s Own Projections Explain Why",
+      "url": "https://finnhub.io/api/news?id=e98c61021d86733c5f02c3ce37f483d28fa403edb8107047b15648dd3466f961"
     },
     {
       "stock": "ARM",
-      "headline": "Arm Is the Real Loser in OpenAI’s Revenue Stall. SoftBank Has Pledged 72% of Arm",
-      "url": "https://finnhub.io/api/news?id=2eee621730be7c8c4112eee7d3c7e742f3cfa517e5b0fd1b8abb3c7da68a5bef"
+      "headline": "Arm Holdings (ARM) Draws Fresh SoftBank Scrutiny After AI Revenue Miss",
+      "url": "https://finnhub.io/api/news?id=dfee2cac19b74550128cfa30af84d88dfd7afd2186cb4a7a3f2a8ef7b15b4122"
     },
     {
       "stock": "HON",
-      "headline": "Is Honeywell As Cheap As It Looks Against Peers?",
-      "url": "https://finnhub.io/api/news?id=ad388fe396440f96e926f1d2dd5a47d940ecb8bdbb6d7c2ee4ab03e2419b603e"
+      "headline": "Is Honeywell Stock Really A Bargain Versus Its Rivals?",
+      "url": "https://finnhub.io/api/news?id=97f3a18d0c18c25d9f8b2ceed770df04a5f035d37242f0d9728d4de6e7e9b382"
     },
     {
-      "stock": "IONQ",
-      "headline": "Reported Earlier, IonQ Selected For UK's ProQure Quantum Computing Program, Secures £12.9M Contract To Build 256-Qubit System",
-      "url": "https://finnhub.io/api/news?id=1e9b177e17d9f78b0a73ac8a7d6a4111607555bfb918bc1d9a652251f6e8b3b8"
-    },
-    {
-      "stock": "UBER",
-      "headline": "Could Walmart, Uber and Airlines Be Using Your Personal Data To Charge You More? The FTC Wants Answers",
-      "url": "https://finnhub.io/api/news?id=932c793af67fee170a0ce2d7cf0bb06dcf965dec2c98f03f68c65c7464ce1d5f"
-    },
-    {
-      "stock": "AAOI",
-      "headline": "After Marvell’s $80B Lumentum Bet, STMicroelectronics Snaps Up Photonics Startup: AAOI, COHR, LITE Gain Overnight",
-      "url": "https://finnhub.io/api/news?id=a33a29a2d37fcddb60156eb135edab666df3c2762102db87435c4f588a11803b"
-    },
-    {
-      "stock": "ADSK",
-      "headline": "Autodesk CFO Sees Strong Renewals Supporting Growth, Warns Against Reading Into Q4 Billings",
-      "url": "https://finnhub.io/api/news?id=7ff6b8c625492c026d880592e7702ecce8f332d2bc24f2cea40b62e720824ab0"
-    },
-    {
-      "stock": "GOOGL",
-      "headline": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
-      "url": "https://finnhub.io/api/news?id=5cdcc22c78b3899b7d267b9e8a8035ca00453c2b0b580796aaec06a6da5b93cb"
+      "stock": "QBTS",
+      "headline": "Quantum Computing Stocks Investors Are Watching As Post Quantum Security Takes Center Stage",
+      "url": "https://finnhub.io/api/news?id=be93505d73bc3e320bc11435babe63360a3c61ce6b296af215b5d62616d6d184"
     },
     {
       "stock": "TEAM",
-      "headline": "Trading Halt: Halt status updated at 9:40:00 AM ET: Quotation Resumption: New Issue Available",
-      "url": "https://finnhub.io/api/news?id=95203294d6d147ea2df7d4fb90de62fc4412b9f2049b0e8ffbe3b5627c63dc7e"
+      "headline": "Should Salesforce Stock Be in Your Portfolio Post Solid Q3 Earnings?",
+      "url": "https://finnhub.io/api/news?id=6c459d4853387615ef765ad4638701489bb987b87d7f91cd28dca77c594c1ea6"
     },
     {
       "stock": "RDDT",
-      "headline": "Reddit Is Down 63% on “AI Search-Traffic Panic.” Is 12x Forward Earnings Too Cheap for 53% Growth?",
-      "url": "https://finnhub.io/api/news?id=9162699e87d4d77eeb9e7dc4540d887eac8442d91ff0a5667de9859282d24f04"
+      "headline": "Reddit, Elon Musk’s X Received Social Security Numbers, Other Sensitive Applicant Data From US Banks: Report",
+      "url": "https://finnhub.io/api/news?id=09ad8c0adf42edf0da0a8b3edb154b60dc6e07cdc7bb51ec866fe188ccefe960"
     }
   ]
 }
