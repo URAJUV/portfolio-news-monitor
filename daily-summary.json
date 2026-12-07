@@ -20,6 +20,36 @@
       "stock": "NFLX",
       "headline": "Disney Suspended Its Dividend in 2020. Now It’s Raising the Payout by 33%",
       "url": "https://finnhub.io/api/news?id=8d08b41abc1952fc4771fef7d9392acde983440454b7e3c2e4c2f561ad972fd9"
+    },
+    {
+      "stock": "MU",
+      "headline": "AI Chips Today - AMD Faces Legal Scrutiny Amid Alleged Misconduct and Market Decline",
+      "url": "https://finnhub.io/api/news?id=0d4da7c74bba70d433aff216d88770dc40fa95413c2448e9e1bb2da75e205943"
+    },
+    {
+      "stock": "TSM",
+      "headline": "SCHD-Inspired 4-Factor Dividend Growth Strategy Selections For December 2026",
+      "url": "https://finnhub.io/api/news?id=73c450709ead724a6ba6a994efc3b84e6c0e33bb02207b833b96037640135682"
+    },
+    {
+      "stock": "CRWD",
+      "headline": "BE Stock Dips After Outperforming PANW, CRWD, SNDK, MU Last Week — Morningstar Sees 52% Downside But Retail Says ‘Buy’ The Dip",
+      "url": "https://finnhub.io/api/news?id=8c25e3002b8fce6cac89c590f0c7fdfd680d23787825959f6c3d08f503efbfb1"
+    },
+    {
+      "stock": "SNPS",
+      "headline": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
+      "url": "https://finnhub.io/api/news?id=0ef334a25c393e4e90daf02b6442274199aeb8efdb38332a3061c7c259edb740"
+    },
+    {
+      "stock": "IBM",
+      "headline": "Palantir vs. IBM: Here's the AI Software Stock I Think Is Better Set Up for 2027",
+      "url": "https://finnhub.io/api/news?id=551ec1b321f7639ee01fa62ced80caf3d04d6a16f5a398b6d118b26487066205"
+    },
+    {
+      "stock": "NFLX",
+      "headline": "The Undervalued Side Of AI Is Being Missed",
+      "url": "https://finnhub.io/api/news?id=65c4b5adaf4a080d7a9ef10b851665d9daa8840bcf42c96bb8154fb376ce5730"
     }
   ]
 }
