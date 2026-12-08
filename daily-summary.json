@@ -1,55 +1,65 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "items": [
     {
-      "stock": "CRWD",
-      "headline": "CRWD Stock Alert: The Cybersecurity Rally Isn’t Over. It’s Just Getting Started.",
-      "url": "https://finnhub.io/api/news?id=50525893e158fd5c457b54120ed803af3fc101867dfa41dc153c400289792ca0"
-    },
-    {
-      "stock": "TSLA",
-      "headline": "‘90% safety company’: Flying car CEO touts $1B in pre-orders and weighs in on Tesla’s Roadster",
-      "url": "https://finnhub.io/api/news?id=e35719264b7376080731ec6e20779ff8617bb73366c6ef1efa79a2768563f95c"
-    },
-    {
-      "stock": "SONY",
-      "headline": "‘Hunger Games’ Tops the Box Office Again as Hollywood Closes In on $10 Billion Record",
-      "url": "https://finnhub.io/api/news?id=8a275dbc44344b22729c0407899e42c8f4da0cb0ce5cbf2f8df71fa31c77b0e9"
-    },
-    {
-      "stock": "NFLX",
-      "headline": "Disney Suspended Its Dividend in 2020. Now It’s Raising the Payout by 33%",
-      "url": "https://finnhub.io/api/news?id=8d08b41abc1952fc4771fef7d9392acde983440454b7e3c2e4c2f561ad972fd9"
-    },
-    {
       "stock": "MU",
-      "headline": "AI Chips Today - AMD Faces Legal Scrutiny Amid Alleged Misconduct and Market Decline",
-      "url": "https://finnhub.io/api/news?id=0d4da7c74bba70d433aff216d88770dc40fa95413c2448e9e1bb2da75e205943"
+      "headline": "Micron Stock And Korean AI Chip Leaders Linked To Premium Memory Demand",
+      "url": "https://finnhub.io/api/news?id=c66589162c8e3bb625f6af4473c81962ad649d885a939122210625cef1ade46f"
     },
     {
       "stock": "TSM",
-      "headline": "SCHD-Inspired 4-Factor Dividend Growth Strategy Selections For December 2026",
-      "url": "https://finnhub.io/api/news?id=73c450709ead724a6ba6a994efc3b84e6c0e33bb02207b833b96037640135682"
+      "headline": "Citi Just Cut Its Nvidia Target to $190 From $240. It Still Sees 45% Upside",
+      "url": "https://finnhub.io/api/news?id=1bcd464b0bfebaa3ec6b5eda6fc96a06a962eeb6eef02647b43f58de98265f9a"
     },
     {
-      "stock": "CRWD",
-      "headline": "BE Stock Dips After Outperforming PANW, CRWD, SNDK, MU Last Week — Morningstar Sees 52% Downside But Retail Says ‘Buy’ The Dip",
-      "url": "https://finnhub.io/api/news?id=8c25e3002b8fce6cac89c590f0c7fdfd680d23787825959f6c3d08f503efbfb1"
+      "stock": "AMZN",
+      "headline": "Amazon favored to build UK’s biggest data center in Teesside- ITV",
+      "url": "https://finnhub.io/api/news?id=dfeed7dbd411d69ea0807dd9823e88c90c6f164118e3cc043140b34e660ac951"
+    },
+    {
+      "stock": "COHR",
+      "headline": "A 65-Year-Old Who Bought 1,000 Applied Optoelectronics Shares at $5 Five Years Ago Just Watched the AI Selloff Send It Down 9%. Here’s What’s Left of His $34,000 Gain",
+      "url": "https://finnhub.io/api/news?id=68227d667027f14abe01fa453243a9bc5da4e7a5b47e79fa3137485837c5dc53"
     },
     {
       "stock": "SNPS",
-      "headline": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
-      "url": "https://finnhub.io/api/news?id=0ef334a25c393e4e90daf02b6442274199aeb8efdb38332a3061c7c259edb740"
+      "headline": "Key earnings reports to watch this week: Broadcom, Adobe and more",
+      "url": "https://finnhub.io/api/news?id=4dc5889645c38f9009a8a68aa0e2026f0855550140710ae862d44cc32ff86d38"
     },
     {
-      "stock": "IBM",
-      "headline": "Palantir vs. IBM: Here's the AI Software Stock I Think Is Better Set Up for 2027",
-      "url": "https://finnhub.io/api/news?id=551ec1b321f7639ee01fa62ced80caf3d04d6a16f5a398b6d118b26487066205"
+      "stock": "TSLA",
+      "headline": "Musk Pitches Tesla Owners Renting Out Their Cars Like “Uber and Airbnb.” Hertz Should Pay Attention",
+      "url": "https://finnhub.io/api/news?id=22ea5a77c6790a2951f5280b912c1af76c0a4aa7e7268f3f7de51a9938808e64"
+    },
+    {
+      "stock": "HALO",
+      "headline": "Halozyme Announces Global Collaboration and License Agreement with AbbVie to Develop Subcutaneous Formulations for Multiple Immunology Targets Using its ENHANZE® Technology",
+      "url": "https://finnhub.io/api/news?id=d3776de2fa751cf0580900d06ce46a65d869d930c743da1e3bd5397f52a8a34d"
+    },
+    {
+      "stock": "UBER",
+      "headline": "Musk Pitches Tesla Owners Renting Out Their Cars Like “Uber and Airbnb.” Hertz Should Pay Attention",
+      "url": "https://finnhub.io/api/news?id=22ea5a77c6790a2951f5280b912c1af76c0a4aa7e7268f3f7de51a9938808e64"
+    },
+    {
+      "stock": "AAOI",
+      "headline": "A 65-Year-Old Who Bought 1,000 Applied Optoelectronics Shares at $5 Five Years Ago Just Watched the AI Selloff Send It Down 9%. Here’s What’s Left of His $34,000 Gain",
+      "url": "https://finnhub.io/api/news?id=68227d667027f14abe01fa453243a9bc5da4e7a5b47e79fa3137485837c5dc53"
+    },
+    {
+      "stock": "GOOGL",
+      "headline": "The Most Powerful AI Models Are Now Free for Gen Z Jobseekers on dearCC",
+      "url": "https://finnhub.io/api/news?id=a34e1beae670417a43d8ac40c4a29e537f916a974b7177159ce498088bc71e12"
+    },
+    {
+      "stock": "TEAM",
+      "headline": "Sonera Raises $126 Million from Silversmith to Lead Compliant Outbound Engagement in the AI Era",
+      "url": "https://finnhub.io/api/news?id=5aad54085a5f66204cb78a98eed9e13162ac7b672819b9289e7622e1cf59f5b5"
     },
     {
       "stock": "NFLX",
-      "headline": "The Undervalued Side Of AI Is Being Missed",
-      "url": "https://finnhub.io/api/news?id=65c4b5adaf4a080d7a9ef10b851665d9daa8840bcf42c96bb8154fb376ce5730"
+      "headline": "Netflix CEO Reaffirms TV-First Strategy Even As It Prepares For Narnia, Charlie Vs. The Chocolate Factory Theatrical Releases",
+      "url": "https://finnhub.io/api/news?id=f7a542150659e21e94397c413508851f9992b28ce07626d73b6853817b715b1e"
     }
   ]
 }
