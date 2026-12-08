@@ -60,6 +60,61 @@
       "stock": "NFLX",
       "headline": "Netflix CEO Reaffirms TV-First Strategy Even As It Prepares For Narnia, Charlie Vs. The Chocolate Factory Theatrical Releases",
       "url": "https://finnhub.io/api/news?id=f7a542150659e21e94397c413508851f9992b28ce07626d73b6853817b715b1e"
+    },
+    {
+      "stock": "MU",
+      "headline": "It could be time for Wall Street to move on from the AI trade",
+      "url": "https://finnhub.io/api/news?id=4707a427739a06e79a3b007cf5b78311b4601f86739ad4f29c32e2f69ff0d82a"
+    },
+    {
+      "stock": "CRWD",
+      "headline": "SailPoint stock jumps after earnings, lifting cybersecurity stocks as valuations come under fire",
+      "url": "https://finnhub.io/api/news?id=2b65a98304b5cd816e8e5f6324273841e9270be44ecc6c69cd6cb77bf6918575"
+    },
+    {
+      "stock": "TSLA",
+      "headline": "Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock.",
+      "url": "https://finnhub.io/api/news?id=c4398d1201b5db7f62a78ea8ab175cf53a28ce674a0cfcf2bd074f11fe091ed0"
+    },
+    {
+      "stock": "ARM",
+      "headline": "Arm Dropped 10% in a Week as Hunterbrook Claims SoftBank Is “Propping Up” Arm. Time to Sell, or Load Up?",
+      "url": "https://finnhub.io/api/news?id=c33e16cc6c268eab9d2bc135c70f82f05ff10d15abe53be2fd246a8a02b55711"
+    },
+    {
+      "stock": "HON",
+      "headline": "“Building-Tech” Orders Are Booming. What Happens If Data Centers Slow Down?",
+      "url": "https://finnhub.io/api/news?id=72f558c4b041121dfdce73112975531e912a4d284df2cfd96be409ec116c1dff"
+    },
+    {
+      "stock": "HALO",
+      "headline": "HALO Inks ENHANZE Licensing Deal With ABBV for Immunology Targets",
+      "url": "https://finnhub.io/api/news?id=eaee1f1f2ffbe385bb32b13effd2a57fe1df00d89b428d0d0281180435f7be22"
+    },
+    {
+      "stock": "SONY",
+      "headline": "New York Times Makes $330 Million Hollywood Play With Letterboxd Acquisition",
+      "url": "https://finnhub.io/api/news?id=63208c1a2a07c285865cd56a7d72d49c9ed928a36f411f838f55b4eb86a43039"
+    },
+    {
+      "stock": "UBER",
+      "headline": "Qorvo downgraded, Ulta Beauty upgraded: Wall Street's top analyst calls",
+      "url": "https://finnhub.io/api/news?id=c854be8b19ebb875ef91eb7098e80a5dafa099788e352d98160ac41aeb045d16"
+    },
+    {
+      "stock": "AAOI",
+      "headline": "Applied Optoelectronics: Why I'm Considering Buying Again (Rating Downgrade)",
+      "url": "https://finnhub.io/api/news?id=f5973b97a0c1786e8cabeca8f74db5525c9295c82f5509b887ae853052b72740"
+    },
+    {
+      "stock": "DE",
+      "headline": "This Industrial Stock Just Raised Its Dividend by Nearly 5%",
+      "url": "https://finnhub.io/api/news?id=315cd86a1fcea031f3f7be85b5e11ede270d4c6b2204688020761c865e4f00d8"
+    },
+    {
+      "stock": "IBM",
+      "headline": "ReSource Pro Appoints James Francis as Enterprise Sales Leader to Expand Enterprise Client Partnerships",
+      "url": "https://finnhub.io/api/news?id=66b598197945e7eef6ff25683d520c541d27e56876e325dc8418cf01f3822d3a"
     }
   ]
 }
