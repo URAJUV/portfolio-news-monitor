@@ -1,120 +1,55 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "items": [
     {
-      "stock": "MU",
-      "headline": "Micron Stock And Korean AI Chip Leaders Linked To Premium Memory Demand",
-      "url": "https://finnhub.io/api/news?id=c66589162c8e3bb625f6af4473c81962ad649d885a939122210625cef1ade46f"
-    },
-    {
       "stock": "TSM",
-      "headline": "Citi Just Cut Its Nvidia Target to $190 From $240. It Still Sees 45% Upside",
-      "url": "https://finnhub.io/api/news?id=1bcd464b0bfebaa3ec6b5eda6fc96a06a962eeb6eef02647b43f58de98265f9a"
-    },
-    {
-      "stock": "AMZN",
-      "headline": "Amazon favored to build UK’s biggest data center in Teesside- ITV",
-      "url": "https://finnhub.io/api/news?id=dfeed7dbd411d69ea0807dd9823e88c90c6f164118e3cc043140b34e660ac951"
-    },
-    {
-      "stock": "COHR",
-      "headline": "A 65-Year-Old Who Bought 1,000 Applied Optoelectronics Shares at $5 Five Years Ago Just Watched the AI Selloff Send It Down 9%. Here’s What’s Left of His $34,000 Gain",
-      "url": "https://finnhub.io/api/news?id=68227d667027f14abe01fa453243a9bc5da4e7a5b47e79fa3137485837c5dc53"
-    },
-    {
-      "stock": "SNPS",
-      "headline": "Key earnings reports to watch this week: Broadcom, Adobe and more",
-      "url": "https://finnhub.io/api/news?id=4dc5889645c38f9009a8a68aa0e2026f0855550140710ae862d44cc32ff86d38"
-    },
-    {
-      "stock": "TSLA",
-      "headline": "Musk Pitches Tesla Owners Renting Out Their Cars Like “Uber and Airbnb.” Hertz Should Pay Attention",
-      "url": "https://finnhub.io/api/news?id=22ea5a77c6790a2951f5280b912c1af76c0a4aa7e7268f3f7de51a9938808e64"
-    },
-    {
-      "stock": "HALO",
-      "headline": "Halozyme Announces Global Collaboration and License Agreement with AbbVie to Develop Subcutaneous Formulations for Multiple Immunology Targets Using its ENHANZE® Technology",
-      "url": "https://finnhub.io/api/news?id=d3776de2fa751cf0580900d06ce46a65d869d930c743da1e3bd5397f52a8a34d"
-    },
-    {
-      "stock": "UBER",
-      "headline": "Musk Pitches Tesla Owners Renting Out Their Cars Like “Uber and Airbnb.” Hertz Should Pay Attention",
-      "url": "https://finnhub.io/api/news?id=22ea5a77c6790a2951f5280b912c1af76c0a4aa7e7268f3f7de51a9938808e64"
-    },
-    {
-      "stock": "AAOI",
-      "headline": "A 65-Year-Old Who Bought 1,000 Applied Optoelectronics Shares at $5 Five Years Ago Just Watched the AI Selloff Send It Down 9%. Here’s What’s Left of His $34,000 Gain",
-      "url": "https://finnhub.io/api/news?id=68227d667027f14abe01fa453243a9bc5da4e7a5b47e79fa3137485837c5dc53"
-    },
-    {
-      "stock": "GOOGL",
-      "headline": "The Most Powerful AI Models Are Now Free for Gen Z Jobseekers on dearCC",
-      "url": "https://finnhub.io/api/news?id=a34e1beae670417a43d8ac40c4a29e537f916a974b7177159ce498088bc71e12"
-    },
-    {
-      "stock": "TEAM",
-      "headline": "Sonera Raises $126 Million from Silversmith to Lead Compliant Outbound Engagement in the AI Era",
-      "url": "https://finnhub.io/api/news?id=5aad54085a5f66204cb78a98eed9e13162ac7b672819b9289e7622e1cf59f5b5"
-    },
-    {
-      "stock": "NFLX",
-      "headline": "Netflix CEO Reaffirms TV-First Strategy Even As It Prepares For Narnia, Charlie Vs. The Chocolate Factory Theatrical Releases",
-      "url": "https://finnhub.io/api/news?id=f7a542150659e21e94397c413508851f9992b28ce07626d73b6853817b715b1e"
-    },
-    {
-      "stock": "MU",
-      "headline": "It could be time for Wall Street to move on from the AI trade",
-      "url": "https://finnhub.io/api/news?id=4707a427739a06e79a3b007cf5b78311b4601f86739ad4f29c32e2f69ff0d82a"
+      "headline": "Taiwan Semiconductor Manufacturing (TSM) Stock Looks Like a Modest Bargain on Cash Flow",
+      "url": "https://finnhub.io/api/news?id=5c7e50e2d06c0d5d1cde85784b894285cc89bce598ad7dca38235aa07d288712"
     },
     {
       "stock": "CRWD",
-      "headline": "SailPoint stock jumps after earnings, lifting cybersecurity stocks as valuations come under fire",
-      "url": "https://finnhub.io/api/news?id=2b65a98304b5cd816e8e5f6324273841e9270be44ecc6c69cd6cb77bf6918575"
+      "headline": "'Big Short' Investor Michael Burry Is Betting Against the Year's Hottest Cybersecurity Stocks. Should You Sell?",
+      "url": "https://finnhub.io/api/news?id=0984a9b5122362733189452aaab8d0746b3ac7a9d3e0824fe1c0c0629faeb9b2"
     },
     {
-      "stock": "TSLA",
-      "headline": "Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock.",
-      "url": "https://finnhub.io/api/news?id=c4398d1201b5db7f62a78ea8ab175cf53a28ce674a0cfcf2bd074f11fe091ed0"
+      "stock": "AMZN",
+      "headline": "Amazon Tried to Stop SpaceX's 1 Million AI Satellites. The FCC Said Yes Anyway.",
+      "url": "https://finnhub.io/api/news?id=50bd45bb024ea4586635b8e3b8c8967cb3fc1322a531a25999376fa90c5cbf14"
     },
     {
-      "stock": "ARM",
-      "headline": "Arm Dropped 10% in a Week as Hunterbrook Claims SoftBank Is “Propping Up” Arm. Time to Sell, or Load Up?",
-      "url": "https://finnhub.io/api/news?id=c33e16cc6c268eab9d2bc135c70f82f05ff10d15abe53be2fd246a8a02b55711"
+      "stock": "COHR",
+      "headline": "How Investors Are Reacting To Coherent (COHR) AI Optics Growth Outlook",
+      "url": "https://finnhub.io/api/news?id=b9d780bdb1bda4295d42b367ad2414e3d7f370c65d597f5f7d6de509f1c73be0"
     },
     {
-      "stock": "HON",
-      "headline": "“Building-Tech” Orders Are Booming. What Happens If Data Centers Slow Down?",
-      "url": "https://finnhub.io/api/news?id=72f558c4b041121dfdce73112975531e912a4d284df2cfd96be409ec116c1dff"
+      "stock": "SNPS",
+      "headline": "Synopsys Q4 Earnings Call Highlights",
+      "url": "https://finnhub.io/api/news?id=21d8e7feef550d99c029fab6d7a79a0a6190ffdcefdd3a83a44cc749e5131b32"
     },
     {
-      "stock": "HALO",
-      "headline": "HALO Inks ENHANZE Licensing Deal With ABBV for Immunology Targets",
-      "url": "https://finnhub.io/api/news?id=eaee1f1f2ffbe385bb32b13effd2a57fe1df00d89b428d0d0281180435f7be22"
+      "stock": "AMPX",
+      "headline": "Group14 and Amprius Scale U.S. Battery Supply Chain to Power Next-Gen Defense and Drone Applications",
+      "url": "https://finnhub.io/api/news?id=7672c642378821e9cc9d1160207ac18a20d69e41cefd395998d1f3d0d6ba90d4"
     },
     {
-      "stock": "SONY",
-      "headline": "New York Times Makes $330 Million Hollywood Play With Letterboxd Acquisition",
-      "url": "https://finnhub.io/api/news?id=63208c1a2a07c285865cd56a7d72d49c9ed928a36f411f838f55b4eb86a43039"
-    },
-    {
-      "stock": "UBER",
-      "headline": "Qorvo downgraded, Ulta Beauty upgraded: Wall Street's top analyst calls",
-      "url": "https://finnhub.io/api/news?id=c854be8b19ebb875ef91eb7098e80a5dafa099788e352d98160ac41aeb045d16"
-    },
-    {
-      "stock": "AAOI",
-      "headline": "Applied Optoelectronics: Why I'm Considering Buying Again (Rating Downgrade)",
-      "url": "https://finnhub.io/api/news?id=f5973b97a0c1786e8cabeca8f74db5525c9295c82f5509b887ae853052b72740"
-    },
-    {
-      "stock": "DE",
-      "headline": "This Industrial Stock Just Raised Its Dividend by Nearly 5%",
-      "url": "https://finnhub.io/api/news?id=315cd86a1fcea031f3f7be85b5e11ede270d4c6b2204688020761c865e4f00d8"
+      "stock": "IONQ",
+      "headline": "Is IonQ a Millionaire-Maker Stock for 2027?",
+      "url": "https://finnhub.io/api/news?id=88f4698a674a59a35faefb90dc0f50c0f016af70cb04d3bd6ead11f02d7d4ed6"
     },
     {
       "stock": "IBM",
-      "headline": "ReSource Pro Appoints James Francis as Enterprise Sales Leader to Expand Enterprise Client Partnerships",
-      "url": "https://finnhub.io/api/news?id=66b598197945e7eef6ff25683d520c541d27e56876e325dc8418cf01f3822d3a"
+      "headline": "Market Chatter: Dimon, Solomon Among Executives Slated for Wednesday Roundtable With Trump AI Task Force",
+      "url": "https://finnhub.io/api/news?id=431220fde09bb381c3bf150c268e30b173d5b3d9d3045c24a596452f7b0efe13"
+    },
+    {
+      "stock": "U",
+      "headline": "Stifel’s $550 Target Says AppLovin’s Selloff Went Too Far. A Short Seller Disagrees",
+      "url": "https://finnhub.io/api/news?id=0b9972a40cb4b48ec70eb989e3d1ab950a13a274dac9edd55d849e6620ea3e51"
+    },
+    {
+      "stock": "TEAM",
+      "headline": "Atlassian CEO says “my AI wrote that” isn’t an excuse: “There’s the door”",
+      "url": "https://finnhub.io/api/news?id=2b50e4ce29ed3a586b754b0b2deafc6a266dd7660d9fe6c90b1cc42c4160c4dd"
     }
   ]
 }
