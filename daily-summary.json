@@ -1,110 +1,55 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "items": [
     {
-      "stock": "TSM",
-      "headline": "Taiwan Semiconductor Manufacturing (TSM) Stock Looks Like a Modest Bargain on Cash Flow",
-      "url": "https://finnhub.io/api/news?id=5c7e50e2d06c0d5d1cde85784b894285cc89bce598ad7dca38235aa07d288712"
-    },
-    {
-      "stock": "CRWD",
-      "headline": "'Big Short' Investor Michael Burry Is Betting Against the Year's Hottest Cybersecurity Stocks. Should You Sell?",
-      "url": "https://finnhub.io/api/news?id=0984a9b5122362733189452aaab8d0746b3ac7a9d3e0824fe1c0c0629faeb9b2"
-    },
-    {
-      "stock": "AMZN",
-      "headline": "Amazon Tried to Stop SpaceX's 1 Million AI Satellites. The FCC Said Yes Anyway.",
-      "url": "https://finnhub.io/api/news?id=50bd45bb024ea4586635b8e3b8c8967cb3fc1322a531a25999376fa90c5cbf14"
-    },
-    {
-      "stock": "COHR",
-      "headline": "How Investors Are Reacting To Coherent (COHR) AI Optics Growth Outlook",
-      "url": "https://finnhub.io/api/news?id=b9d780bdb1bda4295d42b367ad2414e3d7f370c65d597f5f7d6de509f1c73be0"
-    },
-    {
-      "stock": "SNPS",
-      "headline": "Synopsys Q4 Earnings Call Highlights",
-      "url": "https://finnhub.io/api/news?id=21d8e7feef550d99c029fab6d7a79a0a6190ffdcefdd3a83a44cc749e5131b32"
-    },
-    {
-      "stock": "AMPX",
-      "headline": "Group14 and Amprius Scale U.S. Battery Supply Chain to Power Next-Gen Defense and Drone Applications",
-      "url": "https://finnhub.io/api/news?id=7672c642378821e9cc9d1160207ac18a20d69e41cefd395998d1f3d0d6ba90d4"
-    },
-    {
-      "stock": "IONQ",
-      "headline": "Is IonQ a Millionaire-Maker Stock for 2027?",
-      "url": "https://finnhub.io/api/news?id=88f4698a674a59a35faefb90dc0f50c0f016af70cb04d3bd6ead11f02d7d4ed6"
-    },
-    {
-      "stock": "IBM",
-      "headline": "Market Chatter: Dimon, Solomon Among Executives Slated for Wednesday Roundtable With Trump AI Task Force",
-      "url": "https://finnhub.io/api/news?id=431220fde09bb381c3bf150c268e30b173d5b3d9d3045c24a596452f7b0efe13"
-    },
-    {
-      "stock": "U",
-      "headline": "Stifel’s $550 Target Says AppLovin’s Selloff Went Too Far. A Short Seller Disagrees",
-      "url": "https://finnhub.io/api/news?id=0b9972a40cb4b48ec70eb989e3d1ab950a13a274dac9edd55d849e6620ea3e51"
-    },
-    {
-      "stock": "TEAM",
-      "headline": "Atlassian CEO says “my AI wrote that” isn’t an excuse: “There’s the door”",
-      "url": "https://finnhub.io/api/news?id=2b50e4ce29ed3a586b754b0b2deafc6a266dd7660d9fe6c90b1cc42c4160c4dd"
+      "stock": "MU",
+      "headline": "Zacks Earnings Trends Highlights: Nvidia Micron and Alphabet",
+      "url": "https://finnhub.io/api/news?id=d42333d22f6eb75ce75d283747a2a2f2b3bd19d0f9f9beffc62f7e1e13501081"
     },
     {
       "stock": "TSM",
-      "headline": "Semis And AI: This Train Wreck Has Gone Way Too Far",
-      "url": "https://finnhub.io/api/news?id=0b0549ca38d5f4040dce740dabccc1a822d56bb1c291d77e0a3c9ac684f377ca"
-    },
-    {
-      "stock": "CRWD",
-      "headline": "Michael Burry Takes Aim at 2 of Wall Street's Hottest Stocks",
-      "url": "https://finnhub.io/api/news?id=c1ecc68df9efb0f52716b53e335d589feca94467128a72c0ee6d4bc51de44251"
-    },
-    {
-      "stock": "AMZN",
-      "headline": "Andy Jassy Calls AI a \"Once-in-a-Lifetime\" Opportunity. Is This \"Magnificent Seven\" Stock a Buy?",
-      "url": "https://finnhub.io/api/news?id=ad66cd9f9df017b3a629c859ad10dc99ef3a4db25440feaa6fa01a1026e3cc87"
+      "headline": "3 AI Stocks to Buy With $1,000 Right Now Before 2027 Arrives",
+      "url": "https://finnhub.io/api/news?id=9c1a4c9eb8e5acede95d9efabc361dc4cf5f292bbee177a5cf003ef4f40926bb"
     },
     {
       "stock": "COHR",
-      "headline": "A 60-Year-Old Who Bought 1,000 Marvell Shares at $92 Just Watched It Rise 3% After CEO Matt Murphy Defended the Lumentum Deal to Jim Cramer. Here’s How Much His Gain Has Grown",
-      "url": "https://finnhub.io/api/news?id=f36cc3dd1de0130276fff05e303c037ad7431d7a7d248dd431a450d8b41e49a1"
+      "headline": "What Makes Coherent Corp. (COHR) an Integral Component of Semiconductor Supply Chain?",
+      "url": "https://finnhub.io/api/news?id=630503771b7f179b4595d1b0f98e23ee24a4f1e4d398f05a9b48d41bc6d876b5"
     },
     {
-      "stock": "SNPS",
-      "headline": "Stock Market Today: Nasdaq Leads Charge As Fed Decision, Warsh Comments Loom; AI Stock Surges (Live Coverage)",
-      "url": "https://finnhub.io/api/news?id=b032fd067dcdbb0c6544f600b9d2a7e935f746dd69ad9ef737650d1b9736991a"
+      "stock": "HON",
+      "headline": "Honeywell International Inc. (HON) Was Sold Despite Strong Earnings Expectations: Why Did the Fund Exit?",
+      "url": "https://finnhub.io/api/news?id=063043465f84729d64487c4081ecd57e1ca2dc18dd30d0a2987f64f66111ef6c"
     },
     {
       "stock": "UBER",
-      "headline": "Musk Says FSD “Truly Shines” at Its “Third Significant Point Release.” So Should FSD 15 Buyers Wait?",
-      "url": "https://finnhub.io/api/news?id=e14e05a2fffb30ad21e777e00c6fcee0055d8d1661667210d2c888625002abab"
+      "headline": "Rivian (RIVN) Unveils Driverless Rideshare Vehicle And New In Car AI Features",
+      "url": "https://finnhub.io/api/news?id=3f9aa3cb8bf4a811f9c7a505d4a3f5a904aa7ea30c1be6a8502b171b7c50209e"
+    },
+    {
+      "stock": "AAOI",
+      "headline": "Applied Optoelectronics: AI-Optics Technologies Vs. Aggressive Capital Erosion, Hold",
+      "url": "https://finnhub.io/api/news?id=7d30fecc8abb64473978c91ff154d7fc701b5831023a5a5b6c0c33222024f4a9"
     },
     {
       "stock": "DE",
-      "headline": "Strong Construction Equipment Growth Protects Deere & Company’s (DE) Earnings Amid Agricultural Softness",
-      "url": "https://finnhub.io/api/news?id=8b1c181df9880ae47ae3e190be8e58052b301e52642f7e27d763f7dad1e009ee"
+      "headline": "Bill Gates Moved Railroad and Tractor Shares to Melinda French Gates in Their Divorce. They Now Pay About $100 Million a Year. Here’s What 100 Deere Shares Pay a 66-Year-Old",
+      "url": "https://finnhub.io/api/news?id=acbaa40b3f138e9c7ceb35db3ee0a8d176053c633551fbccd3111537c8b44f10"
     },
     {
-      "stock": "IBM",
-      "headline": "International Business Machines Says AI Has Moved Up the Quantum Security Alarm",
-      "url": "https://finnhub.io/api/news?id=eeafd4c07446b6d4ffd8c2e5ea13e4514c646e276b4c4847673b11882073b33f"
+      "stock": "OMEX",
+      "headline": "American Ocean Minerals Corporation and Odyssey Marine Exploration Complete Merger, Creating U.S.-Based Deep-Sea Critical Minerals Platform",
+      "url": "https://finnhub.io/api/news?id=70c4548e5471baff486c6094dd5d4a126ea735515280715f81bebb5c4228fb17"
     },
     {
-      "stock": "U",
-      "headline": "Top 3 AI Stocks With Revenue Growth Up To 21%",
-      "url": "https://finnhub.io/api/news?id=270db3951e5a1036f00e59aca9dc1235198f5a8c36c0fc5ab0f69d1988b2d331"
-    },
-    {
-      "stock": "GOOGL",
-      "headline": "Stock Market Today: Nasdaq Leads Charge As Fed Decision, Warsh Comments Loom; AI Stock Surges (Live Coverage)",
-      "url": "https://finnhub.io/api/news?id=b032fd067dcdbb0c6544f600b9d2a7e935f746dd69ad9ef737650d1b9736991a"
+      "stock": "TEAM",
+      "headline": "The Fed's rate hike puts AI's debt-fueled boom under pressure",
+      "url": "https://finnhub.io/api/news?id=10ca11dd2015dc0ad9e8c766e7c0989bfd7c888729891f619f3a98f8a6546acb"
     },
     {
       "stock": "RDDT",
-      "headline": "Reddit (RDDT) Stock Sees Modest Fair Value Cut As Analysts Split On Growth",
-      "url": "https://finnhub.io/api/news?id=71a05681d070d1ef4379e0f7010f34a1a46b34b74ac8cc02f28eec2b010be7bf"
+      "headline": "Analysts See Pinterest’s Earnings Up 15% in 2027. Is the Stock a Buy Before 2027?",
+      "url": "https://finnhub.io/api/news?id=753df0ec44168f717f7b263049cd84b093cb6bc1bcb55bfad07444570a396144"
     }
   ]
 }
