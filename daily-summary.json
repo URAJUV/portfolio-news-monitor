@@ -1,55 +1,50 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "items": [
     {
       "stock": "MU",
-      "headline": "Zacks Earnings Trends Highlights: Nvidia Micron and Alphabet",
-      "url": "https://finnhub.io/api/news?id=d42333d22f6eb75ce75d283747a2a2f2b3bd19d0f9f9beffc62f7e1e13501081"
-    },
-    {
-      "stock": "TSM",
-      "headline": "3 AI Stocks to Buy With $1,000 Right Now Before 2027 Arrives",
-      "url": "https://finnhub.io/api/news?id=9c1a4c9eb8e5acede95d9efabc361dc4cf5f292bbee177a5cf003ef4f40926bb"
+      "headline": "Micron First to Ship Automotive-Grade LPDDR6, Accelerating AI at the Intelligent Edge",
+      "url": "https://finnhub.io/api/news?id=caf318488def0b918ceee0ea3bdd6ff1091b411613ca93060e2d03daec2b6c28"
     },
     {
       "stock": "COHR",
-      "headline": "What Makes Coherent Corp. (COHR) an Integral Component of Semiconductor Supply Chain?",
-      "url": "https://finnhub.io/api/news?id=630503771b7f179b4595d1b0f98e23ee24a4f1e4d398f05a9b48d41bc6d876b5"
+      "headline": "Applied Optoelectronics Drops 6% and Is Down 33% in a Month as AI Networking Stocks Get Swept Up in the Tech Selloff",
+      "url": "https://finnhub.io/api/news?id=3e9abc7a21231c49792a100cb6abd89537caf1ec3add9e88a1157fd3c05a4e02"
+    },
+    {
+      "stock": "TSLA",
+      "headline": "As the Tesla-SpaceX Merger Talks End, Only One of the Stocks Is a Buy",
+      "url": "https://finnhub.io/api/news?id=3dc3aeba7dbe45bc39466418a9eacd04e72e7df872797c9f3808b95801b7131c"
     },
     {
       "stock": "HON",
-      "headline": "Honeywell International Inc. (HON) Was Sold Despite Strong Earnings Expectations: Why Did the Fund Exit?",
-      "url": "https://finnhub.io/api/news?id=063043465f84729d64487c4081ecd57e1ca2dc18dd30d0a2987f64f66111ef6c"
-    },
-    {
-      "stock": "UBER",
-      "headline": "Rivian (RIVN) Unveils Driverless Rideshare Vehicle And New In Car AI Features",
-      "url": "https://finnhub.io/api/news?id=3f9aa3cb8bf4a811f9c7a505d4a3f5a904aa7ea30c1be6a8502b171b7c50209e"
+      "headline": "AI in Food & Beverages Market: Size, Share, Trends, and Forecast 2026-2034 Featuring TOMRA Sorting Solutions, Rockwell Automation, ABB, Honeywell International, and Key Technology",
+      "url": "https://finnhub.io/api/news?id=03e7329c30b9fa781ae74bf40b64473d3c147ebbcd145f0c6488307038d876ac"
     },
     {
       "stock": "AAOI",
-      "headline": "Applied Optoelectronics: AI-Optics Technologies Vs. Aggressive Capital Erosion, Hold",
-      "url": "https://finnhub.io/api/news?id=7d30fecc8abb64473978c91ff154d7fc701b5831023a5a5b6c0c33222024f4a9"
+      "headline": "Marvell Sinks 6% on Nvidia’s Neocloud Warning; CEO Says Demand Isn’t Slowing",
+      "url": "https://finnhub.io/api/news?id=4e35f6f93f4a335feac23ec8f13277de994c979f58c5f082a9513d508b1abdab"
     },
     {
-      "stock": "DE",
-      "headline": "Bill Gates Moved Railroad and Tractor Shares to Melinda French Gates in Their Divorce. They Now Pay About $100 Million a Year. Here’s What 100 Deere Shares Pay a 66-Year-Old",
-      "url": "https://finnhub.io/api/news?id=acbaa40b3f138e9c7ceb35db3ee0a8d176053c633551fbccd3111537c8b44f10"
+      "stock": "ADSK",
+      "headline": "HP Brings AI Closer to Where Work Happens",
+      "url": "https://finnhub.io/api/news?id=c3078fe13f2f8707854835577aee0dfbd74623bbb77058cc12d043c153377e3e"
     },
     {
-      "stock": "OMEX",
-      "headline": "American Ocean Minerals Corporation and Odyssey Marine Exploration Complete Merger, Creating U.S.-Based Deep-Sea Critical Minerals Platform",
-      "url": "https://finnhub.io/api/news?id=70c4548e5471baff486c6094dd5d4a126ea735515280715f81bebb5c4228fb17"
+      "stock": "IBM",
+      "headline": "‘The Y2K Analogy Is Probably Appropriate,’ IBM CEO Arvind Krishna Just Said of the Encryption Scare. Here’s What the Y2K Rush Did to a 62-Year-Old’s $100,000 of IBM Stock",
+      "url": "https://finnhub.io/api/news?id=5da1f207697b2df06dbf672f37a09455d9c465fc79362d80033fa5f8f5ccb7fd"
     },
     {
-      "stock": "TEAM",
-      "headline": "The Fed's rate hike puts AI's debt-fueled boom under pressure",
-      "url": "https://finnhub.io/api/news?id=10ca11dd2015dc0ad9e8c766e7c0989bfd7c888729891f619f3a98f8a6546acb"
+      "stock": "NFLX",
+      "headline": "Netflix (NFLX) Stock Sees Modest Fair Value Cut As Analysts Debate Engagement And Ad Growth",
+      "url": "https://finnhub.io/api/news?id=1a127007bb0e5d0b7a2f3f990d039da717b40b015ce99e1ad4cda7dc9a111cb5"
     },
     {
       "stock": "RDDT",
-      "headline": "Analysts See Pinterest’s Earnings Up 15% in 2027. Is the Stock a Buy Before 2027?",
-      "url": "https://finnhub.io/api/news?id=753df0ec44168f717f7b263049cd84b093cb6bc1bcb55bfad07444570a396144"
+      "headline": "Reddit’s (RDDT) Human Content Could Be Its Biggest AI Advantage",
+      "url": "https://finnhub.io/api/news?id=c3febb1c7ce84221796fcd8705502e4cfe6603200a6c1b08d5dabbacdfe32632"
     }
   ]
 }
