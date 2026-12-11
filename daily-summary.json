@@ -45,6 +45,61 @@
       "stock": "RDDT",
       "headline": "Reddit’s (RDDT) Human Content Could Be Its Biggest AI Advantage",
       "url": "https://finnhub.io/api/news?id=c3febb1c7ce84221796fcd8705502e4cfe6603200a6c1b08d5dabbacdfe32632"
+    },
+    {
+      "stock": "CRWD",
+      "headline": "Cloudflare’s Upgrade Signals More Room to Run for Cybersecurity Stocks",
+      "url": "https://finnhub.io/api/news?id=4ff22f898c186f9437eeaab840c0a5238dd4f6dafc6bb6f5bc37f06a11cbc336"
+    },
+    {
+      "stock": "COHR",
+      "headline": "Coherent Soars 5% as Broadcom CEO Says AI Chip Revenue “Increased 245% Year-Over-Year”",
+      "url": "https://finnhub.io/api/news?id=3fb1fad46ea807bcb452cb940d87e7fcd44d9a81ac169e5b5804c96bad6de734"
+    },
+    {
+      "stock": "SNPS",
+      "headline": "This week’s earnings: AI infrastructure wins while consumer and software guidance disappoints",
+      "url": "https://finnhub.io/api/news?id=c31fa3e1515c9e1418972848d7158dfa61dc9431acec9705b329b65af1ec4f29"
+    },
+    {
+      "stock": "ARM",
+      "headline": "Intel Stock And Two AI Chip Names Facing Export Control Pressure",
+      "url": "https://finnhub.io/api/news?id=b6095afc975f73c6437a4517def14a4549ecbf6eb33454bb515b06ff1089d628"
+    },
+    {
+      "stock": "HON",
+      "headline": "IonQ (IONQ) Expands Into Quantum Navigation For Next Generation Aircraft",
+      "url": "https://finnhub.io/api/news?id=7c4547d772ccf29518fc6d9a5306895a4ddfef4ba7b43b050b4820641e0188dc"
+    },
+    {
+      "stock": "UBER",
+      "headline": "OpenAI Brings In Former Uber Executive To Help Shape Its Public Image Ahead Of IPO",
+      "url": "https://finnhub.io/api/news?id=cb801ae2505862b8c06fb6dc42bdb2ebc86960997fb68f676c3c212872a433f8"
+    },
+    {
+      "stock": "AAOI",
+      "headline": "Credo Sinks 8% as Ciena’s Earnings Miss Deepens AI Networking Selloff: Barclays Sees “Endless Pessimism”",
+      "url": "https://finnhub.io/api/news?id=fbe82d83c9b8d23620023081f6eb2a0b3e0d845e9e0494160e7f035e155529cf"
+    },
+    {
+      "stock": "ADSK",
+      "headline": "Autodesk Touts Major AI Push, Warns Against Reading Too Much Into Billings",
+      "url": "https://finnhub.io/api/news?id=d589218a090c7dd115916d8be296f9dd48a4cad4ff3dc311b3eeee02f785ec3d"
+    },
+    {
+      "stock": "IBM",
+      "headline": "IBM’s CEO Calls $30 Billion of Quantum Revenue “Likely a Conservative Number.” IonQ and Rigetti Should Take Note",
+      "url": "https://finnhub.io/api/news?id=3db7c3606e721c4d05a4624baf38470b7a7bb272631b38bda5f1445f28b76e4c"
+    },
+    {
+      "stock": "GOOGL",
+      "headline": "US shouldn't have to choose between AI safety & competition: Fmr. assistant AG",
+      "url": "https://finnhub.io/api/news?id=a28534a2e103354004d9610cf9c85a326f681a35f957483b31481439eaa35dfb"
+    },
+    {
+      "stock": "TEAM",
+      "headline": "Veea  Announces The Open-Source Release Of Lobster Trap; Co. Teams Up With NativelyAI To Advance Secure Agent Deployment",
+      "url": "https://finnhub.io/api/news?id=e5b80449a74fcfd8ffa9730a35087577d5a2728b59918b38381c9f45fddcbd0f"
     }
   ]
 }
