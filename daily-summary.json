@@ -1,105 +1,50 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "items": [
     {
       "stock": "MU",
-      "headline": "Micron First to Ship Automotive-Grade LPDDR6, Accelerating AI at the Intelligent Edge",
-      "url": "https://finnhub.io/api/news?id=caf318488def0b918ceee0ea3bdd6ff1091b411613ca93060e2d03daec2b6c28"
+      "headline": "Citi Cut Its Lam Research Target to $335 From $435. It Still Sees 88% Upside",
+      "url": "https://finnhub.io/api/news?id=4b7922b5164961ac79b15ff78b7f22be10956257f628be0791147e1a772e32f2"
     },
     {
-      "stock": "COHR",
-      "headline": "Applied Optoelectronics Drops 6% and Is Down 33% in a Month as AI Networking Stocks Get Swept Up in the Tech Selloff",
-      "url": "https://finnhub.io/api/news?id=3e9abc7a21231c49792a100cb6abd89537caf1ec3add9e88a1157fd3c05a4e02"
-    },
-    {
-      "stock": "TSLA",
-      "headline": "As the Tesla-SpaceX Merger Talks End, Only One of the Stocks Is a Buy",
-      "url": "https://finnhub.io/api/news?id=3dc3aeba7dbe45bc39466418a9eacd04e72e7df872797c9f3808b95801b7131c"
-    },
-    {
-      "stock": "HON",
-      "headline": "AI in Food & Beverages Market: Size, Share, Trends, and Forecast 2026-2034 Featuring TOMRA Sorting Solutions, Rockwell Automation, ABB, Honeywell International, and Key Technology",
-      "url": "https://finnhub.io/api/news?id=03e7329c30b9fa781ae74bf40b64473d3c147ebbcd145f0c6488307038d876ac"
-    },
-    {
-      "stock": "AAOI",
-      "headline": "Marvell Sinks 6% on Nvidia’s Neocloud Warning; CEO Says Demand Isn’t Slowing",
-      "url": "https://finnhub.io/api/news?id=4e35f6f93f4a335feac23ec8f13277de994c979f58c5f082a9513d508b1abdab"
-    },
-    {
-      "stock": "ADSK",
-      "headline": "HP Brings AI Closer to Where Work Happens",
-      "url": "https://finnhub.io/api/news?id=c3078fe13f2f8707854835577aee0dfbd74623bbb77058cc12d043c153377e3e"
-    },
-    {
-      "stock": "IBM",
-      "headline": "‘The Y2K Analogy Is Probably Appropriate,’ IBM CEO Arvind Krishna Just Said of the Encryption Scare. Here’s What the Y2K Rush Did to a 62-Year-Old’s $100,000 of IBM Stock",
-      "url": "https://finnhub.io/api/news?id=5da1f207697b2df06dbf672f37a09455d9c465fc79362d80033fa5f8f5ccb7fd"
-    },
-    {
-      "stock": "NFLX",
-      "headline": "Netflix (NFLX) Stock Sees Modest Fair Value Cut As Analysts Debate Engagement And Ad Growth",
-      "url": "https://finnhub.io/api/news?id=1a127007bb0e5d0b7a2f3f990d039da717b40b015ce99e1ad4cda7dc9a111cb5"
-    },
-    {
-      "stock": "RDDT",
-      "headline": "Reddit’s (RDDT) Human Content Could Be Its Biggest AI Advantage",
-      "url": "https://finnhub.io/api/news?id=c3febb1c7ce84221796fcd8705502e4cfe6603200a6c1b08d5dabbacdfe32632"
+      "stock": "TSM",
+      "headline": "Citi Cut Its Lam Research Target to $335 From $435. It Still Sees 88% Upside",
+      "url": "https://finnhub.io/api/news?id=4b7922b5164961ac79b15ff78b7f22be10956257f628be0791147e1a772e32f2"
     },
     {
       "stock": "CRWD",
-      "headline": "Cloudflare’s Upgrade Signals More Room to Run for Cybersecurity Stocks",
-      "url": "https://finnhub.io/api/news?id=4ff22f898c186f9437eeaab840c0a5238dd4f6dafc6bb6f5bc37f06a11cbc336"
+      "headline": "Palo Alto’s CEO Sees “$1 Trillion Tech Debt” Paid Down in the Next Few Years. Michael Burry Is Short. Who’s Right?",
+      "url": "https://finnhub.io/api/news?id=29c93edcbd98699ed2b0f9353948dbfe09ecb0f5aeb5fdd815f93f425a1fe92b"
+    },
+    {
+      "stock": "AMZN",
+      "headline": "Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch",
+      "url": "https://finnhub.io/api/news?id=ee792f0c4389f410ff15aa0e29489886c8f2b3ded8b6d4795c531cc07248f140"
     },
     {
       "stock": "COHR",
-      "headline": "Coherent Soars 5% as Broadcom CEO Says AI Chip Revenue “Increased 245% Year-Over-Year”",
-      "url": "https://finnhub.io/api/news?id=3fb1fad46ea807bcb452cb940d87e7fcd44d9a81ac169e5b5804c96bad6de734"
-    },
-    {
-      "stock": "SNPS",
-      "headline": "This week’s earnings: AI infrastructure wins while consumer and software guidance disappoints",
-      "url": "https://finnhub.io/api/news?id=c31fa3e1515c9e1418972848d7158dfa61dc9431acec9705b329b65af1ec4f29"
-    },
-    {
-      "stock": "ARM",
-      "headline": "Intel Stock And Two AI Chip Names Facing Export Control Pressure",
-      "url": "https://finnhub.io/api/news?id=b6095afc975f73c6437a4517def14a4549ecbf6eb33454bb515b06ff1089d628"
-    },
-    {
-      "stock": "HON",
-      "headline": "IonQ (IONQ) Expands Into Quantum Navigation For Next Generation Aircraft",
-      "url": "https://finnhub.io/api/news?id=7c4547d772ccf29518fc6d9a5306895a4ddfef4ba7b43b050b4820641e0188dc"
+      "headline": "Coherent: Invest In The Leading Independent Player In Western AI Photonics",
+      "url": "https://finnhub.io/api/news?id=9a6ccc93b8cce92fa75fb0ffd4f58ac80fa627e7db312f64be5f193522d05c6a"
     },
     {
       "stock": "UBER",
-      "headline": "OpenAI Brings In Former Uber Executive To Help Shape Its Public Image Ahead Of IPO",
-      "url": "https://finnhub.io/api/news?id=cb801ae2505862b8c06fb6dc42bdb2ebc86960997fb68f676c3c212872a433f8"
-    },
-    {
-      "stock": "AAOI",
-      "headline": "Credo Sinks 8% as Ciena’s Earnings Miss Deepens AI Networking Selloff: Barclays Sees “Endless Pessimism”",
-      "url": "https://finnhub.io/api/news?id=fbe82d83c9b8d23620023081f6eb2a0b3e0d845e9e0494160e7f035e155529cf"
+      "headline": "Uber accused of inflating driver insurance costs in class-action lawsuit",
+      "url": "https://finnhub.io/api/news?id=2778f7207727de2ae7b7bc1d61efcc6017ce6071f27177fa821fe02fe53d3346"
     },
     {
       "stock": "ADSK",
-      "headline": "Autodesk Touts Major AI Push, Warns Against Reading Too Much Into Billings",
-      "url": "https://finnhub.io/api/news?id=d589218a090c7dd115916d8be296f9dd48a4cad4ff3dc311b3eeee02f785ec3d"
-    },
-    {
-      "stock": "IBM",
-      "headline": "IBM’s CEO Calls $30 Billion of Quantum Revenue “Likely a Conservative Number.” IonQ and Rigetti Should Take Note",
-      "url": "https://finnhub.io/api/news?id=3db7c3606e721c4d05a4624baf38470b7a7bb272631b38bda5f1445f28b76e4c"
+      "headline": "Veea  Announces The Open-Source Release Of Lobster Trap; Co. Teams Up With NativelyAI To Advance Secure Agent Deployment",
+      "url": "https://finnhub.io/api/news?id=e5b80449a74fcfd8ffa9730a35087577d5a2728b59918b38381c9f45fddcbd0f"
     },
     {
       "stock": "GOOGL",
-      "headline": "US shouldn't have to choose between AI safety & competition: Fmr. assistant AG",
-      "url": "https://finnhub.io/api/news?id=a28534a2e103354004d9610cf9c85a326f681a35f957483b31481439eaa35dfb"
+      "headline": "Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch",
+      "url": "https://finnhub.io/api/news?id=ee792f0c4389f410ff15aa0e29489886c8f2b3ded8b6d4795c531cc07248f140"
     },
     {
       "stock": "TEAM",
-      "headline": "Veea  Announces The Open-Source Release Of Lobster Trap; Co. Teams Up With NativelyAI To Advance Secure Agent Deployment",
-      "url": "https://finnhub.io/api/news?id=e5b80449a74fcfd8ffa9730a35087577d5a2728b59918b38381c9f45fddcbd0f"
+      "headline": "Atlassian CFO: Heavy AI Users Grow Revenue Twice as Fast, With No Pressure on Seats",
+      "url": "https://finnhub.io/api/news?id=e542c0f8d86ae7270f625ef9eb5d8fbfe248711d9aa9869672589f58936aa3b4"
     }
   ]
 }
