@@ -45,6 +45,46 @@
       "stock": "RDDT",
       "headline": "JP Morgan Maintains Neutral on Reddit, Lowers Price Target to $110",
       "url": "https://finnhub.io/api/news?id=789413b6e5e427d327e9560798010c4c5c5d619a5c4cee69c7d9a00b9f2fb432"
+    },
+    {
+      "stock": "MU",
+      "headline": "Sandisk’s CEO Reports “1,700% Year-Over-Year Growth” in Data Center. Memory Peak? Not Here",
+      "url": "https://finnhub.io/api/news?id=630649a8e38034cadb226a86def83a81f9162d336501e917cbabdd84d756def5"
+    },
+    {
+      "stock": "TSM",
+      "headline": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks",
+      "url": "https://finnhub.io/api/news?id=f78da5c427be85fee5f3b9200b8a41420328b293e5bbe799b6773cc33a1b2831"
+    },
+    {
+      "stock": "CRWD",
+      "headline": "Jefferies Raises Its Palo Alto Networks Target to $550. Is It Still Too Low?",
+      "url": "https://finnhub.io/api/news?id=4805e5bd6c79e62a81823458aa7e1bbd0cf0e8552ce188e9eff5268d7d770c13"
+    },
+    {
+      "stock": "TSLA",
+      "headline": "Tesla's FSD V15 holiday gift skips owners who paid $15,000",
+      "url": "https://finnhub.io/api/news?id=d6b50aa8edb9852b09ee50913fdf6e133324c4abcd1d8bdca642575769a43295"
+    },
+    {
+      "stock": "AAOI",
+      "headline": "Is Applied Optoelectronics (AAOI) A Bargain On Long Term Hyperscale Deals And Factory Delays?",
+      "url": "https://finnhub.io/api/news?id=d20a9ed8a0bdc24a1aaa1f4265b9725b7a37c31c910990b3ef44889484ca477a"
+    },
+    {
+      "stock": "IBM",
+      "headline": "IBM Stock And 2 AI Software Leaders Built for Stricter AI Safety Rules",
+      "url": "https://finnhub.io/api/news?id=65125492c9837ed08423bf3d1caa7da60b0e2a274e9df6b99e98a0577ccf4fee"
+    },
+    {
+      "stock": "U",
+      "headline": "Unity Software (U) Could Be 58% Undervalued Following Its Earnings Beat",
+      "url": "https://finnhub.io/api/news?id=028157b003927c7ef13668974d133bb86dd6c3e8762ce81b8f705a9cb7d2020b"
+    },
+    {
+      "stock": "RDDT",
+      "headline": "Reddit: This Is The Buying Opportunity I've Been Waiting For, 'Buy' The AI Fears (Upgrade)",
+      "url": "https://finnhub.io/api/news?id=2717c07a5deab69a2165c0e4d623fb1cf761ab813fba2da6dbba40c4027d7e68"
     }
   ]
 }
