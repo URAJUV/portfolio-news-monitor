@@ -1,50 +1,50 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "items": [
     {
-      "stock": "MU",
-      "headline": "Citi Cut Its Lam Research Target to $335 From $435. It Still Sees 88% Upside",
-      "url": "https://finnhub.io/api/news?id=4b7922b5164961ac79b15ff78b7f22be10956257f628be0791147e1a772e32f2"
-    },
-    {
       "stock": "TSM",
-      "headline": "Citi Cut Its Lam Research Target to $335 From $435. It Still Sees 88% Upside",
-      "url": "https://finnhub.io/api/news?id=4b7922b5164961ac79b15ff78b7f22be10956257f628be0791147e1a772e32f2"
+      "headline": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+      "url": "https://finnhub.io/api/news?id=9e899f715057122e5cf50eee2a49bd5cc4fd0ab05a207dc21c9f7919faf3d52c"
     },
     {
       "stock": "CRWD",
-      "headline": "Palo Alto’s CEO Sees “$1 Trillion Tech Debt” Paid Down in the Next Few Years. Michael Burry Is Short. Who’s Right?",
-      "url": "https://finnhub.io/api/news?id=29c93edcbd98699ed2b0f9353948dbfe09ecb0f5aeb5fdd815f93f425a1fe92b"
-    },
-    {
-      "stock": "AMZN",
-      "headline": "Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch",
-      "url": "https://finnhub.io/api/news?id=ee792f0c4389f410ff15aa0e29489886c8f2b3ded8b6d4795c531cc07248f140"
+      "headline": "AI Supervision “Could Be Bigger Than Cybersecurity,” Says Palo Alto’s CEO. Michael Burry Is Short. Who’s Right?",
+      "url": "https://finnhub.io/api/news?id=3329a775c571bf15ea19210e8f3725bfcc2e850b92d4a7fdc7cda169a06768f1"
     },
     {
       "stock": "COHR",
-      "headline": "Coherent: Invest In The Leading Independent Player In Western AI Photonics",
-      "url": "https://finnhub.io/api/news?id=9a6ccc93b8cce92fa75fb0ffd4f58ac80fa627e7db312f64be5f193522d05c6a"
+      "headline": "5 Stocks With Heavy Insider Buying Found Using a Simple SEC Filing Trick",
+      "url": "https://finnhub.io/api/news?id=8b42ad903ea9323545f5aeb83d99430c9ffc824df08b7001a684bd5930b8694a"
     },
     {
-      "stock": "UBER",
-      "headline": "Uber accused of inflating driver insurance costs in class-action lawsuit",
-      "url": "https://finnhub.io/api/news?id=2778f7207727de2ae7b7bc1d61efcc6017ce6071f27177fa821fe02fe53d3346"
+      "stock": "SNPS",
+      "headline": "Adobe Stock And 2 AI Software Leaders Helping Drive Productivity Growth",
+      "url": "https://finnhub.io/api/news?id=987571cd4c765906b328ba11b53aa30072227706c1ed4344fd9961c0471436c7"
     },
     {
-      "stock": "ADSK",
-      "headline": "Veea  Announces The Open-Source Release Of Lobster Trap; Co. Teams Up With NativelyAI To Advance Secure Agent Deployment",
-      "url": "https://finnhub.io/api/news?id=e5b80449a74fcfd8ffa9730a35087577d5a2728b59918b38381c9f45fddcbd0f"
+      "stock": "TSLA",
+      "headline": "Tesla and SpaceX Already Work Together. Does the Failed Merger Really Matter?",
+      "url": "https://finnhub.io/api/news?id=c23963ef4286bcf7cfcfbdffef40f01e835a18c40328b70a8b31b392d76f7ab3"
+    },
+    {
+      "stock": "HON",
+      "headline": "AI & Robotic System Maintenance Service Market Forecast to Reach $95 Billion by 2035, Profiling IBM, Siemens, General Electric, Honeywell, Rockwell Automation, ABB & Fanuc",
+      "url": "https://finnhub.io/api/news?id=d6426d19cd00ffd194c23012bc152462eec9de4e095ad3bfb05d8a641ce41f34"
+    },
+    {
+      "stock": "DE",
+      "headline": "Deere: Some Progress On Volumes, But Only For Patient Investors; Hold Maintained",
+      "url": "https://finnhub.io/api/news?id=cb26226cf905a3bf7c591aa15efbc141de0ab6b3ed3d2f5b2814e5a970862f29"
     },
     {
       "stock": "GOOGL",
-      "headline": "Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch",
-      "url": "https://finnhub.io/api/news?id=ee792f0c4389f410ff15aa0e29489886c8f2b3ded8b6d4795c531cc07248f140"
+      "headline": "OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founder. So Who Becomes the Microsoft of AI?",
+      "url": "https://finnhub.io/api/news?id=a090b15251d205fe01dabb962b1ba809d63b884511f830786952c17707a7ad2b"
     },
     {
-      "stock": "TEAM",
-      "headline": "Atlassian CFO: Heavy AI Users Grow Revenue Twice as Fast, With No Pressure on Seats",
-      "url": "https://finnhub.io/api/news?id=e542c0f8d86ae7270f625ef9eb5d8fbfe248711d9aa9869672589f58936aa3b4"
+      "stock": "RDDT",
+      "headline": "JP Morgan Maintains Neutral on Reddit, Lowers Price Target to $110",
+      "url": "https://finnhub.io/api/news?id=789413b6e5e427d327e9560798010c4c5c5d619a5c4cee69c7d9a00b9f2fb432"
     }
   ]
 }
