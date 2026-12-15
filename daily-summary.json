@@ -1,40 +1,60 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "items": [
     {
-      "stock": "TSM",
-      "headline": "Asia stocks rise as chipmakers rebound; AI concerns remain",
-      "url": "https://finnhub.io/api/news?id=40814bfd57f8d9a6b67682b4f1b4b8a3d8b79f63c9e823f9da00d84d665c02a3"
-    },
-    {
       "stock": "CRWD",
-      "headline": "Jim Cramer's bold move on 2 AI stocks looks increasingly timely",
-      "url": "https://finnhub.io/api/news?id=5df14a2cb9721545ddc5c7066c8b97f3c4040ffcb76b6ce115b294b403cb305d"
+      "headline": "5 Best Quantum Computing and Post-Quantum Cybersecurity Stocks to Buy for 2027",
+      "url": "https://finnhub.io/api/news?id=258011bcf56584bdc3604891365f8b484c7909504b445ba89f77e0179e6c63f7"
     },
     {
-      "stock": "SNPS",
-      "headline": "Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design Demand",
-      "url": "https://finnhub.io/api/news?id=35a2c1288b47d4070381b34e76c19782526eb570b46e1150939b47b0ac5e0c0c"
+      "stock": "AMZN",
+      "headline": "Nvidia Reportedly Extends AI Chip Payment Terms For Top Customers – Stops Sale Of Approved Chips To Chinese Customers",
+      "url": "https://finnhub.io/api/news?id=c965a5d017499366c8ec09b3c37abbbecff5a972cb645ec4f950a6fb7ad0cbc4"
     },
     {
-      "stock": "TSLA",
-      "headline": "Michael Burry Hails Tesla Rival BYD As World’s ‘Most Advantaged’ Carmaker — Sees ‘Tremendous Upside’ In His Top HK Bet",
-      "url": "https://finnhub.io/api/news?id=adf66974e3e5bce9bb2e41866113b43b6e198a0413136d25b93a2d74e8c4d1a5"
+      "stock": "COHR",
+      "headline": "S&P 500 After-Hours Gainers: Postmarket Movers",
+      "url": "https://finnhub.io/api/news?id=c7f44986159f49bb6bdff94c9443fff25d17ede3b493aba283274346fa3c7e66"
+    },
+    {
+      "stock": "UBER",
+      "headline": "Could Rivian Actually Climb 85% After Its AI Day Selloff? Or Is Stifel Totally Wrong?",
+      "url": "https://finnhub.io/api/news?id=e140a2f2497ae53ac7cbcaee9631f01a1a94d5944b6554176b3e9b6ac20a94ec"
+    },
+    {
+      "stock": "AAOI",
+      "headline": "The Lumentum Merger Creates “$10 Billion in Operating Income”, Says Marvell’s CEO. Now It Has to Close",
+      "url": "https://finnhub.io/api/news?id=81cbcaac9ad74cf2c18659569ab7f66d7ac5068eddf274ee5d937901d04d26ae"
+    },
+    {
+      "stock": "DE",
+      "headline": "Caterpillar’s 35% Drop Over 3 Months: Why One Wall Street Pro Predicts 67% Gains From Here",
+      "url": "https://finnhub.io/api/news?id=b3b69698f565ff1b68ca402826379a0d03aa59392e8316f2aae82a30c38ddf72"
+    },
+    {
+      "stock": "ADSK",
+      "headline": "Globant Demonstrates the Impact of Its AI Pods Through Autodesk Assemble Modernization Project",
+      "url": "https://finnhub.io/api/news?id=c266691e5c1b8c3a6c38efde20b6fa9361d8559302b4ebdec2333b0f7fe68979"
+    },
+    {
+      "stock": "DPRO",
+      "headline": "RCAT's Inventory Buildup: Fueling Growth or Straining Cash Flow?",
+      "url": "https://finnhub.io/api/news?id=a7afc0490b9e4834d7bbc1faed9bec42820a49007fdbd9d4b458039dd36d4408"
     },
     {
       "stock": "IBM",
-      "headline": "OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founder. So Who Becomes the Microsoft of AI?",
-      "url": "https://finnhub.io/api/news?id=a090b15251d205fe01dabb962b1ba809d63b884511f830786952c17707a7ad2b"
+      "headline": "How to Play IBM Stock as IBM Partners With Amazon on Red-Hot AI Agents",
+      "url": "https://finnhub.io/api/news?id=ed187af8aa220b8d4b94f3e5d24d5bd60c99b330b950098075186a9fe6de18d9"
     },
     {
       "stock": "U",
-      "headline": "Unity Software: Above-Average Long-Term Stock Gain Potential",
-      "url": "https://finnhub.io/api/news?id=9c54919c343133681b258409212af53bf7bec8481811a6574cadf084a05409a0"
+      "headline": "Take-Two Interactive Slides 7% Days After OpenAI Launched an Astra Model With Native Video. Is AI Coming for Video Game Makers?",
+      "url": "https://finnhub.io/api/news?id=2d042800901eedfd4ead6c44b36f7739dd1ddda6961bdcd0bf3d9e459feabdb1"
     },
     {
       "stock": "GOOGL",
-      "headline": "Google Reportedly Keeps Next-Gen AI Chips In-House — Cathie Wood Says AI Agents Put Google Search In Harm’s Way",
-      "url": "https://finnhub.io/api/news?id=464e23249454443aad8ba772e72d06d41f60c42e5b215aa4cfca4a1385009039"
+      "headline": "Nscale Reportedly Eyes Arrangements With Google, Nvidia After Delaying IPO Amid Financing Strain",
+      "url": "https://finnhub.io/api/news?id=39366ec16d6dd81255a99f591eae8eefb49241438852cebaf54db326d6b07857"
     }
   ]
 }
