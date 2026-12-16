@@ -1,60 +1,60 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "items": [
     {
+      "stock": "TSM",
+      "headline": "Taiwan Semiconductor Manufacturing (TSM) Hits Record 74% Foundry Share On AI Demand",
+      "url": "https://finnhub.io/api/news?id=7a74b549e2d27f400a0cfb458341ca243296278d34ba9d0e98ba3c1b08f8ef19"
+    },
+    {
       "stock": "CRWD",
-      "headline": "5 Best Quantum Computing and Post-Quantum Cybersecurity Stocks to Buy for 2027",
-      "url": "https://finnhub.io/api/news?id=258011bcf56584bdc3604891365f8b484c7909504b445ba89f77e0179e6c63f7"
+      "headline": "AI Stocks Hit by ‘Perfect Storm’: Dan Ives Says the 'Strong Will Get Stronger' — His 7 Stock Picks",
+      "url": "https://finnhub.io/api/news?id=b678f0b47b6dcd169d163067ad479f918399ebb5d3d5f3cdb965136f28904af9"
     },
     {
-      "stock": "AMZN",
-      "headline": "Nvidia Reportedly Extends AI Chip Payment Terms For Top Customers – Stops Sale Of Approved Chips To Chinese Customers",
-      "url": "https://finnhub.io/api/news?id=c965a5d017499366c8ec09b3c37abbbecff5a972cb645ec4f950a6fb7ad0cbc4"
+      "stock": "SNPS",
+      "headline": "Synopsys to Showcase AI-Powered Engineering Advancements at CES 2027",
+      "url": "https://finnhub.io/api/news?id=c01580a72078de53f6247992c51b4cebe81142895e9e7871ef4a091baaf81c0d"
     },
     {
-      "stock": "COHR",
-      "headline": "S&P 500 After-Hours Gainers: Postmarket Movers",
-      "url": "https://finnhub.io/api/news?id=c7f44986159f49bb6bdff94c9443fff25d17ede3b493aba283274346fa3c7e66"
+      "stock": "TSLA",
+      "headline": "The SpaceX and Tesla Merger Is No More. Which Is the Better Buy for 2027?",
+      "url": "https://finnhub.io/api/news?id=a6c09a31cbab22927a7bf1f22a95888f4c5a6e47bbd20ac1d0ab086bed538595"
     },
     {
-      "stock": "UBER",
-      "headline": "Could Rivian Actually Climb 85% After Its AI Day Selloff? Or Is Stifel Totally Wrong?",
-      "url": "https://finnhub.io/api/news?id=e140a2f2497ae53ac7cbcaee9631f01a1a94d5944b6554176b3e9b6ac20a94ec"
+      "stock": "ARM",
+      "headline": "Stock Market Today: Dow Wipes Out 2026 Gains As Nvidia Shares Drop On More China Chip News",
+      "url": "https://finnhub.io/api/news?id=6977ef098644260bdbd4841314f8e2fbc61fceb2ac36ffb9bc772249f39a6043"
+    },
+    {
+      "stock": "IONQ",
+      "headline": "Rigetti Computing Is Down 53% This Year Despite Today’s 5% Gain. What Will It Take to Get RGTI Stock Back to $22?",
+      "url": "https://finnhub.io/api/news?id=23a404f8988155a6177e70c262ceb4a2ecf74cf3c4cb2feb32fc443cc6748225"
     },
     {
       "stock": "AAOI",
-      "headline": "The Lumentum Merger Creates “$10 Billion in Operating Income”, Says Marvell’s CEO. Now It Has to Close",
-      "url": "https://finnhub.io/api/news?id=81cbcaac9ad74cf2c18659569ab7f66d7ac5068eddf274ee5d937901d04d26ae"
+      "headline": "Oracle, Nvidia, Anthropic, Cloudflare, Pfizer, Grail, and More Stocks That Explain Today’s Market",
+      "url": "https://finnhub.io/api/news?id=96c2d67c240bfedda67cc575d695b82bb9bf599d4adc7e192dae578dc042d850"
     },
     {
       "stock": "DE",
-      "headline": "Caterpillar’s 35% Drop Over 3 Months: Why One Wall Street Pro Predicts 67% Gains From Here",
-      "url": "https://finnhub.io/api/news?id=b3b69698f565ff1b68ca402826379a0d03aa59392e8316f2aae82a30c38ddf72"
+      "headline": "CNH Industrial Shares Rise Following BofA Upgrade and Higher Truist Price Target",
+      "url": "https://finnhub.io/api/news?id=a206c5f22300bc1a7e4c0d431768dfb6693113959efbcda4b94aa037fb9d9375"
     },
     {
       "stock": "ADSK",
-      "headline": "Globant Demonstrates the Impact of Its AI Pods Through Autodesk Assemble Modernization Project",
-      "url": "https://finnhub.io/api/news?id=c266691e5c1b8c3a6c38efde20b6fa9361d8559302b4ebdec2333b0f7fe68979"
+      "headline": "Can U.S. software stocks shake off AI volatility for a steadier 2027?",
+      "url": "https://finnhub.io/api/news?id=d0f28b1c0fbe517c16b121dd156f138a4411ac561350c4261724a207816e3084"
     },
     {
-      "stock": "DPRO",
-      "headline": "RCAT's Inventory Buildup: Fueling Growth or Straining Cash Flow?",
-      "url": "https://finnhub.io/api/news?id=a7afc0490b9e4834d7bbc1faed9bec42820a49007fdbd9d4b458039dd36d4408"
-    },
-    {
-      "stock": "IBM",
-      "headline": "How to Play IBM Stock as IBM Partners With Amazon on Red-Hot AI Agents",
-      "url": "https://finnhub.io/api/news?id=ed187af8aa220b8d4b94f3e5d24d5bd60c99b330b950098075186a9fe6de18d9"
-    },
-    {
-      "stock": "U",
-      "headline": "Take-Two Interactive Slides 7% Days After OpenAI Launched an Astra Model With Native Video. Is AI Coming for Video Game Makers?",
-      "url": "https://finnhub.io/api/news?id=2d042800901eedfd4ead6c44b36f7739dd1ddda6961bdcd0bf3d9e459feabdb1"
+      "stock": "QBTS",
+      "headline": "Rigetti Computing Is Down 53% This Year Despite Today’s 5% Gain. What Will It Take to Get RGTI Stock Back to $22?",
+      "url": "https://finnhub.io/api/news?id=23a404f8988155a6177e70c262ceb4a2ecf74cf3c4cb2feb32fc443cc6748225"
     },
     {
       "stock": "GOOGL",
-      "headline": "Nscale Reportedly Eyes Arrangements With Google, Nvidia After Delaying IPO Amid Financing Strain",
-      "url": "https://finnhub.io/api/news?id=39366ec16d6dd81255a99f591eae8eefb49241438852cebaf54db326d6b07857"
+      "headline": "Cathie Wood’s ARK Sees Musk’s SpaceX Beat OpenAI, Anthropic And Google In 80 Of 81 AI Scenarios — SPCX Could Generate $42 Trillion In Sales",
+      "url": "https://finnhub.io/api/news?id=c0339539c1a24db93073172e888cb617a8fd2b4b91a433fa4b61e01c9beda79c"
     }
   ]
 }
