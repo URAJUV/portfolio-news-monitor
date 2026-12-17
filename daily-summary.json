@@ -45,6 +45,41 @@
       "stock": "QBTS",
       "headline": "Trump Plans Export Curbs on Quantum Tech. IonQ’s CEO Already Calls Its R&D “a National Asset”",
       "url": "https://finnhub.io/api/news?id=2b0cf8eeb55f023eded2048a2a5a0cbe34bb5b915ca4c5a8c62f4c9da1ccfb56"
+    },
+    {
+      "stock": "MU",
+      "headline": "Scott Wapner Says the AI Bubble May Have Already Burst With Some Chip Stocks Down 50% to 60%",
+      "url": "https://finnhub.io/api/news?id=c300643b5783a3e16da3a7f5d0bcdf598e0ea1d17cb30f4038d393c1e67e67df"
+    },
+    {
+      "stock": "TSM",
+      "headline": "SpaceX Is Reportedly Building an AI Chip With Broadcom. Elon Musk Says That's 'Not True.' Is Broadcom Stock a Buy?",
+      "url": "https://finnhub.io/api/news?id=c218cff1a71801f1399cb1943c129eadeaa58c51b18b562313cb162603d6daef"
+    },
+    {
+      "stock": "CRWD",
+      "headline": "Ingext Launches the AI SOC That Responds, With Cloud Detection and Response for Microsoft 365",
+      "url": "https://finnhub.io/api/news?id=d802d6cb0cb80e5ee300aede8bcc0921a68287392170fae0190d3644bb04e6b9"
+    },
+    {
+      "stock": "AAOI",
+      "headline": "3 AI Optical Connectivity Stocks Investors Are Watching After Amazon’s Laser Chip Deal",
+      "url": "https://finnhub.io/api/news?id=bf7441bc64ae0c0cbd6a29c97a5728247b22ac7b065eeb578c18b0d4b65ff3ec"
+    },
+    {
+      "stock": "ADSK",
+      "headline": "Autodesk (ADSK) Rebuilt Assemble With AI Native Software, Cutting Engineering Effort 46%",
+      "url": "https://finnhub.io/api/news?id=51d971dc34d75697be8ec2dd613f357a5fc6999ca08fb6cf2a8d4098d3a48e4e"
+    },
+    {
+      "stock": "QBTS",
+      "headline": "D-Wave Quantum Sells First Gate-Model System Since Acquisition",
+      "url": "https://finnhub.io/api/news?id=5ab3fc2505d6fd825f7f9108bb6b608cd5248245ea17dab508ba50c3a24d7d52"
+    },
+    {
+      "stock": "RDDT",
+      "headline": "“No Company I’d Like to Own More Than Reddit,” Says Its CEO. The Stock Is Down 67%",
+      "url": "https://finnhub.io/api/news?id=a9962114db0f5e34c875c47292cde36114f971c27a7a63b0a64ad8641bd9cba0"
     }
   ]
 }
