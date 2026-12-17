@@ -1,160 +1,50 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "items": [
     {
+      "stock": "MU",
+      "headline": "Asia stocks rise on chipmaker gains; central bank decisions loom",
+      "url": "https://finnhub.io/api/news?id=70b10a547c52fb4df0bafd4dde20ecee97be5d1e73edeaad2441d5cfe7230792"
+    },
+    {
       "stock": "TSM",
-      "headline": "Taiwan Semiconductor Manufacturing (TSM) Hits Record 74% Foundry Share On AI Demand",
-      "url": "https://finnhub.io/api/news?id=7a74b549e2d27f400a0cfb458341ca243296278d34ba9d0e98ba3c1b08f8ef19"
+      "headline": "Taiwan Semiconductor Is 35% Below Its High. Cathie Wood Just Bought $11 Million More",
+      "url": "https://finnhub.io/api/news?id=6f6636f222f14e0caabc1efa7ae248b05d27b742ab83fac940798fdde5bacdde"
     },
     {
       "stock": "CRWD",
-      "headline": "AI Stocks Hit by ‘Perfect Storm’: Dan Ives Says the 'Strong Will Get Stronger' — His 7 Stock Picks",
-      "url": "https://finnhub.io/api/news?id=b678f0b47b6dcd169d163067ad479f918399ebb5d3d5f3cdb965136f28904af9"
+      "headline": "AI and cybersecurity are on a collision course, Anthropic investor talks cyber risks",
+      "url": "https://finnhub.io/api/news?id=578db4ce2edcf7c23ae4b8c173726d4161e4599d240874e3ec8f678260b89b1d"
     },
     {
-      "stock": "SNPS",
-      "headline": "Synopsys to Showcase AI-Powered Engineering Advancements at CES 2027",
-      "url": "https://finnhub.io/api/news?id=c01580a72078de53f6247992c51b4cebe81142895e9e7871ef4a091baaf81c0d"
+      "stock": "AMZN",
+      "headline": "Cathie Wood’s ARK Invest Loads Up On ABSI Stock For A Second Day, Offloads NVDA, AMZN, META, PLTR, SHOP",
+      "url": "https://finnhub.io/api/news?id=cbc6cf1d7e37e709bcbb64e6b6b5babfdef4bb006f8b15c15ed9585c01447116"
     },
     {
       "stock": "TSLA",
-      "headline": "The SpaceX and Tesla Merger Is No More. Which Is the Better Buy for 2027?",
-      "url": "https://finnhub.io/api/news?id=a6c09a31cbab22927a7bf1f22a95888f4c5a6e47bbd20ac1d0ab086bed538595"
+      "headline": "Tesla Shareholders Allege Musk Diverted $500 Million of Nvidia Chips to X and xAI. Now SpaceX Has an AI Unit That Brought In $7.56 Billion in the Third Quarter",
+      "url": "https://finnhub.io/api/news?id=bf99ecc35a76547cd002a6d266a3e5e00645ffbc0e40deb014a74007e4ddaae0"
     },
     {
-      "stock": "ARM",
-      "headline": "Stock Market Today: Dow Wipes Out 2026 Gains As Nvidia Shares Drop On More China Chip News",
-      "url": "https://finnhub.io/api/news?id=6977ef098644260bdbd4841314f8e2fbc61fceb2ac36ffb9bc772249f39a6043"
+      "stock": "HON",
+      "headline": "IonQ Deepens Partnership With Honeywell on Quantum Navigation",
+      "url": "https://finnhub.io/api/news?id=c0d636f44811efa89a6f10c1ba5f613459be9c25a87c9b5aed9517e5d378693f"
     },
     {
       "stock": "IONQ",
-      "headline": "Rigetti Computing Is Down 53% This Year Despite Today’s 5% Gain. What Will It Take to Get RGTI Stock Back to $22?",
-      "url": "https://finnhub.io/api/news?id=23a404f8988155a6177e70c262ceb4a2ecf74cf3c4cb2feb32fc443cc6748225"
+      "headline": "Trump Plans Export Curbs on Quantum Tech. IonQ’s CEO Already Calls Its R&D “a National Asset”",
+      "url": "https://finnhub.io/api/news?id=2b0cf8eeb55f023eded2048a2a5a0cbe34bb5b915ca4c5a8c62f4c9da1ccfb56"
     },
     {
-      "stock": "AAOI",
-      "headline": "Oracle, Nvidia, Anthropic, Cloudflare, Pfizer, Grail, and More Stocks That Explain Today’s Market",
-      "url": "https://finnhub.io/api/news?id=96c2d67c240bfedda67cc575d695b82bb9bf599d4adc7e192dae578dc042d850"
-    },
-    {
-      "stock": "DE",
-      "headline": "CNH Industrial Shares Rise Following BofA Upgrade and Higher Truist Price Target",
-      "url": "https://finnhub.io/api/news?id=a206c5f22300bc1a7e4c0d431768dfb6693113959efbcda4b94aa037fb9d9375"
-    },
-    {
-      "stock": "ADSK",
-      "headline": "Can U.S. software stocks shake off AI volatility for a steadier 2027?",
-      "url": "https://finnhub.io/api/news?id=d0f28b1c0fbe517c16b121dd156f138a4411ac561350c4261724a207816e3084"
+      "stock": "IBM",
+      "headline": "How Investors Are Reacting To IBM (IBM) AWS Cloud And AI Expansion",
+      "url": "https://finnhub.io/api/news?id=3e730918333e3cb30beafbe1f6d5e220ec3122b891dc5c49d565a26a1fde809b"
     },
     {
       "stock": "QBTS",
-      "headline": "Rigetti Computing Is Down 53% This Year Despite Today’s 5% Gain. What Will It Take to Get RGTI Stock Back to $22?",
-      "url": "https://finnhub.io/api/news?id=23a404f8988155a6177e70c262ceb4a2ecf74cf3c4cb2feb32fc443cc6748225"
-    },
-    {
-      "stock": "GOOGL",
-      "headline": "Cathie Wood’s ARK Sees Musk’s SpaceX Beat OpenAI, Anthropic And Google In 80 Of 81 AI Scenarios — SPCX Could Generate $42 Trillion In Sales",
-      "url": "https://finnhub.io/api/news?id=c0339539c1a24db93073172e888cb617a8fd2b4b91a433fa4b61e01c9beda79c"
-    },
-    {
-      "stock": "MU",
-      "headline": "Stock Market Today: Dow Wavers After Retail Report; Anthropic, Nvidia Rally (Live Coverage)",
-      "url": "https://finnhub.io/api/news?id=7ed91bf0a1900b97069af63e4e6d647ad12b0633da0ec69a34560d7b42542737"
-    },
-    {
-      "stock": "TSM",
-      "headline": "The Dow Wipes Out Its 2026 Gain as Hot Core Inflation Overshadows Oracle's Comeback",
-      "url": "https://finnhub.io/api/news?id=5da25fd701bd7c58cc2e679046e83c995ca717047a869ed13247eae5eaeee286"
-    },
-    {
-      "stock": "CRWD",
-      "headline": "Tenzai Launches Tenzai 72 to Find, Mitigate and Retest Vulnerabilities in 72 Hours",
-      "url": "https://finnhub.io/api/news?id=2917e2ab9c5d357aa8c3bdcdca1e41157053351002b6f0ab366af903aab07435"
-    },
-    {
-      "stock": "AMZN",
-      "headline": "Why software isn't going away as AI agents take over",
-      "url": "https://finnhub.io/api/news?id=e2381d66289119347fdf26c13a67e3814da020e589bc04d32de24a8e4bad744f"
-    },
-    {
-      "stock": "SNPS",
-      "headline": "SMTC vs. SNPS: Which AI Infrastructure Stock Has an Edge Right Now?",
-      "url": "https://finnhub.io/api/news?id=86b975141acacf237352df5926e7bad4e53119fa521cc8fb186f003fd36a328b"
-    },
-    {
-      "stock": "TSLA",
-      "headline": "Will Bill Ford Come Back As Ford CEO?",
-      "url": "https://finnhub.io/api/news?id=e25ce6b1d951a3de60ab96e01cf2e84cb82dc04812460fa9c40011758a538e02"
-    },
-    {
-      "stock": "ARM",
-      "headline": "Arm Sinks 18% in a Month as AI Chips Slide and SoftBank Questions Mount. Time to Buy?",
-      "url": "https://finnhub.io/api/news?id=04e1f8a0d3afb0371897c203cb9e8de69f0169840e587ab0ff405c8a9640486e"
-    },
-    {
-      "stock": "HON",
-      "headline": "Air Coolers - Global Strategic Business Report 2026: Capitalize on a Market Doubling to $3.6 Billion by 2032 - Track Daikin, Honeywell, Symphony, and Voltas",
-      "url": "https://finnhub.io/api/news?id=5c336e77cda29681ec873c7c2c7cdd5f5f476a756eecd32b65dbb175f15357e0"
-    },
-    {
-      "stock": "UBER",
-      "headline": "Ramp’s valuation nearly doubles in six months with $3B raise",
-      "url": "https://finnhub.io/api/news?id=9339dcd4cadc56cd892457fc25bd352070d7cf0812c7bc8e423f555fd469a524"
-    },
-    {
-      "stock": "QBTS",
-      "headline": "Rigetti Computing (RGTI) Jumps 7% on Bargain-Hunting",
-      "url": "https://finnhub.io/api/news?id=bca7dc3bc31d557791523820c317f4347a229b4d8a5f919c30709a159fa162b4"
-    },
-    {
-      "stock": "GOOGL",
-      "headline": "Staten Island Public Adjuster Republic Claims Associates Offers Free Thanksgiving Storm Flood Claim Evaluations as Federal Flood Insurance Is Extended Through March 2027",
-      "url": "https://finnhub.io/api/news?id=8660b55bb8817d66b6b4b143e41a6441f52f71a2406d26e3afd79022ad9589ff"
-    },
-    {
-      "stock": "TSM",
-      "headline": "Taiwan Semiconductor Manufacturing Company Limited Shareholders’ Meeting Resolutions of TSMC Arizona Corporation, a major subsidiary of TSMC",
-      "url": "https://finnhub.io/api/news?id=dcc1b538c1f433db55a0dc635678208a8783987937e5ac18f7afe80478acee8a"
-    },
-    {
-      "stock": "CRWD",
-      "headline": "AI's next gold rush could be in cybersecurity",
-      "url": "https://finnhub.io/api/news?id=57b3a43fa49dd5698c056d6b013a469bd9fe614f5cf803bf5d7d32cd083b083e"
-    },
-    {
-      "stock": "AMZN",
-      "headline": "Palo Alto Networks vs. Zscaler: One Cybersecurity Stock Is the Better Buy for 2027",
-      "url": "https://finnhub.io/api/news?id=580c626722cae3aaeb9949bf805486ef8fc71c02fd9437ffa25c9a18436a96dd"
-    },
-    {
-      "stock": "COHR",
-      "headline": "STMicroelectronics Soars 10% on Second Multibillion-Dollar Amazon Laser Deal: “The Only Semiconductor Player Globally”",
-      "url": "https://finnhub.io/api/news?id=b36e10142bce1fa9812031db09b2a3fa1b0ee3cfe399996e08f9c2f186233adb"
-    },
-    {
-      "stock": "TSLA",
-      "headline": "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
-      "url": "https://finnhub.io/api/news?id=4b77542442d78a689a3a96e5246141890e74fdecb0a66ffcd2a6dd10d29c96e5"
-    },
-    {
-      "stock": "HON",
-      "headline": "HVAC Controls - Global Strategic Business Report 2026: Capitalize on the $5.4 Billion Shift by 2032 Against  Honeywell, Siemens, Daikin Industries and Johnson Controls",
-      "url": "https://finnhub.io/api/news?id=16272e8e4acf323ce288672b24b6c4a2945c74cdfdc8c1ce25aab9c5c48ec38f"
-    },
-    {
-      "stock": "AAOI",
-      "headline": "There Are 2 Negatives for This AI Stock in Oracle’s Earnings",
-      "url": "https://finnhub.io/api/news?id=80588ebbcbcc5a37b7400546d888c6c2f8dda5308a21131223b434c683cd61dc"
-    },
-    {
-      "stock": "GOOGL",
-      "headline": "Why AI and cybersecurity are on a collision course",
-      "url": "https://finnhub.io/api/news?id=3e733d227924e8ca97b779f98ca7f96c07655c21dde1c60bbc43f99e9db78a69"
-    },
-    {
-      "stock": "RDDT",
-      "headline": "Wall Street resets Reddit stock target despite 53% sales jump",
-      "url": "https://finnhub.io/api/news?id=666ede2ee955741c7c768a54aed8bf7443fbd20f4af6aaa11725b38aa60db330"
+      "headline": "Trump Plans Export Curbs on Quantum Tech. IonQ’s CEO Already Calls Its R&D “a National Asset”",
+      "url": "https://finnhub.io/api/news?id=2b0cf8eeb55f023eded2048a2a5a0cbe34bb5b915ca4c5a8c62f4c9da1ccfb56"
     }
   ]
 }
