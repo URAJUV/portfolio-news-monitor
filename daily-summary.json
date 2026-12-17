@@ -80,6 +80,36 @@
       "stock": "RDDT",
       "headline": "“No Company I’d Like to Own More Than Reddit,” Says Its CEO. The Stock Is Down 67%",
       "url": "https://finnhub.io/api/news?id=a9962114db0f5e34c875c47292cde36114f971c27a7a63b0a64ad8641bd9cba0"
+    },
+    {
+      "stock": "AMZN",
+      "headline": "NYC's Amazon bill could do more harm than good, fmr. Instacart president explains",
+      "url": "https://finnhub.io/api/news?id=a12673a83e926a86c05351912e1e38a7d52ffd357e17e42a39233478aebda510"
+    },
+    {
+      "stock": "COHR",
+      "headline": "Coherent Stocks Surge 9.56% as Optical Networking Names Lead AI Rally",
+      "url": "https://finnhub.io/api/news?id=656d33b3424f9eb50f95fd06f7b90c1dc123b0ecde3a4aa42c6af9f8045318e9"
+    },
+    {
+      "stock": "SNPS",
+      "headline": "Why Synopsys, Inc. (SNPS) Could Be One of the Biggest AI Winners Through 2030",
+      "url": "https://finnhub.io/api/news?id=50e3d3d2655f5696ceaf6c00ff761d353a1a02e5f44ed2989131f7cc6460e4fa"
+    },
+    {
+      "stock": "ARM",
+      "headline": "Arm Holdings Stocks Jump 10.19% as UK Puts AI and Chips at Core of 10-Year Plan",
+      "url": "https://finnhub.io/api/news?id=22485704956b888b8fabd86dfcce9f2fd26470ca16e56142f6cc5c13d2e327eb"
+    },
+    {
+      "stock": "DE",
+      "headline": "Deere Just Raised Its Dividend Nearly 5% as the Farm Equipment Industry Shows Signs of Recovery",
+      "url": "https://finnhub.io/api/news?id=c011aa542ec77743e5e6d18437f37da3e67b20d10bc63126d9bf9af41e15b293"
+    },
+    {
+      "stock": "ADSK",
+      "headline": "ROP Gains From Robust Application Software Segment: What's Ahead?",
+      "url": "https://finnhub.io/api/news?id=859937e70c1756b5cb4b25197e26cbcd39ca23c253ea8135e5501ebed67bd1b4"
     }
   ]
 }
