@@ -145,6 +145,46 @@
       "stock": "TEAM",
       "headline": "Mid-Afternoon Market Update: Hooker Furniture Falls Following Downbeat Earnings; Immuron Shares Gain",
       "url": "https://finnhub.io/api/news?id=54f35d2a71a6b536600a4a2e5d1a3af48b0074d8abb1e5cbf403d8e6ebffdd03"
+    },
+    {
+      "stock": "MU",
+      "headline": "Micron Just Beat Earnings, Yet Plunged Nearly 10%. If You're Tired of AI Chip Whiplash, These 3 Boring Dividend Stocks Pay Over 5.5% for 2027.",
+      "url": "https://finnhub.io/api/news?id=39cf236df29e7ffe1a2d804b4f70e2f280bfb03467b5ae5232d2bb3c3f0e3c9e"
+    },
+    {
+      "stock": "TSM",
+      "headline": "AMD: A $300 Billion AI Reckoning Is Coming",
+      "url": "https://finnhub.io/api/news?id=aca7e8fb5b98d379752f36d0e5e32ccabb57574fde30fc1baa615672a0fa8035"
+    },
+    {
+      "stock": "CRWD",
+      "headline": "Cybersecurity’s ‘New Golden Age’ Makes SentinelOne’s Future Look Bright",
+      "url": "https://finnhub.io/api/news?id=23e6e815f735f7b3746bef1b30b37e097d3e310aa5dbea6ef68fe0c8f415ad8a"
+    },
+    {
+      "stock": "SNPS",
+      "headline": "These 3 Stocks Have Some of Wall Street’s Most Bullish Targets",
+      "url": "https://finnhub.io/api/news?id=2c1b35813a199c2ddca0dd46feed785d268a3477a24f56f37522d72d16e29ba5"
+    },
+    {
+      "stock": "ARM",
+      "headline": "Arm Holdings Stocks Slip 2.29% as the AI Chip Rally Cools",
+      "url": "https://finnhub.io/api/news?id=69b356a72084a356cf5f96226ba8cb4f6c6cb123dd6c1062f630665924d96720"
+    },
+    {
+      "stock": "HON",
+      "headline": "Honeywell International (HON) Could Be 14% Below Fair Value On AI And Biomethane Moves",
+      "url": "https://finnhub.io/api/news?id=d16048b4860433d459da16919e146ecdc30fa9fec70fec811eb4d766772615df"
+    },
+    {
+      "stock": "UBER",
+      "headline": "Sector Update: Consumer Stocks Gain Friday Afternoon",
+      "url": "https://finnhub.io/api/news?id=a8966ced6da951db7417e8ccd5c4235cdfb7516827c8ac1df5ddfc2cde4fa05d"
+    },
+    {
+      "stock": "NFLX",
+      "headline": "Disney Just Raised Its Dividend 33% and Finally Surpassed Its Pre-Pandemic Payout",
+      "url": "https://finnhub.io/api/news?id=14db5ba450888b7e956a9648d38eb3dd3dc063577bf268fbf36dfc0d9ba18600"
     }
   ]
 }
