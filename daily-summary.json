@@ -1,115 +1,35 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "items": [
     {
-      "stock": "MU",
-      "headline": "Asia stocks rise on chipmaker gains; central bank decisions loom",
-      "url": "https://finnhub.io/api/news?id=70b10a547c52fb4df0bafd4dde20ecee97be5d1e73edeaad2441d5cfe7230792"
-    },
-    {
-      "stock": "TSM",
-      "headline": "Taiwan Semiconductor Is 35% Below Its High. Cathie Wood Just Bought $11 Million More",
-      "url": "https://finnhub.io/api/news?id=6f6636f222f14e0caabc1efa7ae248b05d27b742ab83fac940798fdde5bacdde"
-    },
-    {
-      "stock": "CRWD",
-      "headline": "AI and cybersecurity are on a collision course, Anthropic investor talks cyber risks",
-      "url": "https://finnhub.io/api/news?id=578db4ce2edcf7c23ae4b8c173726d4161e4599d240874e3ec8f678260b89b1d"
-    },
-    {
-      "stock": "AMZN",
-      "headline": "Cathie Wood’s ARK Invest Loads Up On ABSI Stock For A Second Day, Offloads NVDA, AMZN, META, PLTR, SHOP",
-      "url": "https://finnhub.io/api/news?id=cbc6cf1d7e37e709bcbb64e6b6b5babfdef4bb006f8b15c15ed9585c01447116"
-    },
-    {
-      "stock": "TSLA",
-      "headline": "Tesla Shareholders Allege Musk Diverted $500 Million of Nvidia Chips to X and xAI. Now SpaceX Has an AI Unit That Brought In $7.56 Billion in the Third Quarter",
-      "url": "https://finnhub.io/api/news?id=bf99ecc35a76547cd002a6d266a3e5e00645ffbc0e40deb014a74007e4ddaae0"
-    },
-    {
-      "stock": "HON",
-      "headline": "IonQ Deepens Partnership With Honeywell on Quantum Navigation",
-      "url": "https://finnhub.io/api/news?id=c0d636f44811efa89a6f10c1ba5f613459be9c25a87c9b5aed9517e5d378693f"
-    },
-    {
-      "stock": "IONQ",
-      "headline": "Trump Plans Export Curbs on Quantum Tech. IonQ’s CEO Already Calls Its R&D “a National Asset”",
-      "url": "https://finnhub.io/api/news?id=2b0cf8eeb55f023eded2048a2a5a0cbe34bb5b915ca4c5a8c62f4c9da1ccfb56"
-    },
-    {
-      "stock": "IBM",
-      "headline": "How Investors Are Reacting To IBM (IBM) AWS Cloud And AI Expansion",
-      "url": "https://finnhub.io/api/news?id=3e730918333e3cb30beafbe1f6d5e220ec3122b891dc5c49d565a26a1fde809b"
-    },
-    {
-      "stock": "QBTS",
-      "headline": "Trump Plans Export Curbs on Quantum Tech. IonQ’s CEO Already Calls Its R&D “a National Asset”",
-      "url": "https://finnhub.io/api/news?id=2b0cf8eeb55f023eded2048a2a5a0cbe34bb5b915ca4c5a8c62f4c9da1ccfb56"
-    },
-    {
-      "stock": "MU",
-      "headline": "Scott Wapner Says the AI Bubble May Have Already Burst With Some Chip Stocks Down 50% to 60%",
-      "url": "https://finnhub.io/api/news?id=c300643b5783a3e16da3a7f5d0bcdf598e0ea1d17cb30f4038d393c1e67e67df"
-    },
-    {
-      "stock": "TSM",
-      "headline": "SpaceX Is Reportedly Building an AI Chip With Broadcom. Elon Musk Says That's 'Not True.' Is Broadcom Stock a Buy?",
-      "url": "https://finnhub.io/api/news?id=c218cff1a71801f1399cb1943c129eadeaa58c51b18b562313cb162603d6daef"
-    },
-    {
-      "stock": "CRWD",
-      "headline": "Ingext Launches the AI SOC That Responds, With Cloud Detection and Response for Microsoft 365",
-      "url": "https://finnhub.io/api/news?id=d802d6cb0cb80e5ee300aede8bcc0921a68287392170fae0190d3644bb04e6b9"
+      "stock": "ARM",
+      "headline": "Oracle Soars 7% as Chip Export Relief Revives AI Trade and Stargate Pipeline Wins Approval",
+      "url": "https://finnhub.io/api/news?id=a1452a84477a7e6693908625518e0a44cdfbc6a5de44f5d9263324c2eeca0356"
     },
     {
       "stock": "AAOI",
-      "headline": "3 AI Optical Connectivity Stocks Investors Are Watching After Amazon’s Laser Chip Deal",
-      "url": "https://finnhub.io/api/news?id=bf7441bc64ae0c0cbd6a29c97a5728247b22ac7b065eeb578c18b0d4b65ff3ec"
-    },
-    {
-      "stock": "ADSK",
-      "headline": "Autodesk (ADSK) Rebuilt Assemble With AI Native Software, Cutting Engineering Effort 46%",
-      "url": "https://finnhub.io/api/news?id=51d971dc34d75697be8ec2dd613f357a5fc6999ca08fb6cf2a8d4098d3a48e4e"
-    },
-    {
-      "stock": "QBTS",
-      "headline": "D-Wave Quantum Sells First Gate-Model System Since Acquisition",
-      "url": "https://finnhub.io/api/news?id=5ab3fc2505d6fd825f7f9108bb6b608cd5248245ea17dab508ba50c3a24d7d52"
-    },
-    {
-      "stock": "RDDT",
-      "headline": "“No Company I’d Like to Own More Than Reddit,” Says Its CEO. The Stock Is Down 67%",
-      "url": "https://finnhub.io/api/news?id=a9962114db0f5e34c875c47292cde36114f971c27a7a63b0a64ad8641bd9cba0"
-    },
-    {
-      "stock": "AMZN",
-      "headline": "NYC's Amazon bill could do more harm than good, fmr. Instacart president explains",
-      "url": "https://finnhub.io/api/news?id=a12673a83e926a86c05351912e1e38a7d52ffd357e17e42a39233478aebda510"
-    },
-    {
-      "stock": "COHR",
-      "headline": "Coherent Stocks Surge 9.56% as Optical Networking Names Lead AI Rally",
-      "url": "https://finnhub.io/api/news?id=656d33b3424f9eb50f95fd06f7b90c1dc123b0ecde3a4aa42c6af9f8045318e9"
-    },
-    {
-      "stock": "SNPS",
-      "headline": "Why Synopsys, Inc. (SNPS) Could Be One of the Biggest AI Winners Through 2030",
-      "url": "https://finnhub.io/api/news?id=50e3d3d2655f5696ceaf6c00ff761d353a1a02e5f44ed2989131f7cc6460e4fa"
-    },
-    {
-      "stock": "ARM",
-      "headline": "Arm Holdings Stocks Jump 10.19% as UK Puts AI and Chips at Core of 10-Year Plan",
-      "url": "https://finnhub.io/api/news?id=22485704956b888b8fabd86dfcce9f2fd26470ca16e56142f6cc5c13d2e327eb"
+      "headline": "Coherent Climbs 4% as Trump’s Chip Talks With Xi Add Fuel to a Rally Sparked by Bank of America’s Upgrade and $325 Price Target",
+      "url": "https://finnhub.io/api/news?id=9ed367afc9d3bb41e5487d702321c5cbd0e8d0469fb2781d18cc6b3ae7323080"
     },
     {
       "stock": "DE",
-      "headline": "Deere Just Raised Its Dividend Nearly 5% as the Farm Equipment Industry Shows Signs of Recovery",
-      "url": "https://finnhub.io/api/news?id=c011aa542ec77743e5e6d18437f37da3e67b20d10bc63126d9bf9af41e15b293"
+      "headline": "The Hidden Reason Dividend Hikes Lift Stocks, Seen in GE Vernova",
+      "url": "https://finnhub.io/api/news?id=89c5df20c108a9b5af588d817c73b104ea82a9cce92cefc8b31f389235f79580"
     },
     {
-      "stock": "ADSK",
-      "headline": "ROP Gains From Robust Application Software Segment: What's Ahead?",
-      "url": "https://finnhub.io/api/news?id=859937e70c1756b5cb4b25197e26cbcd39ca23c253ea8135e5501ebed67bd1b4"
+      "stock": "IBM",
+      "headline": "Meta Reportedly Plans To Float Enterprise Version Of Muse AI In First Half Of 2027",
+      "url": "https://finnhub.io/api/news?id=3be6e304e3c5ecf5bb1448c7599aa90d690437e73c6b9019b45c5052339c0a89"
+    },
+    {
+      "stock": "QBTS",
+      "headline": "D-Wave Secures First Gate-Model Quantum Computer Customer Through $15 Million QuantumCT Agreement",
+      "url": "https://finnhub.io/api/news?id=ff0b46c9dd38ab29c697807e488210161ea1078c4a3a6a3d0681263ccf4cd3f8"
+    },
+    {
+      "stock": "U",
+      "headline": "Roth MKM Raises Its Roblox Target to $85. Is It Still Too Low?",
+      "url": "https://finnhub.io/api/news?id=462e8084851153bd0afe2d04fbd24e26d340471446b4f43f3970c674df3c8f88"
     }
   ]
 }
