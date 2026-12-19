@@ -95,6 +95,26 @@
       "stock": "RDDT",
       "headline": "Reddit’s Expiring Google Deal Could Pave the Way for a Bigger AI Business",
       "url": "https://finnhub.io/api/news?id=3d908bb324981378b1f136efd2bad0ad4741c4fba9c206aa7e0b7aa8cf933176"
+    },
+    {
+      "stock": "MU",
+      "headline": "Micron’s China Sales Are Down to the “Single-Digit Range,” Says Its CEO. China’s Order Cuts Target SK Hynix Instead",
+      "url": "https://finnhub.io/api/news?id=5e7d6f4974efd89a473228829fce92c9437061d9794704038e599845ce16faee"
+    },
+    {
+      "stock": "TSM",
+      "headline": "‘Not True’: Elon Musk Shuts Down Report of SpaceX-Broadcom AI Chip Deal",
+      "url": "https://finnhub.io/api/news?id=a812cd07503414dc92950caf1a2b215649a13109ecc954fbcd4639ff7edc2020"
+    },
+    {
+      "stock": "TSLA",
+      "headline": "Musk: Used Model S or X With AI4 Will “Ultimately Exceed Their Original Price.” Tesla’s Falling Deliveries Need That",
+      "url": "https://finnhub.io/api/news?id=364a2b296e16a1c5c9ac4ae3f2cf42149dd78a9c42103578f6f5b2dd9cd789c4"
+    },
+    {
+      "stock": "U",
+      "headline": "Tyler Technologies shares are trading lower after the company reported worse-than-expected Q4 financial results and issued FY26 GAAP EPS guidance with its midpoint below estimates. Also, the company issued FY26 sales guidance below estimates.",
+      "url": "https://finnhub.io/api/news?id=3513872879879e9eb184d24a23e6e006684b2c789d96c6f164811b117be7f226"
     }
   ]
 }
