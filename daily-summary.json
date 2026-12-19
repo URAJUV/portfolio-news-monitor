@@ -115,6 +115,21 @@
       "stock": "U",
       "headline": "Tyler Technologies shares are trading lower after the company reported worse-than-expected Q4 financial results and issued FY26 GAAP EPS guidance with its midpoint below estimates. Also, the company issued FY26 sales guidance below estimates.",
       "url": "https://finnhub.io/api/news?id=3513872879879e9eb184d24a23e6e006684b2c789d96c6f164811b117be7f226"
+    },
+    {
+      "stock": "MU",
+      "headline": "Bank of America resets Micron stock price target after earnings",
+      "url": "https://finnhub.io/api/news?id=7b4c3492addcd9bceb2bb17aa015cdeeb42880bb805f7ae3302ed32488496fce"
+    },
+    {
+      "stock": "CRWD",
+      "headline": "US Stock Indices End Week Higher Amid Rebound In AI Trade— ANT, BB, MSFT, NKE In Focus",
+      "url": "https://finnhub.io/api/news?id=f4f67480bac3d5396d7691f31063d94258f54dceabca19ade0e3df919805e596"
+    },
+    {
+      "stock": "IBM",
+      "headline": "Dow Jones Top Gainers in Today's US Session: Cisco Systems Leads",
+      "url": "https://finnhub.io/api/news?id=16281d6523e603d0c1bee5d51f1abed1525a2e6bc4e68d8c815523bc03d61de5"
     }
   ]
 }
