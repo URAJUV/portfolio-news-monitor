@@ -1,190 +1,35 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "items": [
     {
-      "stock": "ARM",
-      "headline": "Oracle Soars 7% as Chip Export Relief Revives AI Trade and Stargate Pipeline Wins Approval",
-      "url": "https://finnhub.io/api/news?id=a1452a84477a7e6693908625518e0a44cdfbc6a5de44f5d9263324c2eeca0356"
-    },
-    {
-      "stock": "AAOI",
-      "headline": "Coherent Climbs 4% as Trump’s Chip Talks With Xi Add Fuel to a Rally Sparked by Bank of America’s Upgrade and $325 Price Target",
-      "url": "https://finnhub.io/api/news?id=9ed367afc9d3bb41e5487d702321c5cbd0e8d0469fb2781d18cc6b3ae7323080"
-    },
-    {
-      "stock": "DE",
-      "headline": "The Hidden Reason Dividend Hikes Lift Stocks, Seen in GE Vernova",
-      "url": "https://finnhub.io/api/news?id=89c5df20c108a9b5af588d817c73b104ea82a9cce92cefc8b31f389235f79580"
-    },
-    {
-      "stock": "IBM",
-      "headline": "Meta Reportedly Plans To Float Enterprise Version Of Muse AI In First Half Of 2027",
-      "url": "https://finnhub.io/api/news?id=3be6e304e3c5ecf5bb1448c7599aa90d690437e73c6b9019b45c5052339c0a89"
-    },
-    {
-      "stock": "QBTS",
-      "headline": "D-Wave Secures First Gate-Model Quantum Computer Customer Through $15 Million QuantumCT Agreement",
-      "url": "https://finnhub.io/api/news?id=ff0b46c9dd38ab29c697807e488210161ea1078c4a3a6a3d0681263ccf4cd3f8"
-    },
-    {
-      "stock": "U",
-      "headline": "Roth MKM Raises Its Roblox Target to $85. Is It Still Too Low?",
-      "url": "https://finnhub.io/api/news?id=462e8084851153bd0afe2d04fbd24e26d340471446b4f43f3970c674df3c8f88"
-    },
-    {
       "stock": "MU",
-      "headline": "Micron Stock Slumps Overnight Even As Sanjay Mehrotra Talks About ‘Most Exciting’ Physical AI Opportunities Thanks to Humanoid Robots",
-      "url": "https://finnhub.io/api/news?id=f617cb1f7604edebfce2ceb12ed18b679a213f6af88b5e884d27f8814fb04eab"
+      "headline": "SYLD Yields Just 1.9% in Dividends. The Cambria ETF Picks Its 100 Stocks for Buybacks and Debt Paydown Too",
+      "url": "https://finnhub.io/api/news?id=6a8ae794b183e9ac3a6b47ff997edc7a92a121aa8029800265f284075a6e5d8c"
     },
     {
-      "stock": "TSM",
-      "headline": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea",
-      "url": "https://finnhub.io/api/news?id=13977c4eb2ba3148e5c668942b901db1e2594a2c2aca637d02d497cb5e2fc8ec"
-    },
-    {
-      "stock": "CRWD",
-      "headline": "Ex-Cisco CEO John Chambers Sees Up to 40% Odds of a 2027 Recession",
-      "url": "https://finnhub.io/api/news?id=242beeb12dc9f3d8cf61f8136d98369ef6d9c4a46af9b3d53ce5c24978a87388"
-    },
-    {
-      "stock": "SHLS",
-      "headline": "Is Shoals Technologies Group (SHLS) Reasonable After Merger Investigations?",
-      "url": "https://finnhub.io/api/news?id=0f123cb8e8ea32304297ccfe99dc8183b8ea0741213c0dd005394bcd9aa0b80b"
-    },
-    {
-      "stock": "AMPX",
-      "headline": "EnerSys' Precision Power Segment Fuels Growth: Can It Sustain?",
-      "url": "https://finnhub.io/api/news?id=17d88fa10d5340f0dcf900a60fcfb49f4557d7a64c0b6699b681e8295b71cbad"
+      "stock": "COHR",
+      "headline": "AI Datacenter Demand Powers Coherent's Record Revenue Growth",
+      "url": "https://finnhub.io/api/news?id=15a3ac2b25fbcdf2f191f24d5c109bdb4922b599ae852683d5376c1b3692244c"
     },
     {
       "stock": "ARM",
-      "headline": "Arm Holdings (ARM) Backs Open Source AI Hardware Standard For Robotics",
-      "url": "https://finnhub.io/api/news?id=388286a12a33b0b8dc9900ecf32655b05fbf6652dc94d9571339a03f9f9833d8"
-    },
-    {
-      "stock": "HON",
-      "headline": "Honeywell International Inc. (HON) Rises But Trails Market: What Investors Should Know",
-      "url": "https://finnhub.io/api/news?id=2c286e239d7fe782f300235892d482f9797a50c0e1811c9aafb14383fe900787"
+      "headline": "ARM's Expanding AI Opportunity: Is the Stock Still a Hold?",
+      "url": "https://finnhub.io/api/news?id=9685d0d2015880e6473eb4a88636f9abd9922550710cdfda487c80685078cce5"
     },
     {
       "stock": "SONY",
-      "headline": "Here's who gets paid when Avengers: Doomsday hits theaters",
-      "url": "https://finnhub.io/api/news?id=9065ee662c30d5d67429df73839ba89025fe7d4d462722a2c44316c69cc53b76"
+      "headline": "4K UHD AI-Powered Webcam Market Forecast to Grow from $1.08 Billion (2026) to $2.48 Billion by 2032, Profiling Logitech, Microsoft, Sony & 22 Other Key Players",
+      "url": "https://finnhub.io/api/news?id=c27c27bc47d9a651617e2715acc7abddd908d13df604d989bff192fd2003d79d"
     },
     {
-      "stock": "IONQ",
-      "headline": "IonQ vs. SoundHound AI: Is the Quantum Computing or Artificial Intelligence Stock the Better Buy for 2027?",
-      "url": "https://finnhub.io/api/news?id=8966dace2acb1717abf220ee0b46b1a2b758058117a00dd4edbf7ab30d122712"
+      "stock": "U",
+      "headline": "AppLovin Soars 9%, Trade Desk Up 6% as Zacks Sees AI Stocks Showing “Encouraging Signs of Life”",
+      "url": "https://finnhub.io/api/news?id=ff01a538bc52e75b392e53f0bb4efbafdc17c16a017bec193354979759c282f8"
     },
     {
-      "stock": "DE",
-      "headline": "Why GE Vernova’s Dividend Hike Was Strategically Brilliant",
-      "url": "https://finnhub.io/api/news?id=df54bdda227233690a21e0a39f356b3d32a4f54cd9244d3e9479b67ad3346152"
-    },
-    {
-      "stock": "QBTS",
-      "headline": "Rigetti Computing Is Still Down 50% This Year Despite a 6% Gain Today Alongside IonQ. Can RGTI Stock Hit $14 by the End of 2027?",
-      "url": "https://finnhub.io/api/news?id=8c4144aa29e3889d3e822a329c0c5b3857ba3280c6b291c2e17f9e1f7496b7f6"
-    },
-    {
-      "stock": "TEAM",
-      "headline": "ROP Gains From Robust Application Software Segment: What's Ahead?",
-      "url": "https://finnhub.io/api/news?id=859937e70c1756b5cb4b25197e26cbcd39ca23c253ea8135e5501ebed67bd1b4"
-    },
-    {
-      "stock": "NFLX",
-      "headline": "‘Does He Know You Pay for Cable TV?’: Ross Gerber Slams Zohran Mamdani After NYC Mayor Pushes Back Against Netflix FIFA Deal",
-      "url": "https://finnhub.io/api/news?id=4b98430f3c4c7dc1f1bdf4ac2ab0f5314579749f75edde3896bc09df44e71a1b"
-    },
-    {
-      "stock": "RDDT",
-      "headline": "Reddit’s Google risk explained as data deal enters final 120-day stage",
-      "url": "https://finnhub.io/api/news?id=93a8cceebbdd01fb0b5758dff8344f6255365160fd83e9d6a2d71fb781bcbf16"
-    },
-    {
-      "stock": "TSM",
-      "headline": "ASML Holding vs. Dell Technologies: Which AI-Driven Company Is Seeing Stronger Revenue Trends?",
-      "url": "https://finnhub.io/api/news?id=49f4d4a46b36f7421eedd52a6e5e5cc55fe24b5c4bd11164b078a49cbe0318b0"
-    },
-    {
-      "stock": "CRWD",
-      "headline": "Okta Just Gained 15% in a Month. Its CEO Says Cyber “Shouldn’t Get Paid on Hype and Fear.” Take Profits?",
-      "url": "https://finnhub.io/api/news?id=6fc445c5cdb0116b556f21c61df7322124b551f71a9d54d1b4c9476a3ec1252b"
-    },
-    {
-      "stock": "SNPS",
-      "headline": "Peter Thiel's AI Bet Signals Shift for Software Stocks",
-      "url": "https://finnhub.io/api/news?id=e6b06c239edaa17a2343d94003a5ee94f35e57cac2005d729ef4325dc6105d5b"
-    },
-    {
-      "stock": "ARM",
-      "headline": "3 AI Infrastructure Stocks Retail Investors Are Watching After Anthropic’s IPO",
-      "url": "https://finnhub.io/api/news?id=263ca496a84eda8832fbbf8b237f239f41e2bedcc76628abd49ea595ff0c7e90"
-    },
-    {
-      "stock": "HON",
-      "headline": "3M Gains From Strength in Safety & Industrial Unit: Can It Sustain?",
-      "url": "https://finnhub.io/api/news?id=06dbbd15f8b8f54f1384ca3482a7c8a1e372789b58f7eb48348c456d7c1fbd2c"
-    },
-    {
-      "stock": "UBER",
-      "headline": "Darden Set To Extend Breakout On Q2 Results, Outlook, Uber Partnership",
-      "url": "https://finnhub.io/api/news?id=c98db70ee8136c16ecd3cda736ef07f0ab30561094ae3289a4a0604ce2ed0356"
-    },
-    {
-      "stock": "DE",
-      "headline": "Caterpillar Is Down 9% in 2026 While Deere Gained 29.4%. Now Barclays Has Upgraded It",
-      "url": "https://finnhub.io/api/news?id=159146ead4d969f29360c4b7f00d99fd7ca07f9a8f8957b08ab913d9601f2530"
-    },
-    {
-      "stock": "ADSK",
-      "headline": "AI in Construction - Global Strategic Business Report 2026: Capitalize on 29.7% CAGR to Secure the $17.1 Billion 2032 Market with Autodesk, Accenture, Adastra, AedoAI and Aurecon",
-      "url": "https://finnhub.io/api/news?id=9d7fe12cf067b41dfa39504c22ed9fb440c0f2b74de014533c5b35d898515484"
-    },
-    {
-      "stock": "TEAM",
-      "headline": "Mid-Afternoon Market Update: Hooker Furniture Falls Following Downbeat Earnings; Immuron Shares Gain",
-      "url": "https://finnhub.io/api/news?id=54f35d2a71a6b536600a4a2e5d1a3af48b0074d8abb1e5cbf403d8e6ebffdd03"
-    },
-    {
-      "stock": "MU",
-      "headline": "Micron Just Beat Earnings, Yet Plunged Nearly 10%. If You're Tired of AI Chip Whiplash, These 3 Boring Dividend Stocks Pay Over 5.5% for 2027.",
-      "url": "https://finnhub.io/api/news?id=39cf236df29e7ffe1a2d804b4f70e2f280bfb03467b5ae5232d2bb3c3f0e3c9e"
-    },
-    {
-      "stock": "TSM",
-      "headline": "AMD: A $300 Billion AI Reckoning Is Coming",
-      "url": "https://finnhub.io/api/news?id=aca7e8fb5b98d379752f36d0e5e32ccabb57574fde30fc1baa615672a0fa8035"
-    },
-    {
-      "stock": "CRWD",
-      "headline": "Cybersecurity’s ‘New Golden Age’ Makes SentinelOne’s Future Look Bright",
-      "url": "https://finnhub.io/api/news?id=23e6e815f735f7b3746bef1b30b37e097d3e310aa5dbea6ef68fe0c8f415ad8a"
-    },
-    {
-      "stock": "SNPS",
-      "headline": "These 3 Stocks Have Some of Wall Street’s Most Bullish Targets",
-      "url": "https://finnhub.io/api/news?id=2c1b35813a199c2ddca0dd46feed785d268a3477a24f56f37522d72d16e29ba5"
-    },
-    {
-      "stock": "ARM",
-      "headline": "Arm Holdings Stocks Slip 2.29% as the AI Chip Rally Cools",
-      "url": "https://finnhub.io/api/news?id=69b356a72084a356cf5f96226ba8cb4f6c6cb123dd6c1062f630665924d96720"
-    },
-    {
-      "stock": "HON",
-      "headline": "Honeywell International (HON) Could Be 14% Below Fair Value On AI And Biomethane Moves",
-      "url": "https://finnhub.io/api/news?id=d16048b4860433d459da16919e146ecdc30fa9fec70fec811eb4d766772615df"
-    },
-    {
-      "stock": "UBER",
-      "headline": "Sector Update: Consumer Stocks Gain Friday Afternoon",
-      "url": "https://finnhub.io/api/news?id=a8966ced6da951db7417e8ccd5c4235cdfb7516827c8ac1df5ddfc2cde4fa05d"
-    },
-    {
-      "stock": "NFLX",
-      "headline": "Disney Just Raised Its Dividend 33% and Finally Surpassed Its Pre-Pandemic Payout",
-      "url": "https://finnhub.io/api/news?id=14db5ba450888b7e956a9648d38eb3dd3dc063577bf268fbf36dfc0d9ba18600"
+      "stock": "GOOGL",
+      "headline": "Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development",
+      "url": "https://finnhub.io/api/news?id=5950bf9c8cb8ca7d0297fe70c8599a761c5efa0a393e275b0fce7c3b1b9705a4"
     }
   ]
 }
