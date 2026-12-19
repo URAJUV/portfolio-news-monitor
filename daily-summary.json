@@ -60,6 +60,41 @@
       "stock": "RDDT",
       "headline": "S&P 500 Top Movers in Today's US Session: Gainers and Losers",
       "url": "https://finnhub.io/api/news?id=11bc45e4fd5a918ffacecd9ecb83d3021a726d086e278f936a6e45f76e2dfbe5"
+    },
+    {
+      "stock": "TSM",
+      "headline": "Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling",
+      "url": "https://finnhub.io/api/news?id=d589a3f99271901223155ab9d9eda417cedc93d545e678fe76490c3d52a529e8"
+    },
+    {
+      "stock": "CRWD",
+      "headline": "Wells Fargo Raises Its Zscaler Target to $315. Is It Still Too Low?",
+      "url": "https://finnhub.io/api/news?id=6ad1f889405b0200a33e708c9530f0790c72ee06b493cd72c19bc470d3e29740"
+    },
+    {
+      "stock": "AMZN",
+      "headline": "AI Is “Driving a Third of the Growth of the Economy,” per Rick Rieder. A Capex Pause Hits Everyone",
+      "url": "https://finnhub.io/api/news?id=261a4e15da2c472bc35e0d56edebd70d7c58ec42162129122ca637d8ae58be15"
+    },
+    {
+      "stock": "HON",
+      "headline": "Dow Jones Top Gainers in Today's US Session: Cisco Systems Leads",
+      "url": "https://finnhub.io/api/news?id=16281d6523e603d0c1bee5d51f1abed1525a2e6bc4e68d8c815523bc03d61de5"
+    },
+    {
+      "stock": "DE",
+      "headline": "Goldman Likes “Heavy Assets, Low Obsolescence” Stocks AI Can’t Disrupt. Caterpillar and Exxon Fit the Bill",
+      "url": "https://finnhub.io/api/news?id=86cf93ce3ee69b3cbc658d1ea773ac938e22b9a4885d0585514e7737097ece89"
+    },
+    {
+      "stock": "GOOGL",
+      "headline": "Opinion: “99% of the Population” Will Barely Feel AI, per Elad Gil. So Who Pays for Microsoft’s Build?",
+      "url": "https://finnhub.io/api/news?id=55f88546dfe723263fdfd678aae7fb9209f168c16b6d6ec9f3a6baa6fed46bff"
+    },
+    {
+      "stock": "RDDT",
+      "headline": "Reddit’s Expiring Google Deal Could Pave the Way for a Bigger AI Business",
+      "url": "https://finnhub.io/api/news?id=3d908bb324981378b1f136efd2bad0ad4741c4fba9c206aa7e0b7aa8cf933176"
     }
   ]
 }
