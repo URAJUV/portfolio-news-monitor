@@ -15,6 +15,26 @@
       "stock": "GOOGL",
       "headline": "Cramer’s OpenAI warning sends a signal to Oracle stock investors",
       "url": "https://finnhub.io/api/news?id=041801a93663b91cfae968565c88b856987ef1cac879b00d5ba87a34634ab14e"
+    },
+    {
+      "stock": "AMZN",
+      "headline": "2 No-Brainer E-Commerce Stocks to Buy Hand Over Fist Before 2027",
+      "url": "https://finnhub.io/api/news?id=b8657e03bd332c78c2f78c1c7647fa72c8101f3a46d34c18c7ef9c52dbfbbe74"
+    },
+    {
+      "stock": "TSLA",
+      "headline": "Prediction: Where SpaceX Stock Goes After the Tesla Merger Decision",
+      "url": "https://finnhub.io/api/news?id=f50c551c6200a6322044f9203c287717b5f36be70b2a7f408e2ac01aa09536ac"
+    },
+    {
+      "stock": "ARM",
+      "headline": "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’",
+      "url": "https://finnhub.io/api/news?id=a8c22776c8ed5fbd91737724580fd8c9cce83f020c55c5f33715169fd711aecb"
+    },
+    {
+      "stock": "TEAM",
+      "headline": "Nvidia Selloff Puts Palo Alto Networks Stock And AI Software Growth Back On Watch",
+      "url": "https://finnhub.io/api/news?id=570e4764d3a1aff4384dfc363b6a28fc21b43c26b4b1911670a798e44e0b95b4"
     }
   ]
 }
