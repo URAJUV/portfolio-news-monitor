@@ -1,135 +1,20 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "items": [
     {
-      "stock": "MU",
-      "headline": "SYLD Yields Just 1.9% in Dividends. The Cambria ETF Picks Its 100 Stocks for Buybacks and Debt Paydown Too",
-      "url": "https://finnhub.io/api/news?id=6a8ae794b183e9ac3a6b47ff997edc7a92a121aa8029800265f284075a6e5d8c"
-    },
-    {
-      "stock": "COHR",
-      "headline": "AI Datacenter Demand Powers Coherent's Record Revenue Growth",
-      "url": "https://finnhub.io/api/news?id=15a3ac2b25fbcdf2f191f24d5c109bdb4922b599ae852683d5376c1b3692244c"
-    },
-    {
-      "stock": "ARM",
-      "headline": "ARM's Expanding AI Opportunity: Is the Stock Still a Hold?",
-      "url": "https://finnhub.io/api/news?id=9685d0d2015880e6473eb4a88636f9abd9922550710cdfda487c80685078cce5"
-    },
-    {
-      "stock": "SONY",
-      "headline": "4K UHD AI-Powered Webcam Market Forecast to Grow from $1.08 Billion (2026) to $2.48 Billion by 2032, Profiling Logitech, Microsoft, Sony & 22 Other Key Players",
-      "url": "https://finnhub.io/api/news?id=c27c27bc47d9a651617e2715acc7abddd908d13df604d989bff192fd2003d79d"
-    },
-    {
-      "stock": "U",
-      "headline": "AppLovin Soars 9%, Trade Desk Up 6% as Zacks Sees AI Stocks Showing “Encouraging Signs of Life”",
-      "url": "https://finnhub.io/api/news?id=ff01a538bc52e75b392e53f0bb4efbafdc17c16a017bec193354979759c282f8"
-    },
-    {
-      "stock": "GOOGL",
-      "headline": "Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development",
-      "url": "https://finnhub.io/api/news?id=5950bf9c8cb8ca7d0297fe70c8599a761c5efa0a393e275b0fce7c3b1b9705a4"
-    },
-    {
-      "stock": "SNPS",
-      "headline": "Synopsys (SNPS) Stock Looks Fully Priced Following Strong AI Demand",
-      "url": "https://finnhub.io/api/news?id=f3bca592ee9ea3260790584e864e2d5fd33d110aef70b38f3aa111fc53036bd6"
-    },
-    {
-      "stock": "UBER",
-      "headline": "Darden Restaurants Stock Is Up 6.0% What's Changed After Guidance Raise",
-      "url": "https://finnhub.io/api/news?id=a2cfdd1798162392a51a99fca2a75825cfe92337b50789d0d8e9b5b901b7f31b"
-    },
-    {
-      "stock": "AAOI",
-      "headline": "Credo Falls 5%, Applied Optoelectronics Down 6% as Micron’s $68 Billion Outlook Cools AI Chip Rally",
-      "url": "https://finnhub.io/api/news?id=773d2a55d7871cdc3fb6c3f48f1c3fcdc363ac08239a2e4fc49540679d0b04a8"
-    },
-    {
-      "stock": "U",
-      "headline": "3 Software Stocks to Buy for Strong AI Pricing Power Heading Into 2027",
-      "url": "https://finnhub.io/api/news?id=4e71e4b60c0efbe554e872a828dec7f27ce769efb934dffe2faca31da48c5ada"
-    },
-    {
-      "stock": "TEAM",
-      "headline": "Wells Fargo Cut Its ServiceNow Target to $150. It Still Sees 90% Upside",
-      "url": "https://finnhub.io/api/news?id=0aacab4853681668dcf24dcbc19904d31b4d06cd738c125640334e8735636e6b"
-    },
-    {
-      "stock": "RDDT",
-      "headline": "S&P 500 Top Movers in Today's US Session: Gainers and Losers",
-      "url": "https://finnhub.io/api/news?id=11bc45e4fd5a918ffacecd9ecb83d3021a726d086e278f936a6e45f76e2dfbe5"
-    },
-    {
       "stock": "TSM",
-      "headline": "Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling",
-      "url": "https://finnhub.io/api/news?id=d589a3f99271901223155ab9d9eda417cedc93d545e678fe76490c3d52a529e8"
-    },
-    {
-      "stock": "CRWD",
-      "headline": "Wells Fargo Raises Its Zscaler Target to $315. Is It Still Too Low?",
-      "url": "https://finnhub.io/api/news?id=6ad1f889405b0200a33e708c9530f0790c72ee06b493cd72c19bc470d3e29740"
-    },
-    {
-      "stock": "AMZN",
-      "headline": "AI Is “Driving a Third of the Growth of the Economy,” per Rick Rieder. A Capex Pause Hits Everyone",
-      "url": "https://finnhub.io/api/news?id=261a4e15da2c472bc35e0d56edebd70d7c58ec42162129122ca637d8ae58be15"
-    },
-    {
-      "stock": "HON",
-      "headline": "Dow Jones Top Gainers in Today's US Session: Cisco Systems Leads",
-      "url": "https://finnhub.io/api/news?id=16281d6523e603d0c1bee5d51f1abed1525a2e6bc4e68d8c815523bc03d61de5"
-    },
-    {
-      "stock": "DE",
-      "headline": "Goldman Likes “Heavy Assets, Low Obsolescence” Stocks AI Can’t Disrupt. Caterpillar and Exxon Fit the Bill",
-      "url": "https://finnhub.io/api/news?id=86cf93ce3ee69b3cbc658d1ea773ac938e22b9a4885d0585514e7737097ece89"
-    },
-    {
-      "stock": "GOOGL",
-      "headline": "Opinion: “99% of the Population” Will Barely Feel AI, per Elad Gil. So Who Pays for Microsoft’s Build?",
-      "url": "https://finnhub.io/api/news?id=55f88546dfe723263fdfd678aae7fb9209f168c16b6d6ec9f3a6baa6fed46bff"
-    },
-    {
-      "stock": "RDDT",
-      "headline": "Reddit’s Expiring Google Deal Could Pave the Way for a Bigger AI Business",
-      "url": "https://finnhub.io/api/news?id=3d908bb324981378b1f136efd2bad0ad4741c4fba9c206aa7e0b7aa8cf933176"
-    },
-    {
-      "stock": "MU",
-      "headline": "Micron’s China Sales Are Down to the “Single-Digit Range,” Says Its CEO. China’s Order Cuts Target SK Hynix Instead",
-      "url": "https://finnhub.io/api/news?id=5e7d6f4974efd89a473228829fce92c9437061d9794704038e599845ce16faee"
-    },
-    {
-      "stock": "TSM",
-      "headline": "‘Not True’: Elon Musk Shuts Down Report of SpaceX-Broadcom AI Chip Deal",
-      "url": "https://finnhub.io/api/news?id=a812cd07503414dc92950caf1a2b215649a13109ecc954fbcd4639ff7edc2020"
+      "headline": "Is Taiwan Semiconductor Stock a Buy After It Picked Texas for a New Chip Plant?",
+      "url": "https://finnhub.io/api/news?id=913c7ebf3da3e9c7db873b284aaa9821df05017d314d5f3b262aad338e5e27fd"
     },
     {
       "stock": "TSLA",
-      "headline": "Musk: Used Model S or X With AI4 Will “Ultimately Exceed Their Original Price.” Tesla’s Falling Deliveries Need That",
-      "url": "https://finnhub.io/api/news?id=364a2b296e16a1c5c9ac4ae3f2cf42149dd78a9c42103578f6f5b2dd9cd789c4"
+      "headline": "Micron Says One Humanoid Could Need Over 100GB of DRAM. Robot Fleets Would Compete With AI Servers for Its Wafers",
+      "url": "https://finnhub.io/api/news?id=8957767764661c1af2e62f452020016d65eb2df6a6cb0583bddd0de5bfcb1355"
     },
     {
-      "stock": "U",
-      "headline": "Tyler Technologies shares are trading lower after the company reported worse-than-expected Q4 financial results and issued FY26 GAAP EPS guidance with its midpoint below estimates. Also, the company issued FY26 sales guidance below estimates.",
-      "url": "https://finnhub.io/api/news?id=3513872879879e9eb184d24a23e6e006684b2c789d96c6f164811b117be7f226"
-    },
-    {
-      "stock": "MU",
-      "headline": "Bank of America resets Micron stock price target after earnings",
-      "url": "https://finnhub.io/api/news?id=7b4c3492addcd9bceb2bb17aa015cdeeb42880bb805f7ae3302ed32488496fce"
-    },
-    {
-      "stock": "CRWD",
-      "headline": "US Stock Indices End Week Higher Amid Rebound In AI Trade— ANT, BB, MSFT, NKE In Focus",
-      "url": "https://finnhub.io/api/news?id=f4f67480bac3d5396d7691f31063d94258f54dceabca19ade0e3df919805e596"
-    },
-    {
-      "stock": "IBM",
-      "headline": "Dow Jones Top Gainers in Today's US Session: Cisco Systems Leads",
-      "url": "https://finnhub.io/api/news?id=16281d6523e603d0c1bee5d51f1abed1525a2e6bc4e68d8c815523bc03d61de5"
+      "stock": "GOOGL",
+      "headline": "Cramer’s OpenAI warning sends a signal to Oracle stock investors",
+      "url": "https://finnhub.io/api/news?id=041801a93663b91cfae968565c88b856987ef1cac879b00d5ba87a34634ab14e"
     }
   ]
 }
