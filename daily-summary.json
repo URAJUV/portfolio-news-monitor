@@ -1,75 +1,35 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "items": [
     {
-      "stock": "MU",
-      "headline": "Asian stocks rise as AI optimism offsets fresh U.S. chip-export curbs",
-      "url": "https://finnhub.io/api/news?id=6ce538ddf2f13a726013f874c4b8938772cbf85ee3749e71dcf309b6f15af0d3"
-    },
-    {
-      "stock": "ARM",
-      "headline": "Arm Holdings’ Data Center Royalties Doubled After Jim Cramer’s Trust Exited",
-      "url": "https://finnhub.io/api/news?id=5ec70846dac53cb42e96935d2c35e35cc72f8e37a1daf35c9e27ac03d1bf9b81"
-    },
-    {
       "stock": "HON",
-      "headline": "Honeywell Shareholders From Five Years Ago Have Seen $1,000 Grow to Less Than $1,300, Even After a Gain of More Than 10% This Year",
-      "url": "https://finnhub.io/api/news?id=f1c9637518fc1c911d90ac9250417a3057a5af24dac75d1e4356ca48b41911a8"
+      "headline": "HON Gains From Robust Building Automation Segment: What's Ahead?",
+      "url": "https://finnhub.io/api/news?id=137dc668a21a97a3267d7686d2be7b23ac8e3e425464f66a7018ce77b59c7c9a"
+    },
+    {
+      "stock": "SONY",
+      "headline": "Sony will receive $500 million in tariff refunds, but a judge says it won’t have to give any to PS5 customers who paid hundreds more for the console",
+      "url": "https://finnhub.io/api/news?id=951b3f866df174c358a756be5b5ad00f9e064e135d20c5f40d4c688407c6477d"
     },
     {
       "stock": "UBER",
-      "headline": "Here’s What $100,000 in Each of 3 Restaurant Dividend Stocks Pays Retirees Every Year",
-      "url": "https://finnhub.io/api/news?id=31fc244f3c416708e4a7c971696a869309572c81b7521dd3029dde4b16411d87"
+      "headline": "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally — NVDA, ANT, DKNG, AMZN, UBER In Focus",
+      "url": "https://finnhub.io/api/news?id=4aea3c0fa7c251b26dd1899d4fc5f768eb195608ec46d2db102f2472e7a5331f"
+    },
+    {
+      "stock": "DPRO",
+      "headline": "LUNR Aerospace Appoints Draganfly CEO Cameron Chell as Executive Chairman of the Board",
+      "url": "https://finnhub.io/api/news?id=d566cbb4c48a53e41a462a4f38f2042fb5955d34576aef4e9ba0e5b4a2910c40"
     },
     {
       "stock": "IBM",
-      "headline": "IBM vs. Cisco: One Pays the Bigger Dividend, the Other Has Grown It 69% in 10 Years",
-      "url": "https://finnhub.io/api/news?id=42803150bbfb44a2006b3d4b303700c94106e639f1632fb022c0c620ef6abcbb"
+      "headline": "Best Blue-Chip Dividend Stocks to Buy for 2027 and Beyond",
+      "url": "https://finnhub.io/api/news?id=de0f465f224271bf15e70cb42a2a78f0b36ea38007ef0d67f01197c593f9316c"
     },
     {
-      "stock": "NFLX",
-      "headline": "Netflix ‘paywalled’ World Cup is no different than sports airing on cable",
-      "url": "https://finnhub.io/api/news?id=ff223169b80db084087152b164a68fcc556ceddb99a6f9d3d456f8fd641961ee"
-    },
-    {
-      "stock": "CRWD",
-      "headline": "Microsoft Backs OpenAI and Anthropic as Nadella Warns AI Could Cost Everyone More for Cybersecurity",
-      "url": "https://finnhub.io/api/news?id=c163e16cd1b8e1b7ec291ea3f7c724bb8f3e8657f01b501617372361ce11ad1f"
-    },
-    {
-      "stock": "AMZN",
-      "headline": "Jim Cramer: Jassy Sees Inference Costs Falling “at Least Another 90%.” That Plays to Amazon’s Trainium",
-      "url": "https://finnhub.io/api/news?id=73fd37179e1869f2b4a297fd881534ae8c4526262ab6a7635d8704291014966b"
-    },
-    {
-      "stock": "UBER",
-      "headline": "Uber, Darden agree exclusive US delivery partnership",
-      "url": "https://finnhub.io/api/news?id=5c1f92eea1d1e278aafa11e8260a0eba07fbc52133b05f3fd856d5746e41c23a"
-    },
-    {
-      "stock": "NFLX",
-      "headline": "History Says What Netflix Stock Usually Does After Its January Earnings Report. The Next One Is Jan. 21.",
-      "url": "https://finnhub.io/api/news?id=e37fdf3255bb58107ea2a6f466b4bcbea5ecf82a6fe9f1902ae96a827d678afd"
-    },
-    {
-      "stock": "CRWD",
-      "headline": "As AI creates a cybersecurity nightmare for companies, these stocks could make a fortune: BofA",
-      "url": "https://finnhub.io/api/news?id=c52d41fd270f55628d919a327bbe0d5986d84c4d219fb6dd62da0f6bf5538503"
-    },
-    {
-      "stock": "HON",
-      "headline": "IA Q4 Earnings Call Highlights Avionics Growth and Margin Outlook",
-      "url": "https://finnhub.io/api/news?id=71b76084dd39432e9767677ea897fbe7f83b7051082926a3eb72f034fe0a36a8"
-    },
-    {
-      "stock": "UBER",
-      "headline": "UBER Stock Faces Concerns Over ‘Terminal Value’ As Waymo, Tesla Roll Out Robotaxis Faster; Analyst Slashes Price Target",
-      "url": "https://finnhub.io/api/news?id=caf80e0d0114d5fd75757788d9ac79c8c0f0a13b5b191983a226952fad744049"
-    },
-    {
-      "stock": "GOOGL",
-      "headline": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
-      "url": "https://finnhub.io/api/news?id=31b12f5b7132908f98ecb1c870f3d306727373014037b7329e91c3fa6c40a436"
+      "stock": "U",
+      "headline": "Tech Billionaire Egon Durban’s Firm Has 63% of Its $4.33 Billion Stock Portfolio in Just Two Stocks",
+      "url": "https://finnhub.io/api/news?id=5d3d7151d14266d52600ba27209c37262596e9a66ddbd765c7ee037f58545dd8"
     }
   ]
 }
