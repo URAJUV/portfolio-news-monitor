@@ -75,6 +75,26 @@
       "stock": "U",
       "headline": "Unity Software (U) Keeps Climbing as This AI Firm Draws Attention",
       "url": "https://finnhub.io/api/news?id=323511984af38201e746556947de96c45a20ac0e8a9b502b8d5ab8bf594b0189"
+    },
+    {
+      "stock": "ARM",
+      "headline": "IonQ Sinks 10% as U.S. AI Chip Export Bill Drags Quantum Stocks Lower",
+      "url": "https://finnhub.io/api/news?id=fb1e68b21d5c1c20b88b99d09493e93212c4e98ca9a35a57ff164b17e702606b"
+    },
+    {
+      "stock": "HON",
+      "headline": "Global Electric Aircraft Sensors Market Report 2026: Size, Trends and Forecast to 2030 | Capitalize on eVTOL and AI Growth with Honeywell, RTX, Amphenol and TE Connectivity",
+      "url": "https://finnhub.io/api/news?id=762ad13d412c0494a9650d1e616a4ef506e59d0d628460096e7ef84c6c926649"
+    },
+    {
+      "stock": "QBTS",
+      "headline": "D-Wave CEO: We have 5 to 7 years to make cryptographies 'quantum-safe'",
+      "url": "https://finnhub.io/api/news?id=b0ecf07deb27051cb5084c7cb192b892d0b99eae29ef03b6bcdb7fbb71435d44"
+    },
+    {
+      "stock": "GOOGL",
+      "headline": "Infinity Unveils Ignition, the First Universal Model Compiler, Bringing Any AI Model to Any AI Chip from Day Zero",
+      "url": "https://finnhub.io/api/news?id=d3b79e2072f5ef0e2368c4e4f1bce836fe0da00d764a02e7b41e4c8446a0b3a0"
     }
   ]
 }
