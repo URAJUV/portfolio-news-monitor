@@ -30,6 +30,51 @@
       "stock": "U",
       "headline": "Tech Billionaire Egon Durban’s Firm Has 63% of Its $4.33 Billion Stock Portfolio in Just Two Stocks",
       "url": "https://finnhub.io/api/news?id=5d3d7151d14266d52600ba27209c37262596e9a66ddbd765c7ee037f58545dd8"
+    },
+    {
+      "stock": "MU",
+      "headline": "Semiconductor Chip Shares Slide as US House Clears AI Export Control Bill",
+      "url": "https://finnhub.io/api/news?id=e3d8b4cb86e7012b387384b28af47a95dd7e957c5894d13b974e9352984cb7c1"
+    },
+    {
+      "stock": "TSM",
+      "headline": "Trump Calls Taiwan’s Chips “Made in China.” TSMC’s $288 Billion US Build Is Its Answer",
+      "url": "https://finnhub.io/api/news?id=b1a99f3a401879d8660c426dd82413f527b6352c91c4bff1c4ac5af9f7c5d5ab"
+    },
+    {
+      "stock": "CRWD",
+      "headline": "Michael Burry Exits Nvidia, Renews Bet Against $500 Billion Palantir",
+      "url": "https://finnhub.io/api/news?id=237829877e72a2e94102e05c49ab8ad739ddc138ce0103d9f98115696a00c0dd"
+    },
+    {
+      "stock": "COHR",
+      "headline": "3 AI Infrastructure Stocks Facing A Critical Test In Cloud And Data Centers",
+      "url": "https://finnhub.io/api/news?id=f54fc7b7c5b26355e11ae4e42697c312c5a1e1647c69847da81482712130fb71"
+    },
+    {
+      "stock": "SNPS",
+      "headline": "Meta Stock and 2 AI Infrastructure Leaders Backed by Data Center Spending",
+      "url": "https://finnhub.io/api/news?id=6f8771043f9caa4371c0ba7b3b0f732bb43da64cbd859a7a461f6da31fac610f"
+    },
+    {
+      "stock": "ARM",
+      "headline": "OpenAI Faces “Harsher Demands From Lenders.” Arm Has a Big Problem: SoftBank’s $25 Billion Arm-Backed Loan",
+      "url": "https://finnhub.io/api/news?id=0dec5d6fd79b6bbf108093e780ce6c545d828db8f1b24dded24b73e2a168bf1f"
+    },
+    {
+      "stock": "DE",
+      "headline": "Can Deere Sustain Its Dividend Growth Amid Market Challenges?",
+      "url": "https://finnhub.io/api/news?id=ed1a9d3ed4000dfd2087341cce555610bf24410821177b966fdcd9d8ff3a9922"
+    },
+    {
+      "stock": "IBM",
+      "headline": "Is The TDIV Dividend ETF Safe When Stocks Fall?",
+      "url": "https://finnhub.io/api/news?id=75c60960c0e9f7bc5354255cdfba1bb58d231e0fbd873fffd5e9e6933d0e0330"
+    },
+    {
+      "stock": "U",
+      "headline": "Unity Software (U) Keeps Climbing as This AI Firm Draws Attention",
+      "url": "https://finnhub.io/api/news?id=323511984af38201e746556947de96c45a20ac0e8a9b502b8d5ab8bf594b0189"
     }
   ]
 }
