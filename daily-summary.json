@@ -1,100 +1,30 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "items": [
     {
-      "stock": "HON",
-      "headline": "HON Gains From Robust Building Automation Segment: What's Ahead?",
-      "url": "https://finnhub.io/api/news?id=137dc668a21a97a3267d7686d2be7b23ac8e3e425464f66a7018ce77b59c7c9a"
-    },
-    {
-      "stock": "SONY",
-      "headline": "Sony will receive $500 million in tariff refunds, but a judge says it won’t have to give any to PS5 customers who paid hundreds more for the console",
-      "url": "https://finnhub.io/api/news?id=951b3f866df174c358a756be5b5ad00f9e064e135d20c5f40d4c688407c6477d"
-    },
-    {
-      "stock": "UBER",
-      "headline": "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally — NVDA, ANT, DKNG, AMZN, UBER In Focus",
-      "url": "https://finnhub.io/api/news?id=4aea3c0fa7c251b26dd1899d4fc5f768eb195608ec46d2db102f2472e7a5331f"
-    },
-    {
-      "stock": "DPRO",
-      "headline": "LUNR Aerospace Appoints Draganfly CEO Cameron Chell as Executive Chairman of the Board",
-      "url": "https://finnhub.io/api/news?id=d566cbb4c48a53e41a462a4f38f2042fb5955d34576aef4e9ba0e5b4a2910c40"
-    },
-    {
-      "stock": "IBM",
-      "headline": "Best Blue-Chip Dividend Stocks to Buy for 2027 and Beyond",
-      "url": "https://finnhub.io/api/news?id=de0f465f224271bf15e70cb42a2a78f0b36ea38007ef0d67f01197c593f9316c"
-    },
-    {
-      "stock": "U",
-      "headline": "Tech Billionaire Egon Durban’s Firm Has 63% of Its $4.33 Billion Stock Portfolio in Just Two Stocks",
-      "url": "https://finnhub.io/api/news?id=5d3d7151d14266d52600ba27209c37262596e9a66ddbd765c7ee037f58545dd8"
-    },
-    {
       "stock": "MU",
-      "headline": "Semiconductor Chip Shares Slide as US House Clears AI Export Control Bill",
-      "url": "https://finnhub.io/api/news?id=e3d8b4cb86e7012b387384b28af47a95dd7e957c5894d13b974e9352984cb7c1"
+      "headline": "Why Apple Remains Matt Maley’s Favorite Big Tech Stock",
+      "url": "https://finnhub.io/api/news?id=53706c199f15d7422ba88063bfd20fe4d802995bd91205bf08770db4b05b0fe5"
     },
     {
       "stock": "TSM",
-      "headline": "Trump Calls Taiwan’s Chips “Made in China.” TSMC’s $288 Billion US Build Is Its Answer",
-      "url": "https://finnhub.io/api/news?id=b1a99f3a401879d8660c426dd82413f527b6352c91c4bff1c4ac5af9f7c5d5ab"
+      "headline": "Taiwan Semiconductor Manufacturing (TSM) Stock Looks Fairly Valued Despite Its Texas Chip Campus",
+      "url": "https://finnhub.io/api/news?id=6238356b3ea38136e28104a7407a34ee3cfc8fb82b41ffaf36031ef4999eed32"
     },
     {
       "stock": "CRWD",
-      "headline": "Michael Burry Exits Nvidia, Renews Bet Against $500 Billion Palantir",
-      "url": "https://finnhub.io/api/news?id=237829877e72a2e94102e05c49ab8ad739ddc138ce0103d9f98115696a00c0dd"
+      "headline": "Cybersecurity leads 2027 M&A consolidation as tech deal volume hits $1.09T",
+      "url": "https://finnhub.io/api/news?id=043fa6e6a53485c0613906a2c553288b06ca3d9bdf2d1db4539600b3c9c0c103"
     },
     {
-      "stock": "COHR",
-      "headline": "3 AI Infrastructure Stocks Facing A Critical Test In Cloud And Data Centers",
-      "url": "https://finnhub.io/api/news?id=f54fc7b7c5b26355e11ae4e42697c312c5a1e1647c69847da81482712130fb71"
-    },
-    {
-      "stock": "SNPS",
-      "headline": "Meta Stock and 2 AI Infrastructure Leaders Backed by Data Center Spending",
-      "url": "https://finnhub.io/api/news?id=6f8771043f9caa4371c0ba7b3b0f732bb43da64cbd859a7a461f6da31fac610f"
-    },
-    {
-      "stock": "ARM",
-      "headline": "OpenAI Faces “Harsher Demands From Lenders.” Arm Has a Big Problem: SoftBank’s $25 Billion Arm-Backed Loan",
-      "url": "https://finnhub.io/api/news?id=0dec5d6fd79b6bbf108093e780ce6c545d828db8f1b24dded24b73e2a168bf1f"
-    },
-    {
-      "stock": "DE",
-      "headline": "Can Deere Sustain Its Dividend Growth Amid Market Challenges?",
-      "url": "https://finnhub.io/api/news?id=ed1a9d3ed4000dfd2087341cce555610bf24410821177b966fdcd9d8ff3a9922"
+      "stock": "IONQ",
+      "headline": "‘The Real Risk Lies in Rushing,’ Says Michael Saylor on Bitcoin’s Quantum Threat. Strategy Stock Is Down 61% This Year as Citi Cuts Its Target by More Than Half",
+      "url": "https://finnhub.io/api/news?id=7504503624fd5b68cae80413c9cf957db10523fa86f2ec029071277357badee5"
     },
     {
       "stock": "IBM",
-      "headline": "Is The TDIV Dividend ETF Safe When Stocks Fall?",
-      "url": "https://finnhub.io/api/news?id=75c60960c0e9f7bc5354255cdfba1bb58d231e0fbd873fffd5e9e6933d0e0330"
-    },
-    {
-      "stock": "U",
-      "headline": "Unity Software (U) Keeps Climbing as This AI Firm Draws Attention",
-      "url": "https://finnhub.io/api/news?id=323511984af38201e746556947de96c45a20ac0e8a9b502b8d5ab8bf594b0189"
-    },
-    {
-      "stock": "ARM",
-      "headline": "IonQ Sinks 10% as U.S. AI Chip Export Bill Drags Quantum Stocks Lower",
-      "url": "https://finnhub.io/api/news?id=fb1e68b21d5c1c20b88b99d09493e93212c4e98ca9a35a57ff164b17e702606b"
-    },
-    {
-      "stock": "HON",
-      "headline": "Global Electric Aircraft Sensors Market Report 2026: Size, Trends and Forecast to 2030 | Capitalize on eVTOL and AI Growth with Honeywell, RTX, Amphenol and TE Connectivity",
-      "url": "https://finnhub.io/api/news?id=762ad13d412c0494a9650d1e616a4ef506e59d0d628460096e7ef84c6c926649"
-    },
-    {
-      "stock": "QBTS",
-      "headline": "D-Wave CEO: We have 5 to 7 years to make cryptographies 'quantum-safe'",
-      "url": "https://finnhub.io/api/news?id=b0ecf07deb27051cb5084c7cb192b892d0b99eae29ef03b6bcdb7fbb71435d44"
-    },
-    {
-      "stock": "GOOGL",
-      "headline": "Infinity Unveils Ignition, the First Universal Model Compiler, Bringing Any AI Model to Any AI Chip from Day Zero",
-      "url": "https://finnhub.io/api/news?id=d3b79e2072f5ef0e2368c4e4f1bce836fe0da00d764a02e7b41e4c8446a0b3a0"
+      "headline": "Post-Quantum Cryptography Gains Urgency: 3 Stocks Poised to Benefit",
+      "url": "https://finnhub.io/api/news?id=2c4ec09b5c36e812a33a21de7a7eb8a4f01d974e935f56cbdbca21226b0dfd98"
     }
   ]
 }
