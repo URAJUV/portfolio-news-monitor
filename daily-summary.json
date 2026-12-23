@@ -80,6 +80,31 @@
       "stock": "TEAM",
       "headline": "Anthropic Is Working “to Replace as Many Third-Party Dependencies” as It Can, Says Its CEO. That’s Bad News for Salesforce and ServiceNow",
       "url": "https://finnhub.io/api/news?id=88aba758b03848156e2a39f6e61b0719f9266b4ef5b9d86e94dbba538e586215"
+    },
+    {
+      "stock": "MU",
+      "headline": "AI Stocks Dominated Wall Street In 2026. But Moderna's 730% Surge Is Set To Make It The S&P 500's Biggest Winner.",
+      "url": "https://finnhub.io/api/news?id=03dda7a2c7644207ef7f329527d557ad10a32ee8d8821cf1eb6ac6300f9dcd81"
+    },
+    {
+      "stock": "TSM",
+      "headline": "Taiwan Semiconductor: The 'Silicon Central Bank' Correction; A Rare Entry Point",
+      "url": "https://finnhub.io/api/news?id=82d558a60c92a81daf47fc3163075540088255a20aaa11da3a62a4c1235ec97d"
+    },
+    {
+      "stock": "AMZN",
+      "headline": "‘Oracle Could Fail, Yes,’ Says Michael Burry. Oracle Stock Is Down 39% This Year, and He Says It Did Something ‘Catastrophically Stupid’",
+      "url": "https://finnhub.io/api/news?id=9cde032eee1c40fdd1117a328c403a0351a1a6f52ff590056cf93fda002fe5bd"
+    },
+    {
+      "stock": "ARM",
+      "headline": "SoftBank CEO Masayoshi Son Sees AI Industry Growing 50-Fold By 2040, Says Arm Holdings Has ‘Great Opportunity’ In Chips",
+      "url": "https://finnhub.io/api/news?id=c77feec6660da010f2594b2e3483648a72314d619caf1cddb52b8b7a6a23905b"
+    },
+    {
+      "stock": "IBM",
+      "headline": "Global Cognitive Media Market to Reach $45.48 Billion by 2031 as AI Adoption Accelerates | IBM, Google, AWS, Microsoft, and Salesforce Dominate",
+      "url": "https://finnhub.io/api/news?id=ab7be5f8db3592bd5be5d3ddae265d64244abaedd6d03862d98d4aafd27e6f93"
     }
   ]
 }
