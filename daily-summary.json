@@ -25,6 +25,61 @@
       "stock": "IBM",
       "headline": "Post-Quantum Cryptography Gains Urgency: 3 Stocks Poised to Benefit",
       "url": "https://finnhub.io/api/news?id=2c4ec09b5c36e812a33a21de7a7eb8a4f01d974e935f56cbdbca21226b0dfd98"
+    },
+    {
+      "stock": "MU",
+      "headline": "Baird Leaves NVDA, MU Off 2027 Top Picks, Keeps GFS, STX, Says Report — Nvidia Chips In Iranian Drones Spark Debate",
+      "url": "https://finnhub.io/api/news?id=45a146a38de1b555a0fe84a62c2a39cd8acd0819f5ef0ab574e146519b6cea87"
+    },
+    {
+      "stock": "AMZN",
+      "headline": "McDermott completes expanded subsea campaign in Brazil",
+      "url": "https://finnhub.io/api/news?id=69211c7dca5ec75141840a109930b904ea393dfd7fbff7c00b650e05229944de"
+    },
+    {
+      "stock": "SNPS",
+      "headline": "Synopsys, Cadence Design Stocks Plunge: Anthropic’s New Claude Model’s 3D Modeling And Simulation Gains Add To Pressure",
+      "url": "https://finnhub.io/api/news?id=ffa3337c284e83b2bd0406dd972658310e5883395d2271f481b5d3853a2742c6"
+    },
+    {
+      "stock": "TSLA",
+      "headline": "Moderna Is on Track for the Biggest S&P 500 Stock Gain Since Tesla’s 743% Rally in 2020, Says Market Commentator: Here’s What’s Driving It",
+      "url": "https://finnhub.io/api/news?id=69cfd5d48d06b04cd9c82043cc86958e9cf503dd444e31f5e12b95380258754d"
+    },
+    {
+      "stock": "ARM",
+      "headline": "3 AI Chip Stocks to Buy in December and Hold for 10 Years",
+      "url": "https://finnhub.io/api/news?id=fed1a8544017985a14116e56005a00abe72746f98294307d5c145fd0c364f51b"
+    },
+    {
+      "stock": "IONQ",
+      "headline": "IonQ (IONQ) Stock Looks Rich Against Its Earnings Outlook",
+      "url": "https://finnhub.io/api/news?id=186f2a3bdd9480fefb3675c2a3257447aac4fcf7024242e7c7f3f0b9d83b4da3"
+    },
+    {
+      "stock": "UBER",
+      "headline": "Darden Restaurants Raises Guidance as Uber Deal Adds a New Growth Catalyst",
+      "url": "https://finnhub.io/api/news?id=611742e5c19999b86af487208139ae2a192592f23ba1d4f479027fdc4c070aff"
+    },
+    {
+      "stock": "DPRO",
+      "headline": "LUNR Aerospace Corp. (CSE:FLY) Appoints Cameron Chell as Executive Chairman to Advance Sovereign Space Launch Capabilities",
+      "url": "https://finnhub.io/api/news?id=f4d4ff5b9beb2bd77b953b0fdc49c34464e66167656628cce00843f75cc0394b"
+    },
+    {
+      "stock": "QBTS",
+      "headline": "D-Wave CEO warns quantum computers could break today's encryption in just 5 to 7 years",
+      "url": "https://finnhub.io/api/news?id=c8356264da9eacf83f661e24bf35a705ed3be0a9b32a81b9f7ee7f767a5d54b0"
+    },
+    {
+      "stock": "GOOGL",
+      "headline": "Phrasly Relaunches Human Auto Typer Chrome Extension with AI Humanizer and AI Detector",
+      "url": "https://finnhub.io/api/news?id=73f294ba3ad9f1fb89f6da68bc118b57823e3c18ad46562ff0e59a1b0584df6d"
+    },
+    {
+      "stock": "TEAM",
+      "headline": "Anthropic Is Working “to Replace as Many Third-Party Dependencies” as It Can, Says Its CEO. That’s Bad News for Salesforce and ServiceNow",
+      "url": "https://finnhub.io/api/news?id=88aba758b03848156e2a39f6e61b0719f9266b4ef5b9d86e94dbba538e586215"
     }
   ]
 }
