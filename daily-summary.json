@@ -30,6 +30,31 @@
       "stock": "RDDT",
       "headline": "Reddit (RDDT) Stock Gets Fair Value Trim As Analysts Weigh Search And Ad Risks",
       "url": "https://finnhub.io/api/news?id=a0d49c9245814e86be60ae6eb4ec06febbc5c4ee4a2a65d0b33f125e6ab25617"
+    },
+    {
+      "stock": "MU",
+      "headline": "Micron, Broadcom, CrowdStrike Insiders Cash Out Millions As AI Stocks Regain Momentum",
+      "url": "https://finnhub.io/api/news?id=a2f5a2948665a3d07b8f4f1d50d694086d69f94ecb7a9b927c4e90210c04f4f3"
+    },
+    {
+      "stock": "AMZN",
+      "headline": "AI Billionaire Winners And Losers Of 2026: Musk, Bezos, Dell Add Over $520B, But Ellison Loses A Third Of His Fortune",
+      "url": "https://finnhub.io/api/news?id=2fa2fc04508610c1f1851bc5e4f7b7eaa072374951d9c6cda82959da43b75b72"
+    },
+    {
+      "stock": "COHR",
+      "headline": "S&P 500 Top Movers: Gainers and Decliners in Dec. 23, 2026 US Session",
+      "url": "https://finnhub.io/api/news?id=d49137afdbf9aeabf689e0c32af9d73e0b7f4f10754b0d4804f18687ae5a4290"
+    },
+    {
+      "stock": "TSLA",
+      "headline": "AI Billionaire Winners And Losers Of 2026: Musk, Bezos, Dell Add Over $520B, But Ellison Loses A Third Of His Fortune",
+      "url": "https://finnhub.io/api/news?id=2fa2fc04508610c1f1851bc5e4f7b7eaa072374951d9c6cda82959da43b75b72"
+    },
+    {
+      "stock": "UBER",
+      "headline": "Darden Raised Its Dividend 8% This Year While Yum Brands Raised Its Payout Less Than 6%",
+      "url": "https://finnhub.io/api/news?id=d4faf33b745c1437bcd5afe3b8aa83a582945443e5c22a708da6f1ae551a54da"
     }
   ]
 }
