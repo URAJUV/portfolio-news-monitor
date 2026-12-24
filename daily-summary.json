@@ -55,6 +55,41 @@
       "stock": "UBER",
       "headline": "Darden Raised Its Dividend 8% This Year While Yum Brands Raised Its Payout Less Than 6%",
       "url": "https://finnhub.io/api/news?id=d4faf33b745c1437bcd5afe3b8aa83a582945443e5c22a708da6f1ae551a54da"
+    },
+    {
+      "stock": "TSM",
+      "headline": "The Highest Quality Dividend Growth Stocks In December 2026",
+      "url": "https://finnhub.io/api/news?id=510488a3002899df8457f67f850afd20833016877e40c05975d200532f644fbe"
+    },
+    {
+      "stock": "SNPS",
+      "headline": "Synopsys Stock's Biggest Risk Is AI Itself",
+      "url": "https://finnhub.io/api/news?id=f5bba443042dee9ed9d429f8e0ef09a7c990179ef9c7dc315ca1a8357d48e729"
+    },
+    {
+      "stock": "ARM",
+      "headline": "Sam Altman Wants a Federal Agency to Cap How Smart AI Can Get",
+      "url": "https://finnhub.io/api/news?id=32dc302bc568eae82ca48e434015c62fdd73b7320d54d730c70d9e4be570bb91"
+    },
+    {
+      "stock": "ADSK",
+      "headline": "Why Is Autodesk (ADSK) Down 12.6% Since Last Earnings Report?",
+      "url": "https://finnhub.io/api/news?id=97c824c1ce5f73f7e80a6fa9594a521d3d413b2708bef1c2f2b6464d85b08674"
+    },
+    {
+      "stock": "DPRO",
+      "headline": "Drone Stock Tracker: Ondas Lands Counter-Drone Mega Contract and More Sector News",
+      "url": "https://finnhub.io/api/news?id=089c986b06575df800f54f65a68695e13a631a958c33d0581e33c6b07ef30ea6"
+    },
+    {
+      "stock": "U",
+      "headline": "AppLovin Just Gained 15% in a Week After Its Criteo Bid: Take Profits, or Buy More?",
+      "url": "https://finnhub.io/api/news?id=f34d1a49450bf554a42cf0e425c084b5aa86d9f1fa6cb54aff4c3bf681933ec4"
+    },
+    {
+      "stock": "GOOGL",
+      "headline": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
+      "url": "https://finnhub.io/api/news?id=4412a5c4fd4ec6e94bcc085d43a8e3373692e273f2e392fe207a3abdcae1b86a"
     }
   ]
 }
