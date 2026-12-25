@@ -1,95 +1,35 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "items": [
     {
-      "stock": "TSM",
-      "headline": "Taiwan's TSMC to sell TWD6.9bn in green bonds",
-      "url": "https://finnhub.io/api/news?id=e3418f41932c523b69d6a7abd4c3b51dec6bfd16316454b6262f7e3f10c69dc0"
-    },
-    {
-      "stock": "CRWD",
-      "headline": "Xerox Stock Is Up 127% in 4 Days as AI Hackers Make Paper Cool Again",
-      "url": "https://finnhub.io/api/news?id=62b7d8b0a5b957b3cb8719492c1145384d2b03ca44daf344584d177293822617"
-    },
-    {
-      "stock": "COHR",
-      "headline": "Coherent (COHR) Could Be a Major AI Winner in 2027 as Wall Street Bets on Optical Networking",
-      "url": "https://finnhub.io/api/news?id=2da61c1757a5fe5597e2eadea346cb8537e3bcdd7f3e680a5aa56cdd881305c9"
-    },
-    {
-      "stock": "SHLS",
-      "headline": "What Investors Need to Know About Shoals Technologies' Latest Earnings Call",
-      "url": "https://finnhub.io/api/news?id=b79b8f2bbc5d1e5afb8e415dc52a21f24fe85c6aa01e0b797dd88751396943bc"
-    },
-    {
-      "stock": "HON",
-      "headline": "9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads",
-      "url": "https://finnhub.io/api/news?id=bd023d9b3f56a00b0d0fc58eef9824265229495b08a7c7a528f07d57487654b7"
-    },
-    {
-      "stock": "RDDT",
-      "headline": "Reddit (RDDT) Stock Gets Fair Value Trim As Analysts Weigh Search And Ad Risks",
-      "url": "https://finnhub.io/api/news?id=a0d49c9245814e86be60ae6eb4ec06febbc5c4ee4a2a65d0b33f125e6ab25617"
-    },
-    {
-      "stock": "MU",
-      "headline": "Micron, Broadcom, CrowdStrike Insiders Cash Out Millions As AI Stocks Regain Momentum",
-      "url": "https://finnhub.io/api/news?id=a2f5a2948665a3d07b8f4f1d50d694086d69f94ecb7a9b927c4e90210c04f4f3"
-    },
-    {
       "stock": "AMZN",
-      "headline": "AI Billionaire Winners And Losers Of 2026: Musk, Bezos, Dell Add Over $520B, But Ellison Loses A Third Of His Fortune",
-      "url": "https://finnhub.io/api/news?id=2fa2fc04508610c1f1851bc5e4f7b7eaa072374951d9c6cda82959da43b75b72"
-    },
-    {
-      "stock": "COHR",
-      "headline": "S&P 500 Top Movers: Gainers and Decliners in Dec. 23, 2026 US Session",
-      "url": "https://finnhub.io/api/news?id=d49137afdbf9aeabf689e0c32af9d73e0b7f4f10754b0d4804f18687ae5a4290"
-    },
-    {
-      "stock": "TSLA",
-      "headline": "AI Billionaire Winners And Losers Of 2026: Musk, Bezos, Dell Add Over $520B, But Ellison Loses A Third Of His Fortune",
-      "url": "https://finnhub.io/api/news?id=2fa2fc04508610c1f1851bc5e4f7b7eaa072374951d9c6cda82959da43b75b72"
-    },
-    {
-      "stock": "UBER",
-      "headline": "Darden Raised Its Dividend 8% This Year While Yum Brands Raised Its Payout Less Than 6%",
-      "url": "https://finnhub.io/api/news?id=d4faf33b745c1437bcd5afe3b8aa83a582945443e5c22a708da6f1ae551a54da"
-    },
-    {
-      "stock": "TSM",
-      "headline": "The Highest Quality Dividend Growth Stocks In December 2026",
-      "url": "https://finnhub.io/api/news?id=510488a3002899df8457f67f850afd20833016877e40c05975d200532f644fbe"
+      "headline": "Amazon, Walmart, Netflix forced to drop endless AI customer calls",
+      "url": "https://finnhub.io/api/news?id=9f10e903afdc17aabdd7f2905d1cdb4bf9bc6198807e03237709619f3e476937"
     },
     {
       "stock": "SNPS",
-      "headline": "Synopsys Stock's Biggest Risk Is AI Itself",
-      "url": "https://finnhub.io/api/news?id=f5bba443042dee9ed9d429f8e0ef09a7c990179ef9c7dc315ca1a8357d48e729"
+      "headline": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
+      "url": "https://finnhub.io/api/news?id=9525168e19581eed9a47c1c312f4c4beccf3f425c3d9dbf4802999cae974e51b"
     },
     {
-      "stock": "ARM",
-      "headline": "Sam Altman Wants a Federal Agency to Cap How Smart AI Can Get",
-      "url": "https://finnhub.io/api/news?id=32dc302bc568eae82ca48e434015c62fdd73b7320d54d730c70d9e4be570bb91"
+      "stock": "HON",
+      "headline": "Solstice Advanced Materials' Earnings Call Results Are Out. Here's What Matters Most",
+      "url": "https://finnhub.io/api/news?id=625a50890a03971c0a908e43de206e2c2c67392293e759be03c04bd14fb0fbd5"
     },
     {
-      "stock": "ADSK",
-      "headline": "Why Is Autodesk (ADSK) Down 12.6% Since Last Earnings Report?",
-      "url": "https://finnhub.io/api/news?id=97c824c1ce5f73f7e80a6fa9594a521d3d413b2708bef1c2f2b6464d85b08674"
+      "stock": "IONQ",
+      "headline": "Rigetti Stock (RGTI) Is Still a Leap of Faith, Even with 10x Revenue Growth",
+      "url": "https://finnhub.io/api/news?id=d614aef50de6baed52de5ac1df93ca3bdea9bf459f9bba27c1a1eebe65c05b4e"
     },
     {
-      "stock": "DPRO",
-      "headline": "Drone Stock Tracker: Ondas Lands Counter-Drone Mega Contract and More Sector News",
-      "url": "https://finnhub.io/api/news?id=089c986b06575df800f54f65a68695e13a631a958c33d0581e33c6b07ef30ea6"
+      "stock": "DE",
+      "headline": "Industrial's AI Drag",
+      "url": "https://finnhub.io/api/news?id=0521f7e440e0f41bd0242b12806b3558ed0a6008db646b6531b41923bd587727"
     },
     {
-      "stock": "U",
-      "headline": "AppLovin Just Gained 15% in a Week After Its Criteo Bid: Take Profits, or Buy More?",
-      "url": "https://finnhub.io/api/news?id=f34d1a49450bf554a42cf0e425c084b5aa86d9f1fa6cb54aff4c3bf681933ec4"
-    },
-    {
-      "stock": "GOOGL",
-      "headline": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
-      "url": "https://finnhub.io/api/news?id=4412a5c4fd4ec6e94bcc085d43a8e3373692e273f2e392fe207a3abdcae1b86a"
+      "stock": "RDDT",
+      "headline": "Reddit Just Gained 18% in a Week, but Jim Cramer Warns “Traffic’s Plunged.” Take Profits, or Buy More?",
+      "url": "https://finnhub.io/api/news?id=ac811e8bd3cdccc028e8138582b173b820d37b19cc1ee8a96fb759e382f04e27"
     }
   ]
 }
