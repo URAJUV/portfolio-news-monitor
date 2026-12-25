@@ -30,6 +30,46 @@
       "stock": "RDDT",
       "headline": "Reddit Just Gained 18% in a Week, but Jim Cramer Warns “Traffic’s Plunged.” Take Profits, or Buy More?",
       "url": "https://finnhub.io/api/news?id=ac811e8bd3cdccc028e8138582b173b820d37b19cc1ee8a96fb759e382f04e27"
+    },
+    {
+      "stock": "CRWD",
+      "headline": "Is Earnings Beat Altering The Investment Case For CrowdStrike Stock (CRWD)?",
+      "url": "https://finnhub.io/api/news?id=364f17587550f595d00a333880a36b848d2b068cd6c1ffef7d780902d59b0f35"
+    },
+    {
+      "stock": "COHR",
+      "headline": "UTG: AI Needs Electricity",
+      "url": "https://finnhub.io/api/news?id=e47fc636c5a9c012f40bcbd549675cceb4f64bc7f02bfe25c073329c8a9be176"
+    },
+    {
+      "stock": "ARM",
+      "headline": "Nvidia Has a Stronger Profit Shield Against a Brutal Slump",
+      "url": "https://finnhub.io/api/news?id=a20ce8302579f59354198873ff45edd7c6faf35bafdbdcd9e6200278d7ecee28"
+    },
+    {
+      "stock": "ADSK",
+      "headline": "The AI Boom Is Creating a Bigger Opportunity for This Semiconductor Software Company",
+      "url": "https://finnhub.io/api/news?id=7784295f370ca5336d0695d8c6c73508e2bb69756b870c8f5bb4305c1feb9b4e"
+    },
+    {
+      "stock": "IBM",
+      "headline": "Apple reclaims title as most valuable company, re-approaches $5T",
+      "url": "https://finnhub.io/api/news?id=4d8afd60259c01dcfbea01e570c3666f90857ac6a6a081535dffc6801e3c554c"
+    },
+    {
+      "stock": "QBTS",
+      "headline": "Rigetti Stock (RGTI) Is Still a Leap of Faith, Even with 10x Revenue Growth",
+      "url": "https://finnhub.io/api/news?id=d614aef50de6baed52de5ac1df93ca3bdea9bf459f9bba27c1a1eebe65c05b4e"
+    },
+    {
+      "stock": "U",
+      "headline": "Citi’s Top US Interactive Media & Entertainment Stock Picks",
+      "url": "https://finnhub.io/api/news?id=6dca989ea2a8eea2376b84d24d58d695fe67a75392565a4aad6afb80553cfbca"
+    },
+    {
+      "stock": "RDDT",
+      "headline": "Reddit Gains From Strong User Growth: Can It Outpace PINS & SNAP?",
+      "url": "https://finnhub.io/api/news?id=da8d6fa1621c763fde106427df4647899cfafbf942113adedd47e4b63cd25bdd"
     }
   ]
 }
