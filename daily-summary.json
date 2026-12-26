@@ -60,6 +60,31 @@
       "stock": "QBTS",
       "headline": "Leveraged ETFs Lost Nearly Their Entire Value in 2026: Why AI, Quantum and Nuclear Bets Backfired",
       "url": "https://finnhub.io/api/news?id=4d1b6646d3751eaf0ead953dd143d405837df56dca769c367d094f2bafc5f74c"
+    },
+    {
+      "stock": "TSM",
+      "headline": "NMAI: A Unique CEF With Low Tech Exposure And A High Yield",
+      "url": "https://finnhub.io/api/news?id=fd859ffe2f42594585924e8eec28fc33a358577ae8e200218c900d34fae1d6da"
+    },
+    {
+      "stock": "CRWD",
+      "headline": "“Compete Each Other Into the Stone Age”: Josh Brown’s Warning for Cybersecurity Stocks",
+      "url": "https://finnhub.io/api/news?id=680797ec541f673aba3d7fa05969a5e54b7326c49df10573a06222477f5a038d"
+    },
+    {
+      "stock": "ARM",
+      "headline": "Linked to Nvidia’s Top Job, Arm’s CEO Is Now Up for a $273 Million Package",
+      "url": "https://finnhub.io/api/news?id=9e76022b281d0d0516b9a617c59ac7c9167249984ddcbb3a6d5dd1d465fc17ac"
+    },
+    {
+      "stock": "DE",
+      "headline": "Is Deere (DE) A Bargain Following Weak Earnings And Cautious 2027 Guidance?",
+      "url": "https://finnhub.io/api/news?id=466e47b405cef124cfa98ffa622298f82845b0e773820ea7c7f17af7d43363f3"
+    },
+    {
+      "stock": "IBM",
+      "headline": "Cloud Infrastructure’s AI-Linked Rally Broadens Beyond Mega-Caps as Equal-Weighted Returns Outpace Weighted Average",
+      "url": "https://finnhub.io/api/news?id=1d324176667c0076b467c46ca4e81626566faa5f1c6a8a846a2fa295d1e627a3"
     }
   ]
 }
