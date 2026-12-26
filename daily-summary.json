@@ -25,6 +25,16 @@
       "stock": "GOOGL",
       "headline": "Mumbai TV Rental Price List for 2027: Rentomojo's 32-Inch LED From ₹458 a Month, Smart LED at ₹685, Google TV at ₹748 and 55-Inch Samsung Ultra HD at ₹2,939",
       "url": "https://finnhub.io/api/news?id=c27ae63594e6c86539570c358cf2ec199ba3faf06f355aa4159490b54125c5eb"
+    },
+    {
+      "stock": "IONQ",
+      "headline": "IonQ Is Up 38% in a Month After Cloudflare’s CEO Called the Post-Quantum Switch “Urgent.” Take Profits, or Buy More?",
+      "url": "https://finnhub.io/api/news?id=dd8d25ed4e49529f37da1670e8c56fa6b13fcac1390815d72281cbd19879e3e7"
+    },
+    {
+      "stock": "IBM",
+      "headline": "IBM (IBM) Stock Gets Fair Value Bump After Quantum Price Target Increases",
+      "url": "https://finnhub.io/api/news?id=bebaa828c10f0d67c071cdb2af5ecd52775ad4a4c2b13c5be5db76465ad1fccb"
     }
   ]
 }
