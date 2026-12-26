@@ -1,115 +1,30 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "items": [
     {
-      "stock": "AMZN",
-      "headline": "Amazon, Walmart, Netflix forced to drop endless AI customer calls",
-      "url": "https://finnhub.io/api/news?id=9f10e903afdc17aabdd7f2905d1cdb4bf9bc6198807e03237709619f3e476937"
-    },
-    {
-      "stock": "SNPS",
-      "headline": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
-      "url": "https://finnhub.io/api/news?id=9525168e19581eed9a47c1c312f4c4beccf3f425c3d9dbf4802999cae974e51b"
-    },
-    {
-      "stock": "HON",
-      "headline": "Solstice Advanced Materials' Earnings Call Results Are Out. Here's What Matters Most",
-      "url": "https://finnhub.io/api/news?id=625a50890a03971c0a908e43de206e2c2c67392293e759be03c04bd14fb0fbd5"
-    },
-    {
-      "stock": "IONQ",
-      "headline": "Rigetti Stock (RGTI) Is Still a Leap of Faith, Even with 10x Revenue Growth",
-      "url": "https://finnhub.io/api/news?id=d614aef50de6baed52de5ac1df93ca3bdea9bf459f9bba27c1a1eebe65c05b4e"
-    },
-    {
-      "stock": "DE",
-      "headline": "Industrial's AI Drag",
-      "url": "https://finnhub.io/api/news?id=0521f7e440e0f41bd0242b12806b3558ed0a6008db646b6531b41923bd587727"
-    },
-    {
-      "stock": "RDDT",
-      "headline": "Reddit Just Gained 18% in a Week, but Jim Cramer Warns “Traffic’s Plunged.” Take Profits, or Buy More?",
-      "url": "https://finnhub.io/api/news?id=ac811e8bd3cdccc028e8138582b173b820d37b19cc1ee8a96fb759e382f04e27"
+      "stock": "MU",
+      "headline": "Three of 2025’s Best S&P 500 Stocks Doubled Again in 2026",
+      "url": "https://finnhub.io/api/news?id=1dc160aec9f91f6b685d1d4e2b32d2c0b3a0e58537c72ed2d2015c0d38c29e4d"
     },
     {
       "stock": "CRWD",
-      "headline": "Is Earnings Beat Altering The Investment Case For CrowdStrike Stock (CRWD)?",
-      "url": "https://finnhub.io/api/news?id=364f17587550f595d00a333880a36b848d2b068cd6c1ffef7d780902d59b0f35"
-    },
-    {
-      "stock": "COHR",
-      "headline": "UTG: AI Needs Electricity",
-      "url": "https://finnhub.io/api/news?id=e47fc636c5a9c012f40bcbd549675cceb4f64bc7f02bfe25c073329c8a9be176"
-    },
-    {
-      "stock": "ARM",
-      "headline": "Nvidia Has a Stronger Profit Shield Against a Brutal Slump",
-      "url": "https://finnhub.io/api/news?id=a20ce8302579f59354198873ff45edd7c6faf35bafdbdcd9e6200278d7ecee28"
-    },
-    {
-      "stock": "ADSK",
-      "headline": "The AI Boom Is Creating a Bigger Opportunity for This Semiconductor Software Company",
-      "url": "https://finnhub.io/api/news?id=7784295f370ca5336d0695d8c6c73508e2bb69756b870c8f5bb4305c1feb9b4e"
-    },
-    {
-      "stock": "IBM",
-      "headline": "Apple reclaims title as most valuable company, re-approaches $5T",
-      "url": "https://finnhub.io/api/news?id=4d8afd60259c01dcfbea01e570c3666f90857ac6a6a081535dffc6801e3c554c"
-    },
-    {
-      "stock": "QBTS",
-      "headline": "Rigetti Stock (RGTI) Is Still a Leap of Faith, Even with 10x Revenue Growth",
-      "url": "https://finnhub.io/api/news?id=d614aef50de6baed52de5ac1df93ca3bdea9bf459f9bba27c1a1eebe65c05b4e"
-    },
-    {
-      "stock": "U",
-      "headline": "Citi’s Top US Interactive Media & Entertainment Stock Picks",
-      "url": "https://finnhub.io/api/news?id=6dca989ea2a8eea2376b84d24d58d695fe67a75392565a4aad6afb80553cfbca"
-    },
-    {
-      "stock": "RDDT",
-      "headline": "Reddit Gains From Strong User Growth: Can It Outpace PINS & SNAP?",
-      "url": "https://finnhub.io/api/news?id=da8d6fa1621c763fde106427df4647899cfafbf942113adedd47e4b63cd25bdd"
-    },
-    {
-      "stock": "MU",
-      "headline": "Investor: Sandisk Is Now His “Top Pick and Largest Position” After Selling Anthropic. Its $88.9 Billion of Contracts Explain Why",
-      "url": "https://finnhub.io/api/news?id=19a5c145c7e81bef9e5904d64a1b18795c618cc7359123cdc7f50f5a0955f588"
-    },
-    {
-      "stock": "AMZN",
-      "headline": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
-      "url": "https://finnhub.io/api/news?id=6cbba4336fbf70bdf2c15e3e4c948c0b9c4eadd6d50b3f213753218b1d6a3f7f"
-    },
-    {
-      "stock": "SNPS",
-      "headline": "The Fund exited Cooper Companies (COO) Following Channel Inventory Build and Failed Divestment.",
-      "url": "https://finnhub.io/api/news?id=9a557944e3be7df8f6546f8f614b13e93e07870e7631ee2748c880c73df94e09"
-    },
-    {
-      "stock": "ARM",
-      "headline": "Sorry, Wall Street: Nvidia's GPUs Are Not The Biggest AI Chip Story Of 2027",
-      "url": "https://finnhub.io/api/news?id=a3117923681d730e9fe829401ff09974cad669a61fc862974797eba101b73d1c"
+      "headline": "Zscaler Is Up 31% in 2026. CrowdStrike’s 129% Gain Now Decides the Rest",
+      "url": "https://finnhub.io/api/news?id=bb9eb8470b33332747c8e98ea641d930a408394c50c2d48b26ea97e1e2183912"
     },
     {
       "stock": "IONQ",
-      "headline": "Hold IonQ at $31: Niccolo de Masi’s $2B Raise Sets the Bar — Wait for $28, Stop Under $24",
-      "url": "https://finnhub.io/api/news?id=6e662e4a506468de9b195fc83e22cf756cd91bc6a831c02e809c5901ae8bfd99"
+      "headline": "Cerebras Systems vs. IonQ: Is the AI or Quantum Computing Stock the Better Buy for 2027?",
+      "url": "https://finnhub.io/api/news?id=b96773c2c1f5857888edb86b73a97681df68677c1c658f450b50ba32668c2848"
     },
     {
-      "stock": "DE",
-      "headline": "Deere (DE) Up 0% Since Last Earnings Report: Can It Continue?",
-      "url": "https://finnhub.io/api/news?id=a0ea16b768658b68553fda73f7d96565ab0735f5fd5c3f10e3ee8e60e5308c96"
+      "stock": "UBER",
+      "headline": "Rivian Just Gained 16% in a Month: Take Profits, or Buy More?",
+      "url": "https://finnhub.io/api/news?id=5edbc901fdbbbf04b9dd6416c5d45cb99a2a4ba6147656712bb07b3cb7217d61"
     },
     {
-      "stock": "IBM",
-      "headline": "Oracle Is Down 38% This Year While Michael Burry Issues a ‘Could Fail’ Warning. What Would It Take to Get ORCL Stock Back to $150?",
-      "url": "https://finnhub.io/api/news?id=d6a9ea6486d01af0147e19eb6654e013d9754c8f29b79f068f20bb72bfc69899"
-    },
-    {
-      "stock": "U",
-      "headline": "Vetr Upgrades Hewlett Packard To 4.5 Stars",
-      "url": "https://finnhub.io/api/news?id=77d1279b9e7f7199b27ec4a35db84adcd10dd37ea7c20b61a78890a3b4851456"
+      "stock": "GOOGL",
+      "headline": "Mumbai TV Rental Price List for 2027: Rentomojo's 32-Inch LED From ₹458 a Month, Smart LED at ₹685, Google TV at ₹748 and 55-Inch Samsung Ultra HD at ₹2,939",
+      "url": "https://finnhub.io/api/news?id=c27ae63594e6c86539570c358cf2ec199ba3faf06f355aa4159490b54125c5eb"
     }
   ]
 }
