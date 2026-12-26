@@ -35,6 +35,31 @@
       "stock": "IBM",
       "headline": "IBM (IBM) Stock Gets Fair Value Bump After Quantum Price Target Increases",
       "url": "https://finnhub.io/api/news?id=bebaa828c10f0d67c071cdb2af5ecd52775ad4a4c2b13c5be5db76465ad1fccb"
+    },
+    {
+      "stock": "MU",
+      "headline": "Opinion: Micron Is 2026’s Most Beaten-Down Top-Quality High-Growth Name, Investor Says. The $1,600 Math Only Needs Earnings to Hold",
+      "url": "https://finnhub.io/api/news?id=47ea991e92a76cf264fcecf96f8638c7f594a0f9672504dbebbdfe6a2ddda120"
+    },
+    {
+      "stock": "COHR",
+      "headline": "Calix: Software Is Delivering; Now Earnings Need To Catch Up",
+      "url": "https://finnhub.io/api/news?id=e33ad41094d056b5e227f60f28ea3b24ac05466a09272c10e7ef2351978b6926"
+    },
+    {
+      "stock": "TSLA",
+      "headline": "Truckers have been waiting for electric semis. Now Tesla’s are ready to roll.",
+      "url": "https://finnhub.io/api/news?id=e9afad4fa8f169b78d92cae2c9b1982eac06df060419af51e2896574b01ec3c6"
+    },
+    {
+      "stock": "DE",
+      "headline": "Learn Why The Bull Case For Deere Stock Could Change Following Earnings Miss",
+      "url": "https://finnhub.io/api/news?id=6d4ce0d2fa2bafee10e6d47ef423c19e04e0e64c5a67eb68487f4e116d626839"
+    },
+    {
+      "stock": "QBTS",
+      "headline": "Leveraged ETFs Lost Nearly Their Entire Value in 2026: Why AI, Quantum and Nuclear Bets Backfired",
+      "url": "https://finnhub.io/api/news?id=4d1b6646d3751eaf0ead953dd143d405837df56dca769c367d094f2bafc5f74c"
     }
   ]
 }
