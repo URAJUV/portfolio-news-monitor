@@ -1,90 +1,30 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "items": [
     {
       "stock": "MU",
-      "headline": "Three of 2025’s Best S&P 500 Stocks Doubled Again in 2026",
-      "url": "https://finnhub.io/api/news?id=1dc160aec9f91f6b685d1d4e2b32d2c0b3a0e58537c72ed2d2015c0d38c29e4d"
-    },
-    {
-      "stock": "CRWD",
-      "headline": "Zscaler Is Up 31% in 2026. CrowdStrike’s 129% Gain Now Decides the Rest",
-      "url": "https://finnhub.io/api/news?id=bb9eb8470b33332747c8e98ea641d930a408394c50c2d48b26ea97e1e2183912"
-    },
-    {
-      "stock": "IONQ",
-      "headline": "Cerebras Systems vs. IonQ: Is the AI or Quantum Computing Stock the Better Buy for 2027?",
-      "url": "https://finnhub.io/api/news?id=b96773c2c1f5857888edb86b73a97681df68677c1c658f450b50ba32668c2848"
-    },
-    {
-      "stock": "UBER",
-      "headline": "Rivian Just Gained 16% in a Month: Take Profits, or Buy More?",
-      "url": "https://finnhub.io/api/news?id=5edbc901fdbbbf04b9dd6416c5d45cb99a2a4ba6147656712bb07b3cb7217d61"
-    },
-    {
-      "stock": "GOOGL",
-      "headline": "Mumbai TV Rental Price List for 2027: Rentomojo's 32-Inch LED From ₹458 a Month, Smart LED at ₹685, Google TV at ₹748 and 55-Inch Samsung Ultra HD at ₹2,939",
-      "url": "https://finnhub.io/api/news?id=c27ae63594e6c86539570c358cf2ec199ba3faf06f355aa4159490b54125c5eb"
-    },
-    {
-      "stock": "IONQ",
-      "headline": "IonQ Is Up 38% in a Month After Cloudflare’s CEO Called the Post-Quantum Switch “Urgent.” Take Profits, or Buy More?",
-      "url": "https://finnhub.io/api/news?id=dd8d25ed4e49529f37da1670e8c56fa6b13fcac1390815d72281cbd19879e3e7"
-    },
-    {
-      "stock": "IBM",
-      "headline": "IBM (IBM) Stock Gets Fair Value Bump After Quantum Price Target Increases",
-      "url": "https://finnhub.io/api/news?id=bebaa828c10f0d67c071cdb2af5ecd52775ad4a4c2b13c5be5db76465ad1fccb"
-    },
-    {
-      "stock": "MU",
-      "headline": "Opinion: Micron Is 2026’s Most Beaten-Down Top-Quality High-Growth Name, Investor Says. The $1,600 Math Only Needs Earnings to Hold",
-      "url": "https://finnhub.io/api/news?id=47ea991e92a76cf264fcecf96f8638c7f594a0f9672504dbebbdfe6a2ddda120"
-    },
-    {
-      "stock": "COHR",
-      "headline": "Calix: Software Is Delivering; Now Earnings Need To Catch Up",
-      "url": "https://finnhub.io/api/news?id=e33ad41094d056b5e227f60f28ea3b24ac05466a09272c10e7ef2351978b6926"
-    },
-    {
-      "stock": "TSLA",
-      "headline": "Truckers have been waiting for electric semis. Now Tesla’s are ready to roll.",
-      "url": "https://finnhub.io/api/news?id=e9afad4fa8f169b78d92cae2c9b1982eac06df060419af51e2896574b01ec3c6"
-    },
-    {
-      "stock": "DE",
-      "headline": "Learn Why The Bull Case For Deere Stock Could Change Following Earnings Miss",
-      "url": "https://finnhub.io/api/news?id=6d4ce0d2fa2bafee10e6d47ef423c19e04e0e64c5a67eb68487f4e116d626839"
-    },
-    {
-      "stock": "QBTS",
-      "headline": "Leveraged ETFs Lost Nearly Their Entire Value in 2026: Why AI, Quantum and Nuclear Bets Backfired",
-      "url": "https://finnhub.io/api/news?id=4d1b6646d3751eaf0ead953dd143d405837df56dca769c367d094f2bafc5f74c"
+      "headline": "Micron’s “Great Earnings” Went Unrewarded Under AI Spending “Scrutiny.” Oracle’s 24% Week Says Memory Is the Real Worry",
+      "url": "https://finnhub.io/api/news?id=ca1ae16cfe8e0465550ca8d3b05ddbbbe94c2967d5b8719ffba33b4ab21ca1c1"
     },
     {
       "stock": "TSM",
-      "headline": "NMAI: A Unique CEF With Low Tech Exposure And A High Yield",
-      "url": "https://finnhub.io/api/news?id=fd859ffe2f42594585924e8eec28fc33a358577ae8e200218c900d34fae1d6da"
+      "headline": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
+      "url": "https://finnhub.io/api/news?id=0dcb24e09efd6f4084cba586ea714e78fe9a352764f152962eb9ee2e8f178e40"
     },
     {
-      "stock": "CRWD",
-      "headline": "“Compete Each Other Into the Stone Age”: Josh Brown’s Warning for Cybersecurity Stocks",
-      "url": "https://finnhub.io/api/news?id=680797ec541f673aba3d7fa05969a5e54b7326c49df10573a06222477f5a038d"
+      "stock": "AMZN",
+      "headline": "Jeff Bezos Paid $10,000 for His Amazon Founder’s Stock. MacKenzie Scott Left Their Divorce With $38 Billion of It, Untaxed. The Same IRS Rule Leaves a 69-Year-Old Who Took 2,000 Shares in Hers With a $100,000 Tax Bill",
+      "url": "https://finnhub.io/api/news?id=3811e527a8703b0d6e613ac42f429d7ba936a9b20d58bf0a3d806895cce834e3"
     },
     {
-      "stock": "ARM",
-      "headline": "Linked to Nvidia’s Top Job, Arm’s CEO Is Now Up for a $273 Million Package",
-      "url": "https://finnhub.io/api/news?id=9e76022b281d0d0516b9a617c59ac7c9167249984ddcbb3a6d5dd1d465fc17ac"
+      "stock": "QBTS",
+      "headline": "Could Investing $5,000 in D-Wave Quantum Help Make You a Millionaire?",
+      "url": "https://finnhub.io/api/news?id=14307903d7ad40613d127043aa92852bb3dfc39c8483abdf84cf67221a0481bb"
     },
     {
-      "stock": "DE",
-      "headline": "Is Deere (DE) A Bargain Following Weak Earnings And Cautious 2027 Guidance?",
-      "url": "https://finnhub.io/api/news?id=466e47b405cef124cfa98ffa622298f82845b0e773820ea7c7f17af7d43363f3"
-    },
-    {
-      "stock": "IBM",
-      "headline": "Cloud Infrastructure’s AI-Linked Rally Broadens Beyond Mega-Caps as Equal-Weighted Returns Outpace Weighted Average",
-      "url": "https://finnhub.io/api/news?id=1d324176667c0076b467c46ca4e81626566faa5f1c6a8a846a2fa295d1e627a3"
+      "stock": "U",
+      "headline": "Unity (U) Stock Looks About Right Following Fresh AI Ad Growth News",
+      "url": "https://finnhub.io/api/news?id=f7e3c86c4deb22244f83bd547a43fea690aee82f81fc1970f04f710a3ea7af93"
     }
   ]
 }
