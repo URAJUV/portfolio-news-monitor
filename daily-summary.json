@@ -25,6 +25,16 @@
       "stock": "U",
       "headline": "Unity (U) Stock Looks About Right Following Fresh AI Ad Growth News",
       "url": "https://finnhub.io/api/news?id=f7e3c86c4deb22244f83bd547a43fea690aee82f81fc1970f04f710a3ea7af93"
+    },
+    {
+      "stock": "MU",
+      "headline": "A US Chip Blockade Invites China’s “Chokehold on Rare Earths.” Micron’s $3 Billion Supply-Chain Plan Looks Like Smart Insurance",
+      "url": "https://finnhub.io/api/news?id=75b4e24720218fececeb7b1157835493a4d5a4deb928e22a86959184d727c477"
+    },
+    {
+      "stock": "TSM",
+      "headline": "Apple “Will Get Consumer AI Right,” per Josh Brown. Mark Gurman Says It Can’t Catch Up. Who’s Right?",
+      "url": "https://finnhub.io/api/news?id=7a1139b7feec87af9b58b8cc32473af5ea9f33c9523923a4189138f3629cab7c"
     }
   ]
 }
