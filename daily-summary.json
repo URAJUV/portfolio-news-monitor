@@ -15,6 +15,16 @@
       "stock": "GOOGL",
       "headline": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
       "url": "https://finnhub.io/api/news?id=fb38549659fbe696ff6db02a33dc621645b01c6bca4b1e61ad03034068a47183"
+    },
+    {
+      "stock": "TSM",
+      "headline": "Taiwan Semiconductor Stock Has Done the Same Thing Every January Since 2021. History Says What to Expect in 2027.",
+      "url": "https://finnhub.io/api/news?id=36db52da3fc79847c53ca300ed57afc9d92ce4332dd01de857078ec508325ace"
+    },
+    {
+      "stock": "AMZN",
+      "headline": "Is the AI Race Getting More Dangerous? Why Google’s Good Models Make It ‘Worse’",
+      "url": "https://finnhub.io/api/news?id=a7bc6c41ca27c94e9e87cf622e7a54bd2745e06fa861e75ba1e5451108e738d4"
     }
   ]
 }
