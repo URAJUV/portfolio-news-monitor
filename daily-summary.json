@@ -1,50 +1,20 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "items": [
     {
-      "stock": "MU",
-      "headline": "Micron’s “Great Earnings” Went Unrewarded Under AI Spending “Scrutiny.” Oracle’s 24% Week Says Memory Is the Real Worry",
-      "url": "https://finnhub.io/api/news?id=ca1ae16cfe8e0465550ca8d3b05ddbbbe94c2967d5b8719ffba33b4ab21ca1c1"
-    },
-    {
-      "stock": "TSM",
-      "headline": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
-      "url": "https://finnhub.io/api/news?id=0dcb24e09efd6f4084cba586ea714e78fe9a352764f152962eb9ee2e8f178e40"
-    },
-    {
       "stock": "AMZN",
-      "headline": "Jeff Bezos Paid $10,000 for His Amazon Founder’s Stock. MacKenzie Scott Left Their Divorce With $38 Billion of It, Untaxed. The Same IRS Rule Leaves a 69-Year-Old Who Took 2,000 Shares in Hers With a $100,000 Tax Bill",
-      "url": "https://finnhub.io/api/news?id=3811e527a8703b0d6e613ac42f429d7ba936a9b20d58bf0a3d806895cce834e3"
-    },
-    {
-      "stock": "QBTS",
-      "headline": "Could Investing $5,000 in D-Wave Quantum Help Make You a Millionaire?",
-      "url": "https://finnhub.io/api/news?id=14307903d7ad40613d127043aa92852bb3dfc39c8483abdf84cf67221a0481bb"
-    },
-    {
-      "stock": "U",
-      "headline": "Unity (U) Stock Looks About Right Following Fresh AI Ad Growth News",
-      "url": "https://finnhub.io/api/news?id=f7e3c86c4deb22244f83bd547a43fea690aee82f81fc1970f04f710a3ea7af93"
-    },
-    {
-      "stock": "MU",
-      "headline": "A US Chip Blockade Invites China’s “Chokehold on Rare Earths.” Micron’s $3 Billion Supply-Chain Plan Looks Like Smart Insurance",
-      "url": "https://finnhub.io/api/news?id=75b4e24720218fececeb7b1157835493a4d5a4deb928e22a86959184d727c477"
-    },
-    {
-      "stock": "TSM",
-      "headline": "Apple “Will Get Consumer AI Right,” per Josh Brown. Mark Gurman Says It Can’t Catch Up. Who’s Right?",
-      "url": "https://finnhub.io/api/news?id=7a1139b7feec87af9b58b8cc32473af5ea9f33c9523923a4189138f3629cab7c"
-    },
-    {
-      "stock": "CRWD",
-      "headline": "3 Space Supplier Stocks to Watch in 2027 as AI Data Centers Start Moving Into Orbit",
-      "url": "https://finnhub.io/api/news?id=78c2fe980ca0e0d6321e3e8735fc54b61974e41cd86b05cd8e04d3ee088f7b7d"
+      "headline": "Cerebras Lawsuit Highlights a $36 Billion AI Accounting Risk for Big Tech",
+      "url": "https://finnhub.io/api/news?id=dcafca1686fccd3f07d434a31f8d20e7cc141ef6aef5b83c6ca22859b377ae72"
     },
     {
       "stock": "UBER",
-      "headline": "Billionaire Bill Ackman's Largest Outside Holding Is Uber Stock. Here's Why.",
-      "url": "https://finnhub.io/api/news?id=f94be4619bec0d44d885f563b7f1f15c12b4acae593f009d12e050fab44b9e05"
+      "headline": "Waymo Raised Money “Basically at Uber’s Valuation.” That Makes Uber Look Cheap",
+      "url": "https://finnhub.io/api/news?id=e8a40612036f9fb8d4bacf2e1e6d9f1d7bfff51781bec7f0594aa4a7d0c3ab10"
+    },
+    {
+      "stock": "GOOGL",
+      "headline": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
+      "url": "https://finnhub.io/api/news?id=fb38549659fbe696ff6db02a33dc621645b01c6bca4b1e61ad03034068a47183"
     }
   ]
 }
