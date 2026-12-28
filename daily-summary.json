@@ -25,6 +25,31 @@
       "stock": "AMZN",
       "headline": "Is the AI Race Getting More Dangerous? Why Google’s Good Models Make It ‘Worse’",
       "url": "https://finnhub.io/api/news?id=a7bc6c41ca27c94e9e87cf622e7a54bd2745e06fa861e75ba1e5451108e738d4"
+    },
+    {
+      "stock": "CRWD",
+      "headline": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool",
+      "url": "https://finnhub.io/api/news?id=8951a87b0b160a107213994bbca75e3fb47cda20f1bfcd98d8c3f3d3883ba916"
+    },
+    {
+      "stock": "COHR",
+      "headline": "PLTR vs. COHR: Which AI-Driven Tech Stock Is a Better Buy?",
+      "url": "https://finnhub.io/api/news?id=563cc274e69c74234db66e7ee0c23499c18c4a31f4bd947a15deda1c2d457a8a"
+    },
+    {
+      "stock": "SNPS",
+      "headline": "Workday (WDAY) Demonstrates Exceptional Enterprise Moat Amid AI Integration",
+      "url": "https://finnhub.io/api/news?id=7f109d7b7dfd0c20de3ef4530f19875fd745a537af6b6127cd3a8cfc9cba7174"
+    },
+    {
+      "stock": "UBER",
+      "headline": "Musk: Tesla’s FSD Is “Too Paranoid About Railway Crossings.” Robotaxi Bulls Should Want That Fix Fast",
+      "url": "https://finnhub.io/api/news?id=2e5cb52917d61254c7c94df5bc0ad01c549e067142a42811e78e9d4d1356e806"
+    },
+    {
+      "stock": "IBM",
+      "headline": "Dell Technologies Is More Than An AI Server Bet",
+      "url": "https://finnhub.io/api/news?id=283aca17a306338b417ffdc4dc1643834b4d44cdb9c9515c56d2027ee880a96e"
     }
   ]
 }
