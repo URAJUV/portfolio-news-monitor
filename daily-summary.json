@@ -50,6 +50,46 @@
       "stock": "RDDT",
       "headline": "Nextdoor Posts Strong Growth, Future Remains Intriguing",
       "url": "https://finnhub.io/api/news?id=c7f45e4177c704960534b4e835df22b7b562a20c8c6109eb236c16a49c619aba"
+    },
+    {
+      "stock": "MU",
+      "headline": "Apollo Sees US AI Computing Power More Than Quintupling by 2028",
+      "url": "https://finnhub.io/api/news?id=aa1e7dba51a42264c0fd6ff5af6c9164e9a95d7b3e29bf311e496a79bbc020a3"
+    },
+    {
+      "stock": "AMZN",
+      "headline": "3 of My Favorite AI Stocks for 2027",
+      "url": "https://finnhub.io/api/news?id=67dbae71c0b607930d9fad21458745761dfbbffe6af9259d9e09188db4540f58"
+    },
+    {
+      "stock": "COHR",
+      "headline": "BofA Sees 27% Upside for Nvidia Despite $100 Target Cut",
+      "url": "https://finnhub.io/api/news?id=5337333da6f96ccfbc5f46112f425211a18a87a5937fe6e0728a19e0b3193f0c"
+    },
+    {
+      "stock": "SNPS",
+      "headline": "Microsoft Corporation (MSFT): Accelerating Backlog and Enterprise Demand Reaffirm AI Monetization Thesis",
+      "url": "https://finnhub.io/api/news?id=fbd9cfb6f74320bdb5ff1490d76249675163fe5a690063849d8cce940c39e6da"
+    },
+    {
+      "stock": "ARM",
+      "headline": "ARM vs. Western Digital: Steady Revenue Expansion Against Hyper-Growth Sales",
+      "url": "https://finnhub.io/api/news?id=61f405ffdcb7bf701f12780a9d7807a791262dcd4eeb560ce7254a6483df891a"
+    },
+    {
+      "stock": "DE",
+      "headline": "Caterpillar Advances Automation: Can It Sustain Growth?",
+      "url": "https://finnhub.io/api/news?id=a3ed4cc7d963dc7601b9b7c56dbb37742afa5f96596f7e4e555708f2e5c2b085"
+    },
+    {
+      "stock": "GOOGL",
+      "headline": "3 of My Favorite AI Stocks for 2027",
+      "url": "https://finnhub.io/api/news?id=67dbae71c0b607930d9fad21458745761dfbbffe6af9259d9e09188db4540f58"
+    },
+    {
+      "stock": "TEAM",
+      "headline": "'Software Is More Than Just Software': Steve Eisman Challenges the Idea That AI Will Make Software Companies Obsolete",
+      "url": "https://finnhub.io/api/news?id=2c24a74fbc0620cd4b0e53cc999ae5c2b66194d1371db51aaf2c825faf882bff"
     }
   ]
 }
