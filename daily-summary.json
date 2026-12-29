@@ -1,55 +1,30 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "items": [
     {
-      "stock": "AMZN",
-      "headline": "Cerebras Lawsuit Highlights a $36 Billion AI Accounting Risk for Big Tech",
-      "url": "https://finnhub.io/api/news?id=dcafca1686fccd3f07d434a31f8d20e7cc141ef6aef5b83c6ca22859b377ae72"
-    },
-    {
-      "stock": "UBER",
-      "headline": "Waymo Raised Money “Basically at Uber’s Valuation.” That Makes Uber Look Cheap",
-      "url": "https://finnhub.io/api/news?id=e8a40612036f9fb8d4bacf2e1e6d9f1d7bfff51781bec7f0594aa4a7d0c3ab10"
-    },
-    {
-      "stock": "GOOGL",
-      "headline": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
-      "url": "https://finnhub.io/api/news?id=fb38549659fbe696ff6db02a33dc621645b01c6bca4b1e61ad03034068a47183"
-    },
-    {
-      "stock": "TSM",
-      "headline": "Taiwan Semiconductor Stock Has Done the Same Thing Every January Since 2021. History Says What to Expect in 2027.",
-      "url": "https://finnhub.io/api/news?id=36db52da3fc79847c53ca300ed57afc9d92ce4332dd01de857078ec508325ace"
-    },
-    {
-      "stock": "AMZN",
-      "headline": "Is the AI Race Getting More Dangerous? Why Google’s Good Models Make It ‘Worse’",
-      "url": "https://finnhub.io/api/news?id=a7bc6c41ca27c94e9e87cf622e7a54bd2745e06fa861e75ba1e5451108e738d4"
-    },
-    {
-      "stock": "CRWD",
-      "headline": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool",
-      "url": "https://finnhub.io/api/news?id=8951a87b0b160a107213994bbca75e3fb47cda20f1bfcd98d8c3f3d3883ba916"
-    },
-    {
       "stock": "COHR",
-      "headline": "PLTR vs. COHR: Which AI-Driven Tech Stock Is a Better Buy?",
-      "url": "https://finnhub.io/api/news?id=563cc274e69c74234db66e7ee0c23499c18c4a31f4bd947a15deda1c2d457a8a"
+      "headline": "AAOI Rides on Surging Data Center Demand: Can It Outpace FN & COHR?",
+      "url": "https://finnhub.io/api/news?id=9db780a4811ca96d125118528908df878aa2fa868aa67b419b22a5c8dbb0c652"
     },
     {
       "stock": "SNPS",
-      "headline": "Workday (WDAY) Demonstrates Exceptional Enterprise Moat Amid AI Integration",
-      "url": "https://finnhub.io/api/news?id=7f109d7b7dfd0c20de3ef4530f19875fd745a537af6b6127cd3a8cfc9cba7174"
+      "headline": "Is Synopsys (SNPS) A Bargain On Ansys Integration Hopes?",
+      "url": "https://finnhub.io/api/news?id=e5ac021c8733b424023d19daff6c6cf87c9017089ffa5c1954532b6dbe22074a"
     },
     {
-      "stock": "UBER",
-      "headline": "Musk: Tesla’s FSD Is “Too Paranoid About Railway Crossings.” Robotaxi Bulls Should Want That Fix Fast",
-      "url": "https://finnhub.io/api/news?id=2e5cb52917d61254c7c94df5bc0ad01c549e067142a42811e78e9d4d1356e806"
+      "stock": "AAOI",
+      "headline": "AAOI Rides on Surging Data Center Demand: Can It Outpace FN & COHR?",
+      "url": "https://finnhub.io/api/news?id=9db780a4811ca96d125118528908df878aa2fa868aa67b419b22a5c8dbb0c652"
     },
     {
-      "stock": "IBM",
-      "headline": "Dell Technologies Is More Than An AI Server Bet",
-      "url": "https://finnhub.io/api/news?id=283aca17a306338b417ffdc4dc1643834b4d44cdb9c9515c56d2027ee880a96e"
+      "stock": "DE",
+      "headline": "Deere Stock Is Up 38% in 2026. Trump Just Said China’s Record Farm Order Is Off",
+      "url": "https://finnhub.io/api/news?id=b3f0095c6b36b1938e14676e66c2496533ae8c4a25c0862857885e9321a57345"
+    },
+    {
+      "stock": "GOOGL",
+      "headline": "Beth Kindig Sees Google Rivaling Nvidia In 2027 AI Chip Race — But Sees A Bigger Threat Putting Micron In Focus",
+      "url": "https://finnhub.io/api/news?id=ae9916b9160a5f33974c0fcd9f730974cf5c11ebed2c6713a74d5c017e9d0194"
     }
   ]
 }
