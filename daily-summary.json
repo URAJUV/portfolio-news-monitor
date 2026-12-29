@@ -25,6 +25,31 @@
       "stock": "GOOGL",
       "headline": "Beth Kindig Sees Google Rivaling Nvidia In 2027 AI Chip Race — But Sees A Bigger Threat Putting Micron In Focus",
       "url": "https://finnhub.io/api/news?id=ae9916b9160a5f33974c0fcd9f730974cf5c11ebed2c6713a74d5c017e9d0194"
+    },
+    {
+      "stock": "ARM",
+      "headline": "OpenAI Reportedly Burned $13.5 Billion and “They Need the Money.” Arm Is SoftBank’s Collateral",
+      "url": "https://finnhub.io/api/news?id=03fe92b0e39a94b7c6dc8a0aea392fedd44b25a5bcddcf9e5b2fdeb8431c1435"
+    },
+    {
+      "stock": "ADSK",
+      "headline": "Adobe Is “Losing Users and Pricing Flexibility” to AI Copies, per Steve Eisman. Is There a Floor Under the Stock?",
+      "url": "https://finnhub.io/api/news?id=a30633b19cb423b24bbfd0d53ef35a82f46502b24e25d4af08bcdb97aca5ec71"
+    },
+    {
+      "stock": "GOOGL",
+      "headline": "Google discloses cyberattack targeting Gemini model testing environment",
+      "url": "https://finnhub.io/api/news?id=694333f971cdc844a9a348e2e094ae1f62ef7f0f580e0433dab3dcac236dd717"
+    },
+    {
+      "stock": "TEAM",
+      "headline": "Salesforce Stock Can Gain Without A Valuation Rebound",
+      "url": "https://finnhub.io/api/news?id=c5af59369488cef31bcdf7469fb8e6cadc6a81890cfc80377699fa532c585b31"
+    },
+    {
+      "stock": "RDDT",
+      "headline": "Nextdoor Posts Strong Growth, Future Remains Intriguing",
+      "url": "https://finnhub.io/api/news?id=c7f45e4177c704960534b4e835df22b7b562a20c8c6109eb236c16a49c619aba"
     }
   ]
 }
