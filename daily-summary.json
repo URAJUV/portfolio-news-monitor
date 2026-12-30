@@ -40,6 +40,51 @@
       "stock": "GOOGL",
       "headline": "Meta Stock, Oracle, and Alphabet Offer New Ways to Play AI Beyond Nvidia",
       "url": "https://finnhub.io/api/news?id=8b0dbac59f3bb4530613757ede8ba740a6f455610890be7357ce7f5da8206a87"
+    },
+    {
+      "stock": "MU",
+      "headline": "This Week In AI Chips - Sangrix Invests Millions to Enhance AI Infrastructure Strategy",
+      "url": "https://finnhub.io/api/news?id=6f852c47473d0157b8ee38949612b82d2c0726e0d1d8b4261e7b8fcfd625de21"
+    },
+    {
+      "stock": "TSM",
+      "headline": "TSMC: Beware The Cracks In Taiwan's Silicon Shield",
+      "url": "https://finnhub.io/api/news?id=bee3510d46a7037b3b8c837605ead221ed55235af89c7bae9b215896c865523f"
+    },
+    {
+      "stock": "AMZN",
+      "headline": "AI Earnings Put the Trade's Split Leadership to the Test",
+      "url": "https://finnhub.io/api/news?id=b9265ca8db6153e02a938184d0618c9eb43d88b8150709fbedfc05e627e6aff6"
+    },
+    {
+      "stock": "TSLA",
+      "headline": "Tesla’s Gains Since SpaceX Merger Talks Collapsed Signal Shift In Investor Focus, Says Baird – Flags Two Potential Catalysts For 2027",
+      "url": "https://finnhub.io/api/news?id=fdc9f2a847b38e4f050b13762977da548bab650d3fb172ae110e13be3c5d26f5"
+    },
+    {
+      "stock": "SONY",
+      "headline": "Sony: The Dividend Is Safe, The Price Is Fair",
+      "url": "https://finnhub.io/api/news?id=6efb693c3828c0cfc221cfa41556a7deb71b17fc146d6c203b0790d2cca7b4c7"
+    },
+    {
+      "stock": "AAOI",
+      "headline": "Can FN Sustain Its Growth Amid AI-Driven Demand for Advanced Optics?",
+      "url": "https://finnhub.io/api/news?id=d7f67e7b0edc0b3cba120aeab33d488f82fb3bb9ddfcd5e69f0bfb767d8395fd"
+    },
+    {
+      "stock": "GOOGL",
+      "headline": "AI Earnings Put the Trade's Split Leadership to the Test",
+      "url": "https://finnhub.io/api/news?id=b9265ca8db6153e02a938184d0618c9eb43d88b8150709fbedfc05e627e6aff6"
+    },
+    {
+      "stock": "NFLX",
+      "headline": "Michael Burry Worries Netflix Will Make a Bad Acquisition. Here's Why I'm Less Concerned.",
+      "url": "https://finnhub.io/api/news?id=03d4fc4d782a746e3edb4dafee442d7fa6c4017d21a5682ed07f8c3b86abc23e"
+    },
+    {
+      "stock": "RDDT",
+      "headline": "Reddit CEO Steve Huffman on the 'insane' pressure of being public",
+      "url": "https://finnhub.io/api/news?id=09791332996ae4a2f129e74025ce322e7dd5bbebe1e231a4f59a53a748eb6cc5"
     }
   ]
 }
