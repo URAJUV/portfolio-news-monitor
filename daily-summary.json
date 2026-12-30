@@ -1,95 +1,45 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "items": [
     {
-      "stock": "COHR",
-      "headline": "AAOI Rides on Surging Data Center Demand: Can It Outpace FN & COHR?",
-      "url": "https://finnhub.io/api/news?id=9db780a4811ca96d125118528908df878aa2fa868aa67b419b22a5c8dbb0c652"
+      "stock": "MU",
+      "headline": "Micron (MU) Stock Sees Fair Value Cut As Analysts Weigh AI Demand And Margin Risks",
+      "url": "https://finnhub.io/api/news?id=a12fc3eeb8ea2fbec15d987b10f3741a6fc3e10882a3fed8e15892dc5d9aa009"
     },
     {
-      "stock": "SNPS",
-      "headline": "Is Synopsys (SNPS) A Bargain On Ansys Integration Hopes?",
-      "url": "https://finnhub.io/api/news?id=e5ac021c8733b424023d19daff6c6cf87c9017089ffa5c1954532b6dbe22074a"
+      "stock": "TSM",
+      "headline": "Trump: “Almost All Chips Are Made in China (Taiwan!).” Here’s the Downside Scenario for TSMC and Nvidia",
+      "url": "https://finnhub.io/api/news?id=defa140093ed58ff9caa9b78b2e5dcc44c82160548d366961d7c77c4e1c856f2"
+    },
+    {
+      "stock": "CRWD",
+      "headline": "CRWD, PANW, RBRK Stocks Could Ride This AI-Driven Cybersecurity Wave In 2027 — What Wedbush Sees Coming",
+      "url": "https://finnhub.io/api/news?id=eaa4b599114a30486647cb8fd2e6d5244b52a14dbce8beecf5d7b3be5042f032"
+    },
+    {
+      "stock": "COHR",
+      "headline": "Is Coherent (COHR) Trading At A Premium After AI Demand Swings?",
+      "url": "https://finnhub.io/api/news?id=d71b89cf1b394e22cbb7ff35181c5146c1d8d3a7d1cbe44ed306434c7ee8fc1e"
+    },
+    {
+      "stock": "SONY",
+      "headline": "Sony Raises FY2026 Outlook: What is Driving Its Growth Momentum?",
+      "url": "https://finnhub.io/api/news?id=0af0bed85a9dc7b8fa292f7b672578cbb0da79df6882216b42da979e8cf449ec"
     },
     {
       "stock": "AAOI",
-      "headline": "AAOI Rides on Surging Data Center Demand: Can It Outpace FN & COHR?",
-      "url": "https://finnhub.io/api/news?id=9db780a4811ca96d125118528908df878aa2fa868aa67b419b22a5c8dbb0c652"
+      "headline": "LITE Rides on Strong AI-Led Optical Demand: Can It Beat AAOI and FN?",
+      "url": "https://finnhub.io/api/news?id=f35ad393ae3ca3d16bbf8391e395520a4ade733f5d1518883fa67c2bc8fc4eef"
     },
     {
-      "stock": "DE",
-      "headline": "Deere Stock Is Up 38% in 2026. Trump Just Said China’s Record Farm Order Is Off",
-      "url": "https://finnhub.io/api/news?id=b3f0095c6b36b1938e14676e66c2496533ae8c4a25c0862857885e9321a57345"
-    },
-    {
-      "stock": "GOOGL",
-      "headline": "Beth Kindig Sees Google Rivaling Nvidia In 2027 AI Chip Race — But Sees A Bigger Threat Putting Micron In Focus",
-      "url": "https://finnhub.io/api/news?id=ae9916b9160a5f33974c0fcd9f730974cf5c11ebed2c6713a74d5c017e9d0194"
-    },
-    {
-      "stock": "ARM",
-      "headline": "OpenAI Reportedly Burned $13.5 Billion and “They Need the Money.” Arm Is SoftBank’s Collateral",
-      "url": "https://finnhub.io/api/news?id=03fe92b0e39a94b7c6dc8a0aea392fedd44b25a5bcddcf9e5b2fdeb8431c1435"
-    },
-    {
-      "stock": "ADSK",
-      "headline": "Adobe Is “Losing Users and Pricing Flexibility” to AI Copies, per Steve Eisman. Is There a Floor Under the Stock?",
-      "url": "https://finnhub.io/api/news?id=a30633b19cb423b24bbfd0d53ef35a82f46502b24e25d4af08bcdb97aca5ec71"
+      "stock": "U",
+      "headline": "Unity Software (U) Upgraded to Strong Buy: Here's Why",
+      "url": "https://finnhub.io/api/news?id=75985f3d1084c746c8980eb1d820fb9cd4ba3ed91c3786817c40006b4e7253b6"
     },
     {
       "stock": "GOOGL",
-      "headline": "Google discloses cyberattack targeting Gemini model testing environment",
-      "url": "https://finnhub.io/api/news?id=694333f971cdc844a9a348e2e094ae1f62ef7f0f580e0433dab3dcac236dd717"
-    },
-    {
-      "stock": "TEAM",
-      "headline": "Salesforce Stock Can Gain Without A Valuation Rebound",
-      "url": "https://finnhub.io/api/news?id=c5af59369488cef31bcdf7469fb8e6cadc6a81890cfc80377699fa532c585b31"
-    },
-    {
-      "stock": "RDDT",
-      "headline": "Nextdoor Posts Strong Growth, Future Remains Intriguing",
-      "url": "https://finnhub.io/api/news?id=c7f45e4177c704960534b4e835df22b7b562a20c8c6109eb236c16a49c619aba"
-    },
-    {
-      "stock": "MU",
-      "headline": "Apollo Sees US AI Computing Power More Than Quintupling by 2028",
-      "url": "https://finnhub.io/api/news?id=aa1e7dba51a42264c0fd6ff5af6c9164e9a95d7b3e29bf311e496a79bbc020a3"
-    },
-    {
-      "stock": "AMZN",
-      "headline": "3 of My Favorite AI Stocks for 2027",
-      "url": "https://finnhub.io/api/news?id=67dbae71c0b607930d9fad21458745761dfbbffe6af9259d9e09188db4540f58"
-    },
-    {
-      "stock": "COHR",
-      "headline": "BofA Sees 27% Upside for Nvidia Despite $100 Target Cut",
-      "url": "https://finnhub.io/api/news?id=5337333da6f96ccfbc5f46112f425211a18a87a5937fe6e0728a19e0b3193f0c"
-    },
-    {
-      "stock": "SNPS",
-      "headline": "Microsoft Corporation (MSFT): Accelerating Backlog and Enterprise Demand Reaffirm AI Monetization Thesis",
-      "url": "https://finnhub.io/api/news?id=fbd9cfb6f74320bdb5ff1490d76249675163fe5a690063849d8cce940c39e6da"
-    },
-    {
-      "stock": "ARM",
-      "headline": "ARM vs. Western Digital: Steady Revenue Expansion Against Hyper-Growth Sales",
-      "url": "https://finnhub.io/api/news?id=61f405ffdcb7bf701f12780a9d7807a791262dcd4eeb560ce7254a6483df891a"
-    },
-    {
-      "stock": "DE",
-      "headline": "Caterpillar Advances Automation: Can It Sustain Growth?",
-      "url": "https://finnhub.io/api/news?id=a3ed4cc7d963dc7601b9b7c56dbb37742afa5f96596f7e4e555708f2e5c2b085"
-    },
-    {
-      "stock": "GOOGL",
-      "headline": "3 of My Favorite AI Stocks for 2027",
-      "url": "https://finnhub.io/api/news?id=67dbae71c0b607930d9fad21458745761dfbbffe6af9259d9e09188db4540f58"
-    },
-    {
-      "stock": "TEAM",
-      "headline": "'Software Is More Than Just Software': Steve Eisman Challenges the Idea That AI Will Make Software Companies Obsolete",
-      "url": "https://finnhub.io/api/news?id=2c24a74fbc0620cd4b0e53cc999ae5c2b66194d1371db51aaf2c825faf882bff"
+      "headline": "Meta Stock, Oracle, and Alphabet Offer New Ways to Play AI Beyond Nvidia",
+      "url": "https://finnhub.io/api/news?id=8b0dbac59f3bb4530613757ede8ba740a6f455610890be7357ce7f5da8206a87"
     }
   ]
 }
