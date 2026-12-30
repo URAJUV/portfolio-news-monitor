@@ -85,6 +85,31 @@
       "stock": "RDDT",
       "headline": "Reddit CEO Steve Huffman on the 'insane' pressure of being public",
       "url": "https://finnhub.io/api/news?id=09791332996ae4a2f129e74025ce322e7dd5bbebe1e231a4f59a53a748eb6cc5"
+    },
+    {
+      "stock": "MU",
+      "headline": "Baidu Stock Trades for Less Than Its Net Cash and Investments. Buy the Dip?",
+      "url": "https://finnhub.io/api/news?id=f77a66ed762fc0eaac32d5b63c49e63f227939e1ec4a37e2e4d70ed30226a538"
+    },
+    {
+      "stock": "AMZN",
+      "headline": "Goldman Sees Amazon’s AI Business at About $137 Billion in 2028, More Than All of AWS in 2025",
+      "url": "https://finnhub.io/api/news?id=865675de4575b5621a3cfabba5f0d80f39e85363f0d7417a684791247a9600c7"
+    },
+    {
+      "stock": "HON",
+      "headline": "These 3 Industrial Giants Generate More Cash Than They Need to Cover Their Dividends",
+      "url": "https://finnhub.io/api/news?id=b17208a29aa512c518927e9ccf47318546ae7ea0407128b21ac87e583a3dfe22"
+    },
+    {
+      "stock": "ADSK",
+      "headline": "All You Need to Know About Autodesk (ADSK) Rating Upgrade to Buy",
+      "url": "https://finnhub.io/api/news?id=6850721e77464b01f4460da35c0fdec2530a708e922ce8850d71ad464c829851"
+    },
+    {
+      "stock": "QBTS",
+      "headline": "IonQ Stock Gains After S&P 400 Move as Rigetti and D-Wave Shares Recover",
+      "url": "https://finnhub.io/api/news?id=9d22500d535542c701dfbaf1d48c293ebc90803657cee9b4ce5e8661414d8c10"
     }
   ]
 }
