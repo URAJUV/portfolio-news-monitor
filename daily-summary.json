@@ -1,115 +1,50 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "items": [
     {
-      "stock": "MU",
-      "headline": "Micron (MU) Stock Sees Fair Value Cut As Analysts Weigh AI Demand And Margin Risks",
-      "url": "https://finnhub.io/api/news?id=a12fc3eeb8ea2fbec15d987b10f3741a6fc3e10882a3fed8e15892dc5d9aa009"
-    },
-    {
       "stock": "TSM",
-      "headline": "Trump: “Almost All Chips Are Made in China (Taiwan!).” Here’s the Downside Scenario for TSMC and Nvidia",
-      "url": "https://finnhub.io/api/news?id=defa140093ed58ff9caa9b78b2e5dcc44c82160548d366961d7c77c4e1c856f2"
+      "headline": "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert",
+      "url": "https://finnhub.io/api/news?id=47f5989e64997e2f4bd63972fdc4ed2d1f9c7c741fdfa0b77c9a5e7fc03de7f3"
     },
     {
       "stock": "CRWD",
-      "headline": "CRWD, PANW, RBRK Stocks Could Ride This AI-Driven Cybersecurity Wave In 2027 — What Wedbush Sees Coming",
-      "url": "https://finnhub.io/api/news?id=eaa4b599114a30486647cb8fd2e6d5244b52a14dbce8beecf5d7b3be5042f032"
-    },
-    {
-      "stock": "COHR",
-      "headline": "Is Coherent (COHR) Trading At A Premium After AI Demand Swings?",
-      "url": "https://finnhub.io/api/news?id=d71b89cf1b394e22cbb7ff35181c5146c1d8d3a7d1cbe44ed306434c7ee8fc1e"
-    },
-    {
-      "stock": "SONY",
-      "headline": "Sony Raises FY2026 Outlook: What is Driving Its Growth Momentum?",
-      "url": "https://finnhub.io/api/news?id=0af0bed85a9dc7b8fa292f7b672578cbb0da79df6882216b42da979e8cf449ec"
-    },
-    {
-      "stock": "AAOI",
-      "headline": "LITE Rides on Strong AI-Led Optical Demand: Can It Beat AAOI and FN?",
-      "url": "https://finnhub.io/api/news?id=f35ad393ae3ca3d16bbf8391e395520a4ade733f5d1518883fa67c2bc8fc4eef"
-    },
-    {
-      "stock": "U",
-      "headline": "Unity Software (U) Upgraded to Strong Buy: Here's Why",
-      "url": "https://finnhub.io/api/news?id=75985f3d1084c746c8980eb1d820fb9cd4ba3ed91c3786817c40006b4e7253b6"
-    },
-    {
-      "stock": "GOOGL",
-      "headline": "Meta Stock, Oracle, and Alphabet Offer New Ways to Play AI Beyond Nvidia",
-      "url": "https://finnhub.io/api/news?id=8b0dbac59f3bb4530613757ede8ba740a6f455610890be7357ce7f5da8206a87"
-    },
-    {
-      "stock": "MU",
-      "headline": "This Week In AI Chips - Sangrix Invests Millions to Enhance AI Infrastructure Strategy",
-      "url": "https://finnhub.io/api/news?id=6f852c47473d0157b8ee38949612b82d2c0726e0d1d8b4261e7b8fcfd625de21"
-    },
-    {
-      "stock": "TSM",
-      "headline": "TSMC: Beware The Cracks In Taiwan's Silicon Shield",
-      "url": "https://finnhub.io/api/news?id=bee3510d46a7037b3b8c837605ead221ed55235af89c7bae9b215896c865523f"
+      "headline": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’",
+      "url": "https://finnhub.io/api/news?id=dea4278ca6b6c918f32bb810fce28d9cbf66ea7e5faeb0145b8e0c99121d7c9d"
     },
     {
       "stock": "AMZN",
-      "headline": "AI Earnings Put the Trade's Split Leadership to the Test",
-      "url": "https://finnhub.io/api/news?id=b9265ca8db6153e02a938184d0618c9eb43d88b8150709fbedfc05e627e6aff6"
+      "headline": "Citadel's Griffin maps AI to a bubble that turned $10,000 into millions",
+      "url": "https://finnhub.io/api/news?id=15008deeb9359dd925d98f6a300cb4ac188a6ac9c3663d95c7196ddfbaeafe8c"
+    },
+    {
+      "stock": "SNPS",
+      "headline": "3 Stocks With the Biggest Upside to Wall Street’s Price Targets",
+      "url": "https://finnhub.io/api/news?id=8fabdc8be2ea648e9e72e928fa29765f4f36e8f75db08663cef613669448414f"
     },
     {
       "stock": "TSLA",
-      "headline": "Tesla’s Gains Since SpaceX Merger Talks Collapsed Signal Shift In Investor Focus, Says Baird – Flags Two Potential Catalysts For 2027",
-      "url": "https://finnhub.io/api/news?id=fdc9f2a847b38e4f050b13762977da548bab650d3fb172ae110e13be3c5d26f5"
-    },
-    {
-      "stock": "SONY",
-      "headline": "Sony: The Dividend Is Safe, The Price Is Fair",
-      "url": "https://finnhub.io/api/news?id=6efb693c3828c0cfc221cfa41556a7deb71b17fc146d6c203b0790d2cca7b4c7"
+      "headline": "'I Cut Them Off': Elon Musk Says Tesla and SpaceX Lost Anthropic Access Over 'Tainted Data', but Got It Back Within Days",
+      "url": "https://finnhub.io/api/news?id=44d791c919af3c7106f347b71ac73d5c571881d18c17a8612162ef28b8fe5861"
     },
     {
       "stock": "AAOI",
-      "headline": "Can FN Sustain Its Growth Amid AI-Driven Demand for Advanced Optics?",
-      "url": "https://finnhub.io/api/news?id=d7f67e7b0edc0b3cba120aeab33d488f82fb3bb9ddfcd5e69f0bfb767d8395fd"
+      "headline": "A “Shortage of DSP Chips” Is Credo’s Opening Against Marvell’s Estimated 60% to 70% Share",
+      "url": "https://finnhub.io/api/news?id=990d9a40af968d5a529ee5bc09a4710e9a9eec707a72838f3d7af8eb09648ab4"
     },
     {
-      "stock": "GOOGL",
-      "headline": "AI Earnings Put the Trade's Split Leadership to the Test",
-      "url": "https://finnhub.io/api/news?id=b9265ca8db6153e02a938184d0618c9eb43d88b8150709fbedfc05e627e6aff6"
+      "stock": "TEAM",
+      "headline": "The AI fear has moved from AI taking your job to an AI agent screwing up your assignment",
+      "url": "https://finnhub.io/api/news?id=9d2339531fca040e47cd8951cd87594d5a0608f7350c22becdf9e8125b4b9ac0"
     },
     {
       "stock": "NFLX",
-      "headline": "Michael Burry Worries Netflix Will Make a Bad Acquisition. Here's Why I'm Less Concerned.",
-      "url": "https://finnhub.io/api/news?id=03d4fc4d782a746e3edb4dafee442d7fa6c4017d21a5682ed07f8c3b86abc23e"
+      "headline": "Netflix (NFLX) Could Chase A Risky Acquisition As Growth Slows",
+      "url": "https://finnhub.io/api/news?id=c2e4910d99ac93e86239ed3420365e4b251b7f8656ab303b2bdf2033d4d30b4a"
     },
     {
       "stock": "RDDT",
-      "headline": "Reddit CEO Steve Huffman on the 'insane' pressure of being public",
-      "url": "https://finnhub.io/api/news?id=09791332996ae4a2f129e74025ce322e7dd5bbebe1e231a4f59a53a748eb6cc5"
-    },
-    {
-      "stock": "MU",
-      "headline": "Baidu Stock Trades for Less Than Its Net Cash and Investments. Buy the Dip?",
-      "url": "https://finnhub.io/api/news?id=f77a66ed762fc0eaac32d5b63c49e63f227939e1ec4a37e2e4d70ed30226a538"
-    },
-    {
-      "stock": "AMZN",
-      "headline": "Goldman Sees Amazon’s AI Business at About $137 Billion in 2028, More Than All of AWS in 2025",
-      "url": "https://finnhub.io/api/news?id=865675de4575b5621a3cfabba5f0d80f39e85363f0d7417a684791247a9600c7"
-    },
-    {
-      "stock": "HON",
-      "headline": "These 3 Industrial Giants Generate More Cash Than They Need to Cover Their Dividends",
-      "url": "https://finnhub.io/api/news?id=b17208a29aa512c518927e9ccf47318546ae7ea0407128b21ac87e583a3dfe22"
-    },
-    {
-      "stock": "ADSK",
-      "headline": "All You Need to Know About Autodesk (ADSK) Rating Upgrade to Buy",
-      "url": "https://finnhub.io/api/news?id=6850721e77464b01f4460da35c0fdec2530a708e922ce8850d71ad464c829851"
-    },
-    {
-      "stock": "QBTS",
-      "headline": "IonQ Stock Gains After S&P 400 Move as Rigetti and D-Wave Shares Recover",
-      "url": "https://finnhub.io/api/news?id=9d22500d535542c701dfbaf1d48c293ebc90803657cee9b4ce5e8661414d8c10"
+      "headline": "Why Reddit’s CEO predicts AI will mean more jobs",
+      "url": "https://finnhub.io/api/news?id=e818f2aedbd4abf5137a61eeabf3bff16c8cc08d4c5a983009a4ea927f537227"
     }
   ]
 }
