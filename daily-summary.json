@@ -60,6 +60,31 @@
       "stock": "RDDT",
       "headline": "Data will never tell you to take a risk, says Reddit CEO",
       "url": "https://finnhub.io/api/news?id=3a44ce91701100621c000eacd7e6dd0171e8d263efa23974e95c7eeedbb6353a"
+    },
+    {
+      "stock": "TSM",
+      "headline": "KLA Corporation Is Cheap Only If You Forget About Taiwan",
+      "url": "https://finnhub.io/api/news?id=862ef9de016533c952b281afdeeb2b355795731b0f324a7bef6f2079c1d3d85f"
+    },
+    {
+      "stock": "ARM",
+      "headline": "Arm: Data Center Royalties Doubles, But FCF Collapses - Down To Hold",
+      "url": "https://finnhub.io/api/news?id=a0f2f4786cdb22cf2937ad992515d1fb1c2895708f59f83e2dbd34bfac7b9b6d"
+    },
+    {
+      "stock": "IBM",
+      "headline": "Can insurance liability be the path to AI regulation?",
+      "url": "https://finnhub.io/api/news?id=2a146a6d3590cb937ef849a2075026d18dd6cb2fe3cd98af565dbe06b9c75664"
+    },
+    {
+      "stock": "GOOGL",
+      "headline": "Sector Update: Tech Stocks Fall Late Afternoon",
+      "url": "https://finnhub.io/api/news?id=f0363bb3749012f806678c7e2fcc63d5cc795d0c4f2a637c094878c346d5eb90"
+    },
+    {
+      "stock": "RDDT",
+      "headline": "Is Reddit (RDDT) Reasonable After 40% Revenue Growth Guidance?",
+      "url": "https://finnhub.io/api/news?id=2d9c2af4fdd4c99179a4134aef981e57ea420641d30461923e87ec1e3b53ced3"
     }
   ]
 }
