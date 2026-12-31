@@ -45,6 +45,21 @@
       "stock": "RDDT",
       "headline": "Why Reddit’s CEO predicts AI will mean more jobs",
       "url": "https://finnhub.io/api/news?id=e818f2aedbd4abf5137a61eeabf3bff16c8cc08d4c5a983009a4ea927f537227"
+    },
+    {
+      "stock": "MU",
+      "headline": "S&P 500 Premarket Movers for December 31: Energy Gains, Airlines Decline",
+      "url": "https://finnhub.io/api/news?id=c96eff675b6b45ede369fe37193a7d8f174cea1ccbb40dc5046687836e79c5e3"
+    },
+    {
+      "stock": "GOOGL",
+      "headline": "Can Cybersecurity Stocks Keep Rising in 2027 After Doubling in 2026?",
+      "url": "https://finnhub.io/api/news?id=d36c7d1b953d15a9c8f066fab805df05cdf8378f26e722ef8eb51bd680eb0247"
+    },
+    {
+      "stock": "RDDT",
+      "headline": "Data will never tell you to take a risk, says Reddit CEO",
+      "url": "https://finnhub.io/api/news?id=3a44ce91701100621c000eacd7e6dd0171e8d263efa23974e95c7eeedbb6353a"
     }
   ]
 }
