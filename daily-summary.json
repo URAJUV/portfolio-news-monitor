@@ -1,90 +1,35 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "items": [
     {
       "stock": "TSM",
-      "headline": "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert",
-      "url": "https://finnhub.io/api/news?id=47f5989e64997e2f4bd63972fdc4ed2d1f9c7c741fdfa0b77c9a5e7fc03de7f3"
+      "headline": "TSMC: The AI Boom Is Far From Over, But The Growth Premium Is Gone",
+      "url": "https://finnhub.io/api/news?id=c7ebfc9b662e24f76edaa91414d7fc80e029d713cd3561236b0ba860fc52b88f"
     },
     {
       "stock": "CRWD",
-      "headline": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’",
-      "url": "https://finnhub.io/api/news?id=dea4278ca6b6c918f32bb810fce28d9cbf66ea7e5faeb0145b8e0c99121d7c9d"
+      "headline": "Anthropic Sinks 6% as Musk Ships Grok 5 Beta and Amodei Makes Security “Its Top Priority”",
+      "url": "https://finnhub.io/api/news?id=847e5a0eb4a6159ccc8850a785b35fa400608165f7c671833c7771c830ed64ef"
     },
     {
-      "stock": "AMZN",
-      "headline": "Citadel's Griffin maps AI to a bubble that turned $10,000 into millions",
-      "url": "https://finnhub.io/api/news?id=15008deeb9359dd925d98f6a300cb4ac188a6ac9c3663d95c7196ddfbaeafe8c"
-    },
-    {
-      "stock": "SNPS",
-      "headline": "3 Stocks With the Biggest Upside to Wall Street’s Price Targets",
-      "url": "https://finnhub.io/api/news?id=8fabdc8be2ea648e9e72e928fa29765f4f36e8f75db08663cef613669448414f"
-    },
-    {
-      "stock": "TSLA",
-      "headline": "'I Cut Them Off': Elon Musk Says Tesla and SpaceX Lost Anthropic Access Over 'Tainted Data', but Got It Back Within Days",
-      "url": "https://finnhub.io/api/news?id=44d791c919af3c7106f347b71ac73d5c571881d18c17a8612162ef28b8fe5861"
+      "stock": "COHR",
+      "headline": "Applied Optoelectronics Falls 4% as It Sets a Shareholder Vote to Raise Its Authorized Share Count, Extending a 31% Monthly Slide",
+      "url": "https://finnhub.io/api/news?id=a795861584f57670ca4a0cb0dca8522490553fd45b60b81ef8502f92db0e34c2"
     },
     {
       "stock": "AAOI",
-      "headline": "A “Shortage of DSP Chips” Is Credo’s Opening Against Marvell’s Estimated 60% to 70% Share",
-      "url": "https://finnhub.io/api/news?id=990d9a40af968d5a529ee5bc09a4710e9a9eec707a72838f3d7af8eb09648ab4"
+      "headline": "Applied Optoelectronics Falls 4% as It Sets a Shareholder Vote to Raise Its Authorized Share Count, Extending a 31% Monthly Slide",
+      "url": "https://finnhub.io/api/news?id=a795861584f57670ca4a0cb0dca8522490553fd45b60b81ef8502f92db0e34c2"
     },
     {
       "stock": "TEAM",
-      "headline": "The AI fear has moved from AI taking your job to an AI agent screwing up your assignment",
-      "url": "https://finnhub.io/api/news?id=9d2339531fca040e47cd8951cd87594d5a0608f7350c22becdf9e8125b4b9ac0"
-    },
-    {
-      "stock": "NFLX",
-      "headline": "Netflix (NFLX) Could Chase A Risky Acquisition As Growth Slows",
-      "url": "https://finnhub.io/api/news?id=c2e4910d99ac93e86239ed3420365e4b251b7f8656ab303b2bdf2033d4d30b4a"
+      "headline": "TEAM Stock Heads For Second Annual Drop — Atlassian CEO Accumulates More Stock With $1.7M Buy",
+      "url": "https://finnhub.io/api/news?id=a812daef5ef6a3f24df98674f2d1150987b2437acde34f8dea344dc8209b3600"
     },
     {
       "stock": "RDDT",
-      "headline": "Why Reddit’s CEO predicts AI will mean more jobs",
-      "url": "https://finnhub.io/api/news?id=e818f2aedbd4abf5137a61eeabf3bff16c8cc08d4c5a983009a4ea927f537227"
-    },
-    {
-      "stock": "MU",
-      "headline": "S&P 500 Premarket Movers for December 31: Energy Gains, Airlines Decline",
-      "url": "https://finnhub.io/api/news?id=c96eff675b6b45ede369fe37193a7d8f174cea1ccbb40dc5046687836e79c5e3"
-    },
-    {
-      "stock": "GOOGL",
-      "headline": "Can Cybersecurity Stocks Keep Rising in 2027 After Doubling in 2026?",
-      "url": "https://finnhub.io/api/news?id=d36c7d1b953d15a9c8f066fab805df05cdf8378f26e722ef8eb51bd680eb0247"
-    },
-    {
-      "stock": "RDDT",
-      "headline": "Data will never tell you to take a risk, says Reddit CEO",
-      "url": "https://finnhub.io/api/news?id=3a44ce91701100621c000eacd7e6dd0171e8d263efa23974e95c7eeedbb6353a"
-    },
-    {
-      "stock": "TSM",
-      "headline": "KLA Corporation Is Cheap Only If You Forget About Taiwan",
-      "url": "https://finnhub.io/api/news?id=862ef9de016533c952b281afdeeb2b355795731b0f324a7bef6f2079c1d3d85f"
-    },
-    {
-      "stock": "ARM",
-      "headline": "Arm: Data Center Royalties Doubles, But FCF Collapses - Down To Hold",
-      "url": "https://finnhub.io/api/news?id=a0f2f4786cdb22cf2937ad992515d1fb1c2895708f59f83e2dbd34bfac7b9b6d"
-    },
-    {
-      "stock": "IBM",
-      "headline": "Can insurance liability be the path to AI regulation?",
-      "url": "https://finnhub.io/api/news?id=2a146a6d3590cb937ef849a2075026d18dd6cb2fe3cd98af565dbe06b9c75664"
-    },
-    {
-      "stock": "GOOGL",
-      "headline": "Sector Update: Tech Stocks Fall Late Afternoon",
-      "url": "https://finnhub.io/api/news?id=f0363bb3749012f806678c7e2fcc63d5cc795d0c4f2a637c094878c346d5eb90"
-    },
-    {
-      "stock": "RDDT",
-      "headline": "Is Reddit (RDDT) Reasonable After 40% Revenue Growth Guidance?",
-      "url": "https://finnhub.io/api/news?id=2d9c2af4fdd4c99179a4134aef981e57ea420641d30461923e87ec1e3b53ced3"
+      "headline": "RDDT's Prospects Ride on AI Initiatives: Can It Beat GOOGL and META?",
+      "url": "https://finnhub.io/api/news?id=0656fa9d57126b159336a02388f71cbcaf043a50327263397a76bada2b851cb2"
     }
   ]
 }
