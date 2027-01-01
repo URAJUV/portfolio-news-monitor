@@ -40,6 +40,26 @@
       "stock": "AAOI",
       "headline": "Broadcom, Marvell Can’t Keep Up With Demand for Key AI Chips, Leaving Some Buyers Waiting Up to 2 Years",
       "url": "https://finnhub.io/api/news?id=0ec1797b3316ef67bf2d79137047b0eef12a26fbd4152cb62c6db447e3f7b2cc"
+    },
+    {
+      "stock": "MU",
+      "headline": "Micron’s $250 Billion US Build “Will Create 90,000 Plus Jobs,” Says Its CEO. Washington Has Reason to Protect Its Margins",
+      "url": "https://finnhub.io/api/news?id=97884bd106625e10c8dce5114bddaea086455282b218a65cf3938970faf6172e"
+    },
+    {
+      "stock": "CRWD",
+      "headline": "Billionaire Bill Ackman Warns of a ‘Massive’ Cybersecurity Threat and These 2 Stocks Could Benefit",
+      "url": "https://finnhub.io/api/news?id=8ad1b0ead90cb079eaa36fcc0c6b744388dbcf8ed300613a638cfdda681fea7d"
+    },
+    {
+      "stock": "HON",
+      "headline": "Honeywell (HON) Stock Still Looks Above Fair Value On Cash Flow",
+      "url": "https://finnhub.io/api/news?id=1c2a14d2f3e9e78fc85191a609c5fe095114ce25009e7c377ab779aca2ba6a65"
+    },
+    {
+      "stock": "TEAM",
+      "headline": "Atlassian (TEAM) Stock Could Be Below Fair Value Today",
+      "url": "https://finnhub.io/api/news?id=209a89aa312c1aa32ec19fd287fbe987e497137cd8362c971d1b0d945a352372"
     }
   ]
 }
