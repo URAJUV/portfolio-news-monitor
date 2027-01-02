@@ -1,65 +1,40 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "items": [
     {
       "stock": "TSM",
-      "headline": "TSMC: The AI Boom Is Far From Over, But The Growth Premium Is Gone",
-      "url": "https://finnhub.io/api/news?id=c7ebfc9b662e24f76edaa91414d7fc80e029d713cd3561236b0ba860fc52b88f"
-    },
-    {
-      "stock": "CRWD",
-      "headline": "Anthropic Sinks 6% as Musk Ships Grok 5 Beta and Amodei Makes Security “Its Top Priority”",
-      "url": "https://finnhub.io/api/news?id=847e5a0eb4a6159ccc8850a785b35fa400608165f7c671833c7771c830ed64ef"
+      "headline": "Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There",
+      "url": "https://finnhub.io/api/news?id=3fd599fbbbbab7554d6a4ede62c389f40e48f31a6fff760c729b40f0bad0583a"
     },
     {
       "stock": "COHR",
-      "headline": "Applied Optoelectronics Falls 4% as It Sets a Shareholder Vote to Raise Its Authorized Share Count, Extending a 31% Monthly Slide",
-      "url": "https://finnhub.io/api/news?id=a795861584f57670ca4a0cb0dca8522490553fd45b60b81ef8502f92db0e34c2"
+      "headline": "Coherent Is Betting $601 Million on a Chinese Supplier for Its AI Lasers",
+      "url": "https://finnhub.io/api/news?id=7aa2a0afd01a7639afac448375653c1f44d754a654e48daa63f2876a8500f5c8"
     },
     {
-      "stock": "AAOI",
-      "headline": "Applied Optoelectronics Falls 4% as It Sets a Shareholder Vote to Raise Its Authorized Share Count, Extending a 31% Monthly Slide",
-      "url": "https://finnhub.io/api/news?id=a795861584f57670ca4a0cb0dca8522490553fd45b60b81ef8502f92db0e34c2"
+      "stock": "AMPX",
+      "headline": "Amprius Raises 2026 Revenue Target to $145 Million",
+      "url": "https://finnhub.io/api/news?id=ff250d120da4413f8d8abcca4d395e4c321686d7bc802ed7f43a6e56f78a7f6b"
     },
     {
-      "stock": "TEAM",
-      "headline": "TEAM Stock Heads For Second Annual Drop — Atlassian CEO Accumulates More Stock With $1.7M Buy",
-      "url": "https://finnhub.io/api/news?id=a812daef5ef6a3f24df98674f2d1150987b2437acde34f8dea344dc8209b3600"
+      "stock": "DE",
+      "headline": "These 2 Farm Equipment Giants See Signs of a Recovery but Only One Gave Dividend Investors a Raise",
+      "url": "https://finnhub.io/api/news?id=ae5dddca39470949dc402bfa5a715e3658c1d7c8f4b172050083ab128206bff4"
     },
     {
-      "stock": "RDDT",
-      "headline": "RDDT's Prospects Ride on AI Initiatives: Can It Beat GOOGL and META?",
-      "url": "https://finnhub.io/api/news?id=0656fa9d57126b159336a02388f71cbcaf043a50327263397a76bada2b851cb2"
+      "stock": "IBM",
+      "headline": "Is Dell Stock A Real Bargain After Its Drop?",
+      "url": "https://finnhub.io/api/news?id=ce6c91aaee5d4c13a2a78d817ba7ca8ffc0bbdb4c1c38891d1c2d96db343684a"
     },
     {
-      "stock": "CRWD",
-      "headline": "The Nasdaq-100 Just Dumped CoreWeave And Smart Money Quietly Rotated Into Profitable AI Software Instead",
-      "url": "https://finnhub.io/api/news?id=0bd2b6e1b7a0d20012f760cf18d76b4d9d47e267b3b6a923b9e19ce0a233dab3"
+      "stock": "QBTS",
+      "headline": "Is Quantum Computing the 'Big Bad Wolf' Threatening Bitcoin and Cybersecurity? D-Wave CEO Says It's 'Actually the Solution'",
+      "url": "https://finnhub.io/api/news?id=a0015aaea10664c7d7556528d07d8e6ae53cc90b562c76a1def4f80b5467279c"
     },
     {
-      "stock": "AAOI",
-      "headline": "Broadcom, Marvell Can’t Keep Up With Demand for Key AI Chips, Leaving Some Buyers Waiting Up to 2 Years",
-      "url": "https://finnhub.io/api/news?id=0ec1797b3316ef67bf2d79137047b0eef12a26fbd4152cb62c6db447e3f7b2cc"
-    },
-    {
-      "stock": "MU",
-      "headline": "Micron’s $250 Billion US Build “Will Create 90,000 Plus Jobs,” Says Its CEO. Washington Has Reason to Protect Its Margins",
-      "url": "https://finnhub.io/api/news?id=97884bd106625e10c8dce5114bddaea086455282b218a65cf3938970faf6172e"
-    },
-    {
-      "stock": "CRWD",
-      "headline": "Billionaire Bill Ackman Warns of a ‘Massive’ Cybersecurity Threat and These 2 Stocks Could Benefit",
-      "url": "https://finnhub.io/api/news?id=8ad1b0ead90cb079eaa36fcc0c6b744388dbcf8ed300613a638cfdda681fea7d"
-    },
-    {
-      "stock": "HON",
-      "headline": "Honeywell (HON) Stock Still Looks Above Fair Value On Cash Flow",
-      "url": "https://finnhub.io/api/news?id=1c2a14d2f3e9e78fc85191a609c5fe095114ce25009e7c377ab779aca2ba6a65"
-    },
-    {
-      "stock": "TEAM",
-      "headline": "Atlassian (TEAM) Stock Could Be Below Fair Value Today",
-      "url": "https://finnhub.io/api/news?id=209a89aa312c1aa32ec19fd287fbe987e497137cd8362c971d1b0d945a352372"
+      "stock": "GOOGL",
+      "headline": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+      "url": "https://finnhub.io/api/news?id=47852046b8348aaa59bcd937b96c68a3eb1c4b3bd2b7eb38e798de54a2ccc0b8"
     }
   ]
 }
